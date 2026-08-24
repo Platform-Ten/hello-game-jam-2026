@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2ct74gjcb2at"
-path="res://.godot/imported/trawa.png-cc7e14e6d59ed9fb61a1004ea465062e.ctex"
+uid="uid://dlrvouyrb1q82"
+path="res://.godot/imported/domek1.png-d0d33066b8f0712e56aa870d83819856.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Lobby/trawa.png"
-dest_files=["res://.godot/imported/trawa.png-cc7e14e6d59ed9fb61a1004ea465062e.ctex"]
+source_file="res://src/ui/lobby/lobby_sprites/domek1.png"
+dest_files=["res://.godot/imported/domek1.png-d0d33066b8f0712e56aa870d83819856.ctex"]
 
 [params]
 
