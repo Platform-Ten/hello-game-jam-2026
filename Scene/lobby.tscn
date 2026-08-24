@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://dlrvouyrb1q82" path="res://Assets/sprites/Lobby/domek1.png" id="3_keb55"]
 [ext_resource type="Texture2D" uid="uid://y3d0u3e21ra" path="res://Assets/sprites/Lobby/fire.png" id="4_yy83c"]
 [ext_resource type="Texture2D" uid="uid://drr3cgxkh8dmq" path="res://Assets/sprites/Lobby/domek2.png" id="5_q8xwb"]
+[ext_resource type="Texture2D" uid="uid://cjriowwidtd8w" path="res://Assets/sprites/animals/AllAnimals.png" id="6_6grx1"]
+[ext_resource type="Script" uid="uid://np3a7vas2roh" path="res://Script/area_2d.gd" id="7_keb55"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sbj8c"]
 atlas = ExtResource("4_yy83c")
@@ -70,7 +72,14 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yy83c"]
+size = Vector2(149, 130)
+
 [node name="Lobby" type="Node2D" unique_id=241285708]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1838661967]
+position = Vector2(575, 318)
+enabled = false
 
 [node name="Label" type="Label" parent="." unique_id=140798658]
 offset_left = 324.0
@@ -87,8 +96,8 @@ scale = Vector2(0.6752525, 0.7074074)
 texture = ExtResource("2_6grx1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1772657246]
-position = Vector2(912.99994, 390.99997)
-scale = Vector2(3.62, 3.62)
+position = Vector2(924, 365.00003)
+scale = Vector2(3.9918182, 3.9918187)
 texture = ExtResource("3_keb55")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1216522796]
@@ -98,7 +107,40 @@ sprite_frames = SubResource("SpriteFrames_kqtph")
 frame_progress = 0.19861811
 speed_scale = 2.0
 
-[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=178966897]
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1134819755]
+position = Vector2(802, 517)
+scale = Vector2(0.6122287, 0.61222875)
+texture = ExtResource("6_6grx1")
+hframes = 5
+frame = 3
+
+[node name="Panel" type="Panel" parent="." unique_id=585227963]
+offset_left = 394.0
+offset_top = 326.0
+offset_right = 475.0
+offset_bottom = 395.0
+
+[node name="Małpa" type="Node" parent="." unique_id=660473864]
+
+[node name="Sprite2D3" type="Sprite2D" parent="Małpa" unique_id=178966897]
 position = Vector2(242, 411)
 scale = Vector2(3.682, 3.857)
 texture = ExtResource("5_q8xwb")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Małpa" unique_id=1490143197]
+position = Vector2(352.00003, 514)
+scale = Vector2(0.6122287, 0.61222875)
+texture = ExtResource("6_6grx1")
+flip_h = true
+hframes = 5
+frame = 1
+
+[node name="Area2D" type="Area2D" parent="Małpa" unique_id=1613975696]
+script = ExtResource("7_keb55")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Małpa/Area2D" unique_id=1588029680]
+position = Vector2(350.5, 501)
+shape = SubResource("RectangleShape2D_yy83c")
+
+[connection signal="mouse_entered" from="Małpa/Area2D" to="Małpa/Area2D" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Małpa/Area2D" to="Małpa/Area2D" method="_on_mouse_exited"]
