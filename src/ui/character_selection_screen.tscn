@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cki6unhv2on1u"]
+
+[ext_resource type="Script" uid="uid://droummnievgwt" path="res://src/ui/character_selection_screen.gd" id="1_7akwm"]
+[ext_resource type="PackedScene" uid="uid://ckp8xgviogio5" path="res://src/character_card.tscn" id="2_uilbg"]
+[ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/character_data.gd" id="3_uhjoy"]
+[ext_resource type="Resource" uid="uid://cpvmt07d4mfrm" path="res://config/char_1.tres" id="4_5of2x"]
+[ext_resource type="Resource" uid="uid://c8h7limbpvf0x" path="res://config/char_2.tres" id="5_4g4ud"]
+[ext_resource type="Resource" uid="uid://cwpbpe8ld0byj" path="res://config/char_3.tres" id="6_ll44t"]
+[ext_resource type="Resource" uid="uid://b00n0s8pw5064" path="res://config/char_4.tres" id="7_opmo4"]
+[ext_resource type="Resource" uid="uid://b4bus3hc2hi6x" path="res://config/char_5.tres" id="8_l87cw"]
+
+[node name="CharacterSelectionScreen" type="Control" unique_id=1695392664]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7akwm")
+card_scene = ExtResource("2_uilbg")
+available_characters = Array[ExtResource("3_uhjoy")]([ExtResource("4_5of2x"), ExtResource("5_4g4ud"), ExtResource("6_ll44t"), ExtResource("7_opmo4"), ExtResource("8_l87cw")])
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=166726802]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=777787693]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1927817889]
+layout_mode = 2
+
+[node name="CharContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=524744780]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=2038843602]
+layout_mode = 2
