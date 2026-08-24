@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_b23qx"]
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_bdvca"]
 
 [node name="Menu" type="Control" unique_id=2087695239]
 layout_mode = 3
@@ -16,7 +16,7 @@ offset_left = 254.0
 offset_top = 188.0
 offset_right = 924.0
 offset_bottom = 411.0
-theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 109
 text = "Beast of 5
 "
@@ -39,18 +39,18 @@ vertical = true
 
 [node name="Play" type="Button" parent="BoxContainer" unique_id=969795240]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 30
 text = "PLAY"
 
 [node name="Options" type="Button" parent="BoxContainer" unique_id=1835655881]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 30
 text = "Options"
 
 [node name="Exit" type="Button" parent="BoxContainer" unique_id=1609250785]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 30
 text = "EXIT"

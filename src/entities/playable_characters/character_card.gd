@@ -1,6 +1,6 @@
 extends PanelContainer
 
-# Sygnał wysyłany w górę (do Kontrolera), gdy gracz kliknie kartę
+# Customowy sygnał
 signal card_clicked(character_data: CharacterData)
 
 @onready var icon_rect: TextureRect = $VBoxContainer/IconRect
@@ -9,7 +9,6 @@ signal card_clicked(character_data: CharacterData)
 
 var data: CharacterData
 
-# Inicjalizacja wizualna przez Kontroler
 func setup(_data: CharacterData) -> void:
 	data = _data
 	icon_rect.texture = data.sprite_texture
@@ -19,14 +18,14 @@ func setup(_data: CharacterData) -> void:
 	click_button.pressed.connect(_on_button_pressed)
 
 func _on_button_pressed() -> void:
-	# Karta nie decyduje czy może dołączyć. Po prostu krzyczy "zostałam kliknięta!"
+	# Ziutek nie decyduje czy może "dołączyć"
 	card_clicked.emit(data)
 
-# Funkcja wywoływana przez Kontroler, aby zmienić wygląd karty
+# Funkcja wywoływana przez $Global/game_manager.gd
 func update_visual_state(is_selected: bool, is_roster_full: bool) -> void:
 	if is_selected:
-		# Zaznaczona karta robi się zielonkawa
-		modulate = Color(0.5, 1.0, 0.5)
+		# Zaznaczona karta
+		modulate = Color(0.343, 1.0, 0.765, 1.0)
 		click_button.disabled = false
 	else:
 		# Odznaczona wraca do normy

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cki6unhv2on1u"]
 
-[ext_resource type="Script" uid="uid://droummnievgwt" path="res://src/ui/character_selection_screen.gd" id="1_7akwm"]
-[ext_resource type="PackedScene" uid="uid://ckp8xgviogio5" path="res://src/character_card.tscn" id="2_uilbg"]
-[ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/character_data.gd" id="3_uhjoy"]
+[ext_resource type="Script" uid="uid://droummnievgwt" path="res://src/ui/lobby/character_selection_screen.gd" id="1_7akwm"]
+[ext_resource type="PackedScene" uid="uid://ckp8xgviogio5" path="res://src/entities/playable_characters/character_card.tscn" id="2_uilbg"]
+[ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="3_uhjoy"]
 [ext_resource type="Resource" uid="uid://cpvmt07d4mfrm" path="res://config/char_1.tres" id="4_5of2x"]
 [ext_resource type="Resource" uid="uid://c8h7limbpvf0x" path="res://config/char_2.tres" id="5_4g4ud"]
 [ext_resource type="Resource" uid="uid://cwpbpe8ld0byj" path="res://config/char_3.tres" id="6_ll44t"]

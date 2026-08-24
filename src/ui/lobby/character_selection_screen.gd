@@ -41,6 +41,5 @@ func _update_ui(current_party: Array[CharacterData]) -> void:
 		var is_selected = current_party.has(card.data)
 		card.update_visual_state(is_selected, is_full)
 		
-	# Aktualizacja tekstów i głównego przycisku
-	status_label.text = "Wybrano: %d / %d" % [current_party.size(), GameManager.MAX_PARTY_SIZE]
+	status_label.text = "Wybranx: %d / %d" % [current_party.size(), GameManager.MAX_PARTY_SIZE]
 	start_button.disabled = !is_full

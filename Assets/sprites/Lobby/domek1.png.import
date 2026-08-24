@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlrvouyrb1q82"
-path="res://.godot/imported/domek1.png-a568bdb5c315577a413dcc5f227c5bc3.ctex"
+path="res://.godot/imported/domek1.png-30f2381b3704c286b0a0b6f55b531199.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/Lobby/domek1.png"
-dest_files=["res://.godot/imported/domek1.png-a568bdb5c315577a413dcc5f227c5bc3.ctex"]
+source_file="res://assets/sprites/Lobby/domek1.png"
+dest_files=["res://.godot/imported/domek1.png-30f2381b3704c286b0a0b6f55b531199.ctex"]
 
 [params]
 

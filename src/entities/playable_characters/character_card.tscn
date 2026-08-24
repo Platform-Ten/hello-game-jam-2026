@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ckp8xgviogio5"]
 
-[ext_resource type="Script" uid="uid://c5cqjxlq33rwu" path="res://src/character_card.gd" id="1_oxyr8"]
+[ext_resource type="Script" uid="uid://c5cqjxlq33rwu" path="res://src/entities/playable_characters/character_card.gd" id="1_oxyr8"]
 [ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_bhpk1"]
 
 [node name="CharacterCard" type="PanelContainer" unique_id=2058065441]

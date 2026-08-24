@@ -1,5 +1,5 @@
 class_name CharacterData
-extends Resource
+extends Resource # Kocham pliki .tres
 
 enum ElementType { Q, W, E, R, T }
 enum BuffEffect { HEAL, SHIELD, PIERCE, POISON, NONE }

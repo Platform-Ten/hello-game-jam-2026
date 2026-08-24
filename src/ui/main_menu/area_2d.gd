@@ -1,5 +1,7 @@
 extends Area2D
 
+# To jest do menu.tscn>
+
 @export var focus_scale: Vector2 = Vector2(1.3, 1.3)
 var default_scale: Vector2
 

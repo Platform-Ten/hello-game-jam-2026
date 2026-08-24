@@ -24,8 +24,12 @@ GameManager="*uid://dq8y8e6jmll0u"
 
 folder_colors={
 "res://Assets/": "red",
-"res://Scene/": "green",
-"res://Script/": "blue"
+"res://assets/": "yellow",
+"res://config/": "teal",
+"res://docs/": "gray",
+"res://global/": "red",
+"res://src/": "blue",
+"res://src/ui/": "green"
 }
 
 [physics]

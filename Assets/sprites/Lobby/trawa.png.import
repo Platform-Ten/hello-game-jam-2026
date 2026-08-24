@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2ct74gjcb2at"
-path="res://.godot/imported/trawa.png-6ab91c0283a4b8a9c272147fee8e6f21.ctex"
+path="res://.godot/imported/trawa.png-cc7e14e6d59ed9fb61a1004ea465062e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/Lobby/trawa.png"
-dest_files=["res://.godot/imported/trawa.png-6ab91c0283a4b8a9c272147fee8e6f21.ctex"]
+source_file="res://assets/sprites/Lobby/trawa.png"
+dest_files=["res://.godot/imported/trawa.png-cc7e14e6d59ed9fb61a1004ea465062e.ctex"]
 
 [params]
 

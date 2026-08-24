@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://c8h7limbpvf0x"]
 
-[ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/character_data.gd" id="1_tcjwo"]
+[ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_tcjwo"]
 [ext_resource type="Texture2D" uid="uid://bp3bwrvgf2up2" path="res://icon1.svg" id="2_o2wd2"]
 
 [resource]
