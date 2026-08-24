@@ -11,8 +11,10 @@ config_version=5
 [application]
 
 config/name="Hello Game Jam 2026"
+run/main_scene="uid://cvo2luup0q5wd"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+boot_splash/minimum_display_time=2000
 
 [file_customization]
 
@@ -28,6 +30,7 @@ folder_colors={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"

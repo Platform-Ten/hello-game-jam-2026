@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://c235ykg18lhri"]
+
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_64fk6"]
+[ext_resource type="Texture2D" uid="uid://b2ct74gjcb2at" path="res://Assets/sprites/Lobby/trawa.png" id="2_6grx1"]
+[ext_resource type="Texture2D" uid="uid://dlrvouyrb1q82" path="res://Assets/sprites/Lobby/domek1.png" id="3_keb55"]
+[ext_resource type="Texture2D" uid="uid://y3d0u3e21ra" path="res://Assets/sprites/Lobby/fire.png" id="4_yy83c"]
+[ext_resource type="Texture2D" uid="uid://drr3cgxkh8dmq" path="res://Assets/sprites/Lobby/domek2.png" id="5_q8xwb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sbj8c"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(0, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0o1u"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(34, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pogwf"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(68, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atto6"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(102, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0d1wl"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(136, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wibw"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(170, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lkqhp"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(204, 0, 34, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbc4o"]
+atlas = ExtResource("4_yy83c")
+region = Rect2(238, 0, 34, 33)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kqtph"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sbj8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v0o1u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pogwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atto6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0d1wl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wibw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lkqhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbc4o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Lobby" type="Node2D" unique_id=241285708]
+
+[node name="Label" type="Label" parent="." unique_id=140798658]
+offset_left = 324.0
+offset_top = 95.0
+offset_right = 873.0
+offset_bottom = 145.0
+theme_override_fonts/font = ExtResource("1_64fk6")
+theme_override_font_sizes/font_size = 49
+text = "Choose your player"
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1435560295]
+position = Vector2(579, 308.00003)
+scale = Vector2(0.6752525, 0.7074074)
+texture = ExtResource("2_6grx1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1772657246]
+position = Vector2(912.99994, 390.99997)
+scale = Vector2(3.62, 3.62)
+texture = ExtResource("3_keb55")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1216522796]
+position = Vector2(576, 502)
+scale = Vector2(7.196, 7.196)
+sprite_frames = SubResource("SpriteFrames_kqtph")
+frame_progress = 0.19861811
+speed_scale = 2.0
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=178966897]
+position = Vector2(242, 411)
+scale = Vector2(3.682, 3.857)
+texture = ExtResource("5_q8xwb")
