@@ -12,7 +12,16 @@ config_version=5
 
 config/name="Hello Game Jam 2026"
 config/features=PackedStringArray("4.6", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://INNE/icon.svg"
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "red",
+"res://INNE/": "purple",
+"res://Scene/": "green",
+"res://Script/": "teal"
+}
 
 [physics]
 
