@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://t6wwqlpilqim"]
+
+[ext_resource type="Script" uid="uid://btq8ctpmh0qw6" path="res://src/levels/test_camera_controller.gd" id="1_1ky7t"]
+[ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_6o3kl"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_1ky7t"]
+sky_material = SubResource("ProceduralSkyMaterial_rs6d0")
+
+[sub_resource type="Environment" id="Environment_6o3kl"]
+background_mode = 2
+sky = SubResource("Sky_1ky7t")
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rs6d0"]
+albedo_color = Color(1, 1, 0.007843138, 1)
+uv1_triplanar = true
+
+[sub_resource type="Curve3D" id="Curve3D_6o3kl"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 1.2, 14, 0, 0, 0, 0, 0, 0, 0, 1.2, -14),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[node name="TestLevel" type="Node3D" unique_id=637251257]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2093976737]
+environment = SubResource("Environment_6o3kl")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=376993451]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=716002080]
+
+[node name="Floor" type="CSGBox3D" parent="CSGCombiner3D" unique_id=752766017]
+size = Vector3(4, 0.2, 20)
+material = SubResource("StandardMaterial3D_rs6d0")
+
+[node name="Wall1" type="CSGBox3D" parent="CSGCombiner3D" unique_id=744953087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+size = Vector3(0.2, 3, 30)
+
+[node name="Wall2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1680059232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+size = Vector3(0.2, 3, 30)
+
+[node name="Path3D" type="Path3D" parent="." unique_id=1432136094]
+curve = SubResource("Curve3D_6o3kl")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=817707074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 14)
+rotation_mode = 4
+loop = false
+
+[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D" unique_id=656718221]
+fov = 60.0
+script = ExtResource("1_1ky7t")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=2055642412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -10)
+modulate = Color(1, 0, 0, 1)
+billboard = 2
+texture = ExtResource("2_6o3kl")

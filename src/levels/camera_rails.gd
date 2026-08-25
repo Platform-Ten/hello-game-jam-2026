@@ -1,5 +1,6 @@
 class_name CameraRails
 extends Node3D
+## tutorial:	https://www.youtube.com/watch?v=N1lXsRgmVrg
 
 signal reach_checkpoint(checkpoint_id: String)
 
@@ -30,6 +31,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not path_follow:
 		return
+		
+	# --- KOD DO TESTOWANIA RUCHU KLAWIATURĄ ---
+	var is_pressing_forward = Input.is_action_pressed("ui_up") # Strzałka w górę lub 'W'
+	set_moving(is_pressing_forward)
+	# -----------------------------------------------
 		
 	_update_movement(delta)
 	_apply_juice_effects(delta)

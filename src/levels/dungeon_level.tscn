@@ -1,15 +1,35 @@
 [gd_scene format=3 uid="uid://cm8mq0lbrvtgh"]
 
-[ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/entities/camera_rails.gd" id="1_cb344"]
+[ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_cb344"]
 
-[sub_resource type="Curve3D" id="Curve3D_ue2df"]
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cb344"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_apu63"]
+sky_material = SubResource("ProceduralSkyMaterial_cb344")
+
+[sub_resource type="Environment" id="Environment_7slun"]
+background_mode = 2
+sky = SubResource("Sky_apu63")
+tonemap_mode = 2
+
+[sub_resource type="Curve3D" id="Curve3D_cb344"]
 
 [node name="DungeonLevel" type="Node3D" unique_id=5577268]
 
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1518168016]
+environment = SubResource("Environment_7slun")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1936808856]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
 [node name="Path3D" type="Path3D" parent="." unique_id=1592251496]
-curve = SubResource("Curve3D_ue2df")
+curve = SubResource("Curve3D_cb344")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=1556840163]
+transform = Transform3D(0.7271285, 0.07373592, -0.68252987, 0, 0.99421525, 0.10740826, 0.6865012, -0.07809963, 0.72292215, 0, 0, 0)
 rotation_mode = 4
 loop = false
 
@@ -17,6 +37,11 @@ loop = false
 script = ExtResource("1_cb344")
 
 [node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=653732549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
 fov = 60.0
 
 [node name="Enemies" type="Sprite3D" parent="." unique_id=126052504]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=988072896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3873291, -0.44482422, -3.963623)
+size = Vector3(3.8439941, 0.11035156, 8.927246)

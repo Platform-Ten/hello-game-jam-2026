@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_w1v3j")
 id = &"char_4"
-display_name = "Kupa"
+display_name = "Lizard"
 sprite_texture = ExtResource("2_kktsl")
 element = 3
 unique_effect = 4
