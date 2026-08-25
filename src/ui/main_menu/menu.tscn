@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_bdvca"]
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_bdvca"]
+[ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
+[ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
+[ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
 
 [node name="Menu" type="Control" unique_id=2087695239]
 layout_mode = 3
@@ -9,6 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ijych")
 
 [node name="Label" type="Label" parent="." unique_id=1769582756]
 layout_mode = 0
@@ -37,20 +41,104 @@ grow_vertical = 2
 alignment = 1
 vertical = true
 
-[node name="Play" type="Button" parent="BoxContainer" unique_id=969795240]
-layout_mode = 2
+[node name="Play" type="TextureButton" parent="." unique_id=129584906]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.47400004
+anchor_right = 0.372
+anchor_bottom = 0.57900006
+offset_left = 7.0
+offset_top = 31.847961
+offset_right = 66.45599
+offset_bottom = 60.807953
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+pivot_offset = Vector2(100, 0)
+texture_normal = ExtResource("3_308ss")
+script = ExtResource("4_laliy")
+
+[node name="Play" type="Button" parent="Play" unique_id=969795240]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99000007
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.5
+offset_right = -1.5258789e-05
+offset_bottom = -10.5
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 46
 text = "PLAY"
+flat = true
 
-[node name="Options" type="Button" parent="BoxContainer" unique_id=1835655881]
-layout_mode = 2
+[node name="Options" type="TextureButton" parent="." unique_id=1736005240]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.47400004
+anchor_right = 0.372
+anchor_bottom = 0.57900006
+offset_left = 188.0
+offset_top = 31.847961
+offset_right = 247.456
+offset_bottom = 60.807953
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+pivot_offset = Vector2(100, 0)
+texture_normal = ExtResource("3_308ss")
+script = ExtResource("4_laliy")
+
+[node name="Options" type="Button" parent="Options" unique_id=2097112449]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99000007
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.5
+offset_right = -1.5258789e-05
+offset_bottom = -10.5
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 46
 text = "Options"
+flat = true
 
-[node name="Exit" type="Button" parent="BoxContainer" unique_id=1609250785]
-layout_mode = 2
+[node name="Exit" type="TextureButton" parent="." unique_id=1075134182]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.47400004
+anchor_right = 0.372
+anchor_bottom = 0.57900006
+offset_left = 367.99994
+offset_top = 30.847961
+offset_right = 427.45593
+offset_bottom = 59.807953
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+pivot_offset = Vector2(100, 0)
+texture_normal = ExtResource("3_308ss")
+script = ExtResource("4_laliy")
+
+[node name="Exit" type="Button" parent="Exit" unique_id=764257525]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99000007
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.5
+offset_right = -1.5258789e-05
+offset_bottom = -10.5
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 46
 text = "EXIT"
+flat = true
