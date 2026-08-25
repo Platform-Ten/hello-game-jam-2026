@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bugsw6gf5r0ex"]
+
+[ext_resource type="Script" uid="uid://mc8c0c1rff81" path="res://src/ui/combat_screen.gd" id="1_rtxou"]
+
+[node name="CombatScreen" type="CanvasLayer" unique_id=1916083414]
+script = ExtResource("1_rtxou")
+
+[node name="Control" type="Control" parent="." unique_id=1793802640]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1267654406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.003921569)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1949148294]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="EnemyLabel" type="Label" parent="Control/VBoxContainer" unique_id=669699010]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnemyIcon" type="TextureRect" parent="Control/VBoxContainer" unique_id=1361129251]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PartyContainer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=799471475]
+layout_mode = 2
+alignment = 1
+
+[node name="AttackButton" type="Button" parent="Control/VBoxContainer" unique_id=1869299147]
+layout_mode = 2
+text = "ATAK!"
