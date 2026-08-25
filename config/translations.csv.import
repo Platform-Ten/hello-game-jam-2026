@@ -6,10 +6,10 @@ uid="uid://bned5rssax4w5"
 
 [deps]
 
-files=["res://config/translations.en.translation", "res://config/translations.en.translation"]
+files=["res://INNE/config/translations.en.translation", "res://INNE/config/translations.en.translation"]
 
 source_file="res://config/translations.csv"
-dest_files=["res://config/translations.en.translation", "res://config/translations.en.translation"]
+dest_files=["res://INNE/config/translations.en.translation", "res://INNE/config/translations.en.translation"]
 
 [params]
 
