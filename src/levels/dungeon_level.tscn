@@ -16,6 +16,8 @@ tonemap_mode = 2
 
 [sub_resource type="Curve3D" id="Curve3D_cb344"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_cb344"]
+
 [node name="DungeonLevel" type="Node3D" unique_id=5577268]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1518168016]
@@ -36,6 +38,14 @@ loop = false
 [node name="CameraRig" type="Node3D" parent="Path3D/PathFollow3D" unique_id=2001122210]
 script = ExtResource("1_cb344")
 
+[node name="Zderzak" type="Area3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=864454566]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 3.7252903e-09, 0, 0, 1, 0, 0, 0)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Path3D/PathFollow3D/CameraRig/Zderzak" unique_id=1165643485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+shape = SubResource("BoxShape3D_cb344")
+
 [node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=653732549]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
 fov = 60.0
@@ -45,3 +55,5 @@ fov = 60.0
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=988072896]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3873291, -0.44482422, -3.963623)
 size = Vector3(3.8439941, 0.11035156, 8.927246)
+
+[connection signal="area_entered" from="Path3D/PathFollow3D/CameraRig/Zderzak" to="Path3D/PathFollow3D/CameraRig" method="_on_zderzak_area_entered"]

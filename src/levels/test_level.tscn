@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://t6wwqlpilqim"]
 
-[ext_resource type="Script" uid="uid://btq8ctpmh0qw6" path="res://src/levels/test_camera_controller.gd" id="1_1ky7t"]
-[ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_6o3kl"]
+[ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_6o3kl"]
+[ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemies/enemy_encounter.tscn" id="2_6o3kl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -25,6 +25,8 @@ _data = {
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hdcac"]
 
 [node name="TestLevel" type="Node3D" unique_id=637251257]
 
@@ -57,12 +59,25 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 14)
 rotation_mode = 4
 loop = false
 
-[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D" unique_id=656718221]
-fov = 60.0
-script = ExtResource("1_1ky7t")
+[node name="CameraRig" type="Node3D" parent="Path3D/PathFollow3D" unique_id=1416174710]
+script = ExtResource("1_6o3kl")
 
-[node name="Sprite3D" type="Sprite3D" parent="." unique_id=2055642412]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -10)
-modulate = Color(1, 0, 0, 1)
-billboard = 2
-texture = ExtResource("2_6o3kl")
+[node name="Zderzak" type="Area3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=494943930]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 3.7252903e-09, 0, 0, 1, 0, 0, 0)
+collision_layer = 4
+collision_mask = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Path3D/PathFollow3D/CameraRig/Zderzak" unique_id=763475098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+shape = SubResource("BoxShape3D_hdcac")
+
+[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=828183514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
+fov = 60.0
+
+[node name="EnemyEncounter" parent="." unique_id=1724587407 instance=ExtResource("2_6o3kl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.105176, 0)
+
+[connection signal="area_entered" from="Path3D/PathFollow3D/CameraRig/Zderzak" to="Path3D/PathFollow3D/CameraRig" method="_on_zderzak_area_entered"]
+
+[editable path="EnemyEncounter"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cqcn1td6jk0tr"]
+
+[ext_resource type="Script" uid="uid://q80i5h331a5j" path="res://src/entities/enemies/enemy_encounter.gd" id="1_lhc3n"]
+[ext_resource type="Resource" uid="uid://46ky414cmenh" path="res://config/enemy_1.tres" id="2_fil4t"]
+[ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_livm7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fil4t"]
+size = Vector3(2.5, 2.5, 2.5)
+
+[node name="EnemyEncounter" type="Node3D" unique_id=1724587407]
+script = ExtResource("1_lhc3n")
+enemy_data = ExtResource("2_fil4t")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=2124410471]
+modulate = Color(1, 0, 0, 1)
+billboard = 2
+texture = ExtResource("2_livm7")
+
+[node name="EnemyTrigger" type="Area3D" parent="." unique_id=1090494729 groups=["enemy_trigger"]]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyTrigger" unique_id=1112218352]
+shape = SubResource("BoxShape3D_fil4t")
+debug_color = Color(0.56347203, 0.55903816, 7.70092e-07, 0.41960785)

@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_bdvca"]
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_bdvca"]
 [ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
+<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://iscuadehnh6e" path="res://Assets/Menu/background1.png" id="2_4ubwh"]
 [ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
+=======
+[ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://assets/Menu/tabliczka.png" id="3_308ss"]
+>>>>>>> 2b4befbdc1f32d4fed9157fc72589adcf7a59359
 [ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
 [ext_resource type="Texture2D" uid="uid://b6cdiry405tsl" path="res://Assets/Menu/tabliczka-expor2t.png" id="5_laliy"]
 [ext_resource type="Texture2D" uid="uid://bckq516wh28a5" path="res://Assets/Menu/naazwa2.png" id="6_4ubwh"]
