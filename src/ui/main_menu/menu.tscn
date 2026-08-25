@@ -2,8 +2,15 @@
 
 [ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_bdvca"]
 [ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
+<<<<<<< HEAD
+[ext_resource type="Texture2D" uid="uid://iscuadehnh6e" path="res://Assets/Menu/background1.png" id="2_4ubwh"]
+[ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
+=======
 [ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://assets/Menu/tabliczka.png" id="3_308ss"]
+>>>>>>> 2b4befbdc1f32d4fed9157fc72589adcf7a59359
 [ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
+[ext_resource type="Texture2D" uid="uid://b6cdiry405tsl" path="res://Assets/Menu/tabliczka-expor2t.png" id="5_laliy"]
+[ext_resource type="Texture2D" uid="uid://bckq516wh28a5" path="res://Assets/Menu/naazwa2.png" id="6_4ubwh"]
 
 [node name="Menu" type="Control" unique_id=2087695239]
 layout_mode = 3
@@ -14,7 +21,15 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ijych")
 
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=744066578]
+layout_mode = 0
+offset_left = 1.0
+offset_right = 1153.0
+offset_bottom = 649.0
+texture = ExtResource("2_4ubwh")
+
 [node name="Label" type="Label" parent="." unique_id=1769582756]
+visible = false
 layout_mode = 0
 offset_left = 254.0
 offset_top = 188.0
@@ -41,25 +56,30 @@ grow_vertical = 2
 alignment = 1
 vertical = true
 
-[node name="Play" type="TextureButton" parent="." unique_id=129584906]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.25
-anchor_top = 0.47400004
-anchor_right = 0.372
-anchor_bottom = 0.57900006
-offset_left = 7.0
-offset_top = 31.847961
-offset_right = 66.45599
-offset_bottom = 60.807953
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.7, 0.7)
-pivot_offset = Vector2(100, 0)
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1574870121]
+layout_mode = 0
+offset_left = 213.0
+offset_top = 135.0
+offset_right = 495.0
+offset_bottom = 195.0
+scale = Vector2(2.57, 2.57)
+texture = ExtResource("6_4ubwh")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=170812815]
+layout_mode = 0
+offset_left = 305.0
+offset_top = 330.0
+offset_right = 1050.0
+offset_bottom = 427.0
+scale = Vector2(0.765, 0.765)
+theme_override_constants/separation = 35
+
+[node name="Play" type="TextureButton" parent="HBoxContainer" unique_id=129584906]
+layout_mode = 2
 texture_normal = ExtResource("3_308ss")
 script = ExtResource("4_laliy")
 
-[node name="Play" type="Button" parent="Play" unique_id=969795240]
+[node name="Play" type="Button" parent="HBoxContainer/Play" unique_id=969795240]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.99000007
@@ -72,36 +92,23 @@ mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 46
-text = "PLAY"
+text = "Play"
 flat = true
 
-[node name="Options" type="TextureButton" parent="." unique_id=1736005240]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.25
-anchor_top = 0.47400004
-anchor_right = 0.372
-anchor_bottom = 0.57900006
-offset_left = 188.0
-offset_top = 31.847961
-offset_right = 247.456
-offset_bottom = 60.807953
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.7, 0.7)
-pivot_offset = Vector2(100, 0)
-texture_normal = ExtResource("3_308ss")
+[node name="Options" type="TextureButton" parent="HBoxContainer" unique_id=1736005240]
+layout_mode = 2
+texture_normal = ExtResource("5_laliy")
 script = ExtResource("4_laliy")
 
-[node name="Options" type="Button" parent="Options" unique_id=2097112449]
+[node name="Options" type="Button" parent="HBoxContainer/Options" unique_id=2097112449]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.99000007
 anchor_bottom = 1.0
-offset_left = 6.0
-offset_top = 6.5
-offset_right = -1.5258789e-05
-offset_bottom = -10.5
+offset_left = -9.285731
+offset_top = 8.571445
+offset_right = -0.2857666
+offset_bottom = -8.428558
 mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
@@ -109,25 +116,12 @@ theme_override_font_sizes/font_size = 46
 text = "Options"
 flat = true
 
-[node name="Exit" type="TextureButton" parent="." unique_id=1075134182]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.25
-anchor_top = 0.47400004
-anchor_right = 0.372
-anchor_bottom = 0.57900006
-offset_left = 367.99994
-offset_top = 30.847961
-offset_right = 427.45593
-offset_bottom = 59.807953
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.7, 0.7)
-pivot_offset = Vector2(100, 0)
+[node name="Exit" type="TextureButton" parent="HBoxContainer" unique_id=1075134182]
+layout_mode = 2
 texture_normal = ExtResource("3_308ss")
 script = ExtResource("4_laliy")
 
-[node name="Exit" type="Button" parent="Exit" unique_id=764257525]
+[node name="Exit" type="Button" parent="HBoxContainer/Exit" unique_id=764257525]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.99000007
@@ -140,8 +134,8 @@ mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_bdvca")
 theme_override_font_sizes/font_size = 46
-text = "EXIT"
+text = "Exit"
 flat = true
 
-[connection signal="pressed" from="Options" to="." method="_on_options_pressed"]
-[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="HBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="HBoxContainer/Exit" to="." method="_on_exit_pressed"]
