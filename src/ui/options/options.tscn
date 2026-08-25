@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c48b85lgxaxjv"]
+
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_jye21"]
+[ext_resource type="Script" uid="uid://b7h55emvqfmj6" path="res://src/ui/options/options.gd" id="1_wnpl8"]
+
+[node name="Options" type="Control" unique_id=1719740571]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wnpl8")
+
+[node name="Options" type="Label" parent="." unique_id=1868930281]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.096
+anchor_right = 1.0
+anchor_bottom = 0.19900002
+offset_top = -0.20800018
+offset_bottom = 0.04798889
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 66
+text = "Options"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1771315962]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.92
+anchor_top = 0.045
+anchor_right = 0.96400005
+anchor_bottom = 0.15900001
+offset_left = 0.16003418
+offset_top = -0.16000175
+offset_right = 0.47192383
+offset_bottom = -0.03200531
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+text = "x"
+flat = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
