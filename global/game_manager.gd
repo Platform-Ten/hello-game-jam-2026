@@ -1,7 +1,12 @@
 extends Node
+## Globalny skrypt, autoload. Stan gry, wybrane 3 postacie, postęp
+##
+## Odpowiada za całą matematykę w tle lub większość.. ,
+## rozwinięcia w komentarzach.
 
 signal party_updated(active_party: Array[CharacterData])
 
+## Stała odpowiadająca za rozmiar drużyny
 const MAX_PARTY_SIZE = 3
 var active_party: Array[CharacterData] = []
 
@@ -13,7 +18,7 @@ func toggle_character(character: CharacterData) -> void:
 	elif active_party.size() < MAX_PARTY_SIZE:
 		active_party.append(character)
 		
-	# Signal do każdego systemu
+	# Customowy Signal
 	party_updated.emit(active_party)
 
 #signal character_hp_changed(character_id: StringName, new_hp: int)
