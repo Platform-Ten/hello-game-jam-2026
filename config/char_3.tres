@@ -9,5 +9,5 @@ id = &"char_3"
 display_name = "Scissors"
 sprite_texture = ExtResource("2_wn787")
 element = 2
-unique_effect = 4
+symbiosis_effect = 2
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

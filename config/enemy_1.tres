@@ -8,6 +8,6 @@ script = ExtResource("1_yubyp")
 id = &"enemy_1"
 display_name = "Wróg"
 sprite_texture = ExtResource("2_jsayj")
-unique_effect = 4
+symbiosis_effect = 4
 max_hp = 1
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

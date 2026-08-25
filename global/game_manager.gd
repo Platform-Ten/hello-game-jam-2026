@@ -6,42 +6,30 @@ extends Node
 
 ## Customowy sygnał, odpowiada za sprawdzanie najpierw czy postać została dodana do drużyny, czy też zginęła w walce.
 signal party_updated(active_party: Array[CharacterData])
+signal party_hp_changed(current_hp: int)
+signal game_over
 
 ## Stała odpowiadająca za rozmiar drużyny.
 ## Gracze uwielbiają trójki, więc się ich trzymamy.
 const MAX_PARTY_SIZE = 3
 var active_party: Array[CharacterData] = []
+var max_party_hp: int = 3
+var current_party_hp: int = 3
+
+## System życia drużyny
+func take_damage(amount: int = 1) -> void:
+	current_party_hp -= amount
+	party_hp_changed.emit(current_party_hp)
+	
+	if current_party_hp <= 0:
+		game_over.emit()
 
 func toggle_character(character: CharacterData) -> void:
-	# Jeśli postać jest już w drużynie, usuń ją (odznacz)
+	# Jeśli postać jest już w drużynie, to ją usuwa
 	if active_party.has(character):
 		active_party.erase(character)
-	# W przeciwnym razie, jeśli jest miejsce, dodaj (zaznacz)
+	# W przeciwnym razie, jeśli jest miejsce, ją dodaje
 	elif active_party.size() < MAX_PARTY_SIZE:
 		active_party.append(character)
 		
-	# Customowy Signal
 	party_updated.emit(active_party)
-
-#signal character_hp_changed(character_id: StringName, new_hp: int)
-#signal character_died(character_id: StringName)
-#
-#var active_party: Array[CharacterData] = []
-#var party_hp: Dictionary = {}
-#
-#func add_to_party(character: CharacterData) -> bool:
-	#if active_party.size() >= 3 or active_party.has(character):
-		#return false
-		#
-	#active_party.append(character)
-	#party_hp[character.id] = character.max_hp
-	#party_updated.emit(active_party)
-	#return true
-#
-#func take_damage(character_id: StringName, amount: int) -> void:
-	#if party_hp.has(character_id):
-		#party_hp[character_id] -= amount
-		#character_hp_changed.emit(character_id, party_hp[character_id])
-		#
-		#if party_hp[character_id] <= 0:
-			#character_died.emit(character_id)

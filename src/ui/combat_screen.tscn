@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://bugsw6gf5r0ex"]
 
 [ext_resource type="Script" uid="uid://mc8c0c1rff81" path="res://src/ui/combat_screen.gd" id="1_rtxou"]
+[ext_resource type="PackedScene" uid="uid://ckp8xgviogio5" path="res://src/entities/playable_characters/character_card.tscn" id="2_gt4h6"]
 
 [node name="CombatScreen" type="CanvasLayer" unique_id=1916083414]
 script = ExtResource("1_rtxou")
+card_scene = ExtResource("2_gt4h6")
 
 [node name="Control" type="Control" parent="." unique_id=1793802640]
 layout_mode = 3

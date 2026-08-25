@@ -20,7 +20,7 @@ func _ready() -> void:
 # Funkcja wywoływana, gdy kamera uderzy w trigger przeciwnika
 func start_combat(enemy: CharacterData) -> void:
 	current_enemy = enemy
-	enemy_label.text = "Przeciwnik: " + enemy.display_name
+	enemy_label.text = "Cwel: " + enemy.display_name
 	enemy_icon.texture = enemy.sprite_texture
 	
 	selected_for_symbiosis.clear()
@@ -38,7 +38,7 @@ func _generate_party_cards() -> void:
 	# Zabezpieczenie na czas testów, jeśli pominąłeś Lobby
 	var party = GameManager.active_party
 	if party.is_empty():
-		printerr("UWAGA: Drużyna jest pusta! Zagraj przez Lobby lub dodaj mock-dane.")
+		printerr("ERROR")
 		return
 
 	# Generowanie 3 kart dla postaci z drużyny
@@ -78,13 +78,17 @@ func _update_cards_visuals() -> void:
 ## Wykonanie ataku
 func _on_attack_pressed() -> void:
 	print("Atakujemy ", current_enemy.display_name, " używając: ", selected_for_symbiosis[0].display_name, " oraz ", selected_for_symbiosis[1].display_name)
-	
-	# Ukrywamy UI na czas animacji ataku/rozpatrywania
 	ui_control.visible = false
 	
-	# Wysyłamy dane do systemu KPN
-	CombatResolver.resolve_symbiosis_attack(
+	CombatResolver.resolve_attack( # <--- POPRAWIONA NAZWA
 		selected_for_symbiosis[0],
 		selected_for_symbiosis[1],
 		current_enemy
 	)
+	
+## Funkcja wywoływana z poziomu, gdy gracz przegra atak i dostanie obrażenia
+func reset_for_retry() -> void:
+	ui_control.visible = true # Upewniamy się, że UI wróciło po animacji
+	selected_for_symbiosis.clear()
+	attack_button.disabled = true
+	_update_cards_visuals()

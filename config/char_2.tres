@@ -9,5 +9,5 @@ id = &"char_2"
 display_name = "Paper"
 sprite_texture = ExtResource("2_o2wd2")
 element = 1
-unique_effect = 4
+symbiosis_effect = 1
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

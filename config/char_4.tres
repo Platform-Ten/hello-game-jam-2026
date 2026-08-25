@@ -9,5 +9,5 @@ id = &"char_4"
 display_name = "Lizard"
 sprite_texture = ExtResource("2_kktsl")
 element = 3
-unique_effect = 4
+symbiosis_effect = 3
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

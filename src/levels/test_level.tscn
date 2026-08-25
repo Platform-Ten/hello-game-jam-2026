@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://t6wwqlpilqim"]
 
 [ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_6o3kl"]
+[ext_resource type="Script" uid="uid://dka78rufaqk3f" path="res://src/levels/test_level.gd" id="1_hdcac"]
 [ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemies/enemy_encounter.tscn" id="2_6o3kl"]
+[ext_resource type="PackedScene" uid="uid://bugsw6gf5r0ex" path="res://src/ui/combat_screen.tscn" id="4_br53r"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -29,6 +31,7 @@ point_count = 2
 [sub_resource type="BoxShape3D" id="BoxShape3D_hdcac"]
 
 [node name="TestLevel" type="Node3D" unique_id=637251257]
+script = ExtResource("1_hdcac")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2093976737]
 environment = SubResource("Environment_6o3kl")
@@ -77,6 +80,8 @@ fov = 60.0
 
 [node name="EnemyEncounter" parent="." unique_id=1724587407 instance=ExtResource("2_6o3kl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.105176, 0)
+
+[node name="CombatScreen" parent="." unique_id=1916083414 instance=ExtResource("4_br53r")]
 
 [connection signal="area_entered" from="Path3D/PathFollow3D/CameraRig/Zderzak" to="Path3D/PathFollow3D/CameraRig" method="_on_zderzak_area_entered"]
 

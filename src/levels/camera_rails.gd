@@ -2,7 +2,7 @@ class_name CameraRails
 extends Node3D
 ## tutorial:	https://www.youtube.com/watch?v=N1lXsRgmVrg
 
-signal encounter_reached(enemy_data: CharacterData)
+signal encounter_reached(encounter_node: Node3D)
 
 @export_group("Movement speed")
 ## Podstawowa prędkość poruszania się "po szynach" (jednostki/sekundę)
@@ -85,4 +85,4 @@ func _on_zderzak_area_entered(area: Area3D) -> void:
 		target_speed = 0.0
 		
 		encounter_node.disable_trigger()
-		encounter_reached.emit(encounter_node.enemy_data)
+		encounter_reached.emit(encounter_node)

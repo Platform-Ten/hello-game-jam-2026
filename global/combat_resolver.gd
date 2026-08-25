@@ -54,7 +54,7 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 
 	# 3. Zapakowanie wyniku ataku
 	var result = {
-		"+": is_success,
+		"success": is_success,
 		"symbioza": symbiosis_name,
 		"efekt": triggered_effects,
 		"postacie": [char_a.id, char_b.id]
