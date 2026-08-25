@@ -2,7 +2,7 @@ extends Node3D
 
 @export var enemy_data: CharacterData
 @onready var sprite_3d: Sprite3D = $Sprite3D
-@onready var trigger_collision: CollisionShape3D = $EncounterTrigger/CollisionShape3D
+@onready var trigger_collision: CollisionShape3D = $EnemyTrigger/CollisionShape3D
 
 func _ready() -> void:
 	if enemy_data:

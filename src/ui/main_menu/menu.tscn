@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_bdvca"]
+[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_bdvca"]
 [ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
-[ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
+[ext_resource type="Texture2D" uid="uid://c6xfi88jklv0c" path="res://assets/Menu/tabliczka.png" id="3_308ss"]
 [ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
 
 [node name="Menu" type="Control" unique_id=2087695239]

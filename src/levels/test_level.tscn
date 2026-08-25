@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://t6wwqlpilqim"]
 
 [ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_6o3kl"]
+[ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemies/enemy_encounter.tscn" id="2_6o3kl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -74,4 +75,9 @@ shape = SubResource("BoxShape3D_hdcac")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
 fov = 60.0
 
+[node name="EnemyEncounter" parent="." unique_id=1724587407 instance=ExtResource("2_6o3kl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.105176, 0)
+
 [connection signal="area_entered" from="Path3D/PathFollow3D/CameraRig/Zderzak" to="Path3D/PathFollow3D/CameraRig" method="_on_zderzak_area_entered"]
+
+[editable path="EnemyEncounter"]
