@@ -2,8 +2,98 @@
 
 [ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_jye21"]
 [ext_resource type="Script" uid="uid://b7h55emvqfmj6" path="res://src/ui/options/options.gd" id="1_wnpl8"]
+[ext_resource type="Texture2D" uid="uid://mx7nv0eh7gxq" path="res://Assets/Menu/kartka.png" id="2_63ebd"]
+
+[sub_resource type="Shader" id="Shader_63ebd"]
+code = "shader_type canvas_item;
+
+// Postęp spalania (0.0 - czysty, 1.0 - spalony)
+uniform float burn_progress : hint_range(0.0, 1.0) = 0.0;
+
+// Kolory żaru i dymu (zmień na leśne/ogniste barwy)
+uniform vec4 ember_color : source_color = vec4(1.0, 0.6, 0.1, 1.0); // Pomarańczowy żar
+uniform vec4 smoke_color : source_color = vec4(0.2, 0.2, 0.2, 1.0); // Ciemny dym
+
+// Tekstura szumu (użyj wbudowanego w Godocie OpenSimplexNoise, jeśli nie masz innej)
+uniform sampler2D noise_texture : filter_nearest;
+
+void fragment() {
+	// Pobieramy kolor tekstu z kanału alfa (bo to czcionka)
+	vec4 text_color = texture(TEXTURE, UV);
+	
+	// Pobieramy szum, żeby wiedzieć, gdzie palić
+	float noise_val = texture(noise_texture, UV + SCREEN_UV * 0.1).r;
+	
+	// Obliczamy maskę spalania
+	// Dodajemy lekki ruch w górę (UV.y * burn_progress), żeby dym unosił się podczas palenia
+	float burn_mask = noise_val * (1.0 + burn_progress * 2.0) - burn_progress;
+	burn_mask = clamp(burn_mask, 0.0, 1.0);
+	
+	// Jeśli maska jest mniejsza niż zero, piksel znika
+	if (burn_mask <= 0.0) {
+		discard;
+	}
+	
+	// Rysujemy żar na krawędzi spalania
+	float ember_edge = step(burn_mask, 0.05);
+	
+	// Rysujemy dym powyżej krawędzi
+	float smoke_area = step(burn_mask, 0.3) - ember_edge;
+	
+	// Ustawiamy kolor końcowy
+	COLOR = text_color;
+	
+	// Mieszamy kolor tekstu z kolorem żaru na krawędzi
+	COLOR.rgb = mix(COLOR.rgb, ember_color.rgb, ember_edge);
+	
+	// Mieszamy to, co zostało, z kolorem dymu, zwiększając przezroczystość w dymie
+	COLOR.rgb = mix(COLOR.rgb, smoke_color.rgb, smoke_area * 0.8);
+	COLOR.a = COLOR.a * (1.0 - smoke_area * burn_progress * 0.5); // Dym lekko zanika
+}"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ana63"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8e6ri"]
+noise = SubResource("FastNoiseLite_ana63")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8e6ri"]
+shader = SubResource("Shader_63ebd")
+shader_parameter/burn_progress = 1.0
+shader_parameter/ember_color = Color(1, 0.6, 0.1, 1)
+shader_parameter/smoke_color = Color(0.2, 0.2, 0.2, 1)
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_8e6ri")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xvfpn"]
+shader = SubResource("Shader_63ebd")
+shader_parameter/burn_progress = 0.0
+shader_parameter/ember_color = Color(1, 0.6, 0.1, 1)
+shader_parameter/smoke_color = Color(0.2, 0.2, 0.2, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_63ebd"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_bottom = 4
+border_color = Color(0.46666667, 0.26666668, 0.039215688, 1)
+border_blend = true
+
+[sub_resource type="GDScript" id="GDScript_63ebd"]
+
+[sub_resource type="GDScript" id="GDScript_8e6ri"]
+script/source = "extends ColorRect
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
 
 [node name="Options" type="Control" unique_id=1719740571]
+material = SubResource("ShaderMaterial_8e6ri")
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,38 +102,137 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_wnpl8")
 
-[node name="Options" type="Label" parent="." unique_id=1868930281]
+[node name="KartkaPanel" type="TextureRect" parent="." unique_id=1319905891]
+layout_mode = 0
+offset_left = -13.000061
+offset_top = -12.0
+offset_right = 779.99994
+offset_bottom = 434.0
+scale = Vector2(1.52, 1.52)
+texture = ExtResource("2_63ebd")
+
+[node name="GlowneMenu" type="VBoxContainer" parent="KartkaPanel" unique_id=790125626]
+material = SubResource("ShaderMaterial_xvfpn")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -107.026276
+offset_top = -89.44736
+offset_right = 245.97375
+offset_bottom = 296.5526
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.55, 0.55)
+
+[node name="Graphic" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=258685926]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_colors/font_focus_color = Color(0.46666667, 0.2627451, 0.039215688, 1)
+theme_override_colors/font_pressed_color = Color(0.46666667, 0.26666668, 0.039215688, 1)
+theme_override_colors/font_hover_color = Color(0.46666667, 0.26666668, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+theme_override_styles/focus = SubResource("StyleBoxFlat_63ebd")
+text = "Graphic"
+flat = true
+icon_alignment = 1
+script = SubResource("GDScript_63ebd")
+
+[node name="Kreska" type="ColorRect" parent="KartkaPanel/GlowneMenu/Graphic" unique_id=1245756417]
+visible = false
+layout_mode = 0
+offset_left = 11.688312
+offset_top = 64.93504
+offset_right = 328.57144
+offset_bottom = 68.57143
+color = Color(0.5411765, 0.3137255, 0.050980393, 0.6627451)
+script = SubResource("GDScript_8e6ri")
+
+[node name="Audio" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1939438302]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+text = "Audio"
+flat = true
+
+[node name="Controls" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1342728528]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+text = "Controls"
+flat = true
+
+[node name="Credits" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=626138530]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+text = "Credits"
+flat = true
+
+[node name="Language" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=808109300]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_font_sizes/font_size = 65
+text = "Language"
+flat = true
+
+[node name="PodmenuUstawien" type="VBoxContainer" parent="KartkaPanel" unique_id=853219844]
+visible = false
+layout_mode = 0
+offset_left = 296.05267
+offset_top = 124.3421
+offset_right = 336.05267
+offset_bottom = 164.3421
+
+[node name="Options_Label" type="Label" parent="." unique_id=1868930281]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.096
 anchor_right = 1.0
 anchor_bottom = 0.19900002
-offset_top = -0.20800018
-offset_bottom = 0.04798889
+offset_left = -2.0
+offset_top = 26.792
+offset_right = -2.000122
+offset_bottom = 47.85399
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
 theme_override_fonts/font = ExtResource("1_jye21")
 theme_override_font_sizes/font_size = 66
-text = "Options"
+text = "OPTIONS"
 horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="." unique_id=1771315962]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.92
-anchor_top = 0.045
-anchor_right = 0.96400005
-anchor_bottom = 0.15900001
-offset_left = 0.16003418
-offset_top = -0.16000175
-offset_right = 0.47192383
-offset_bottom = -0.03200531
+anchor_left = 0.808
+anchor_top = 0.093
+anchor_right = 0.85200006
+anchor_bottom = 0.20700002
+offset_left = 0.18395996
+offset_top = -0.26399994
+offset_right = 16.291931
+offset_bottom = 22.891998
 grow_horizontal = 0
 grow_vertical = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
 theme_override_fonts/font = ExtResource("1_jye21")
 theme_override_font_sizes/font_size = 65
 text = "x"
 flat = true
 
+[connection signal="mouse_entered" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_mouse_entered"]
+[connection signal="mouse_exited" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_mouse_exited"]
+[connection signal="pressed" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_pressed"]
+[connection signal="pressed" from="KartkaPanel/GlowneMenu/Audio" to="." method="_on_audio_pressed"]
+[connection signal="pressed" from="KartkaPanel/GlowneMenu/Controls" to="." method="_on_controls_pressed"]
+[connection signal="pressed" from="KartkaPanel/GlowneMenu/Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="KartkaPanel/GlowneMenu/Language" to="." method="_on_language_pressed"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
