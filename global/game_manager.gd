@@ -1,12 +1,14 @@
 extends Node
-## Globalny skrypt, autoload. Stan gry, wybrane 3 postacie, postęp
+## Globalny skrypt, autoload. Stan gry, wybrane 3 postacie i postęp.
 ##
-## Odpowiada za całą matematykę w tle lub większość.. ,
-## rozwinięcia w komentarzach.
+## Odpowiada za całą matematykę w tle lub większość,
+## do rozwinięcia w komentarzach.
 
+## Customowy sygnał, odpowiada za sprawdzanie najpierw czy postać została dodana do drużyny, czy też zginęła w walce.
 signal party_updated(active_party: Array[CharacterData])
 
-## Stała odpowiadająca za rozmiar drużyny
+## Stała odpowiadająca za rozmiar drużyny.
+## Gracze uwielbiają trójki, więc się ich trzymamy.
 const MAX_PARTY_SIZE = 3
 var active_party: Array[CharacterData] = []
 

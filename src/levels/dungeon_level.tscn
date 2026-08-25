@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cm8mq0lbrvtgh"]
+
+[ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/entities/camera_rails.gd" id="1_cb344"]
+
+[sub_resource type="Curve3D" id="Curve3D_ue2df"]
+
+[node name="DungeonLevel" type="Node3D" unique_id=5577268]
+
+[node name="Path3D" type="Path3D" parent="." unique_id=1592251496]
+curve = SubResource("Curve3D_ue2df")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=1556840163]
+rotation_mode = 4
+loop = false
+
+[node name="CameraRig" type="Node3D" parent="Path3D/PathFollow3D" unique_id=2001122210]
+script = ExtResource("1_cb344")
+
+[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/CameraRig" unique_id=653732549]
+fov = 60.0
+
+[node name="Enemies" type="Sprite3D" parent="." unique_id=126052504]
