@@ -1,5 +1,6 @@
 class_name CharacterData
 extends Resource # Kocham pliki .tres
+## Customowy plik `Resource`, czyli `.tres` do przechowywania danych o grywalnych i wrogich postaciach.
 
 enum ElementType { Q, W, E, R, T }
 enum BuffEffect { HEAL, SHIELD, PIERCE, POISON, NONE }
