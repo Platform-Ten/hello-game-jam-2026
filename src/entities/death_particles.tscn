@@ -1,16 +1,34 @@
 [gd_scene format=3 uid="uid://b7g7f4xatlxx4"]
 
 [ext_resource type="Script" uid="uid://pf0p27lorkrn" path="res://src/entities/death_particles.gd" id="1_5h053"]
+[ext_resource type="Texture2D" uid="uid://bn3tf6w33t8xc" path="res://Assets/sprites/effects/Hit.png" id="1_xcj38"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_xcj38"]
-size = Vector3(0.2, 0.2, 0.2)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pbuog"]
+transparency = 1
+albedo_texture = ExtResource("1_xcj38")
+metallic_specular = 0.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_k8frf"]
+material = SubResource("StandardMaterial3D_pbuog")
+orientation = 2
+
+[sub_resource type="Curve" id="Curve_xcj38"]
+_data = [Vector2(0.015957452, 0.6067416), 0.0, 0.92685175, 0, 0, Vector2(1, 0.24719107), -2.4071074, 0.0, 0, 0]
+point_count = 2
 
 [node name="DeathParticles" type="CPUParticles3D" unique_id=1218172305]
-emitting = false
-lifetime = 0.6
-one_shot = true
+amount = 16
 explosiveness = 1.0
-mesh = SubResource("BoxMesh_xcj38")
-spread = 180.0
+randomness = 0.14
+lifetime_randomness = 0.06
+mesh = SubResource("PlaneMesh_k8frf")
+direction = Vector3(0, 0, 5)
+spread = 114.06
 initial_velocity_max = 5.0
+angular_velocity_max = 114.06
+scale_amount_min = 0.2
+scale_amount_max = 0.3
+scale_amount_curve = SubResource("Curve_xcj38")
+hue_variation_min = 1.0
+hue_variation_max = 1.0
 script = ExtResource("1_5h053")
