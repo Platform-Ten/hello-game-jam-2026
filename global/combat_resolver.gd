@@ -7,7 +7,7 @@ const T = CharacterData.Type
 
 # Ciekawostka: zawsze w słownik wpisujemy pary od mniejszej wartości enum do większej.
 # `character_data.gd` enum Type { ROCK(0), PAPER(1), SCISSORS(2), LIZARD(3), SPOCK(4) }
-## Słownik wszystkich symbioz in-game
+## Słownik wszystkich kombinacji symbioz i wyników walk
 var synergies: Dictionary = {
 	# 1. KAMIEŃ
 	[T.ROCK, T.PAPER]:      { "name": "KAMIEŃ PAPIER", "beats": [T.ROCK, T.SPOCK] },

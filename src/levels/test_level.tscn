@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_6o3kl"]
 [ext_resource type="Script" uid="uid://dka78rufaqk3f" path="res://src/levels/test_level.gd" id="1_hdcac"]
-[ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemies/enemy_encounter.tscn" id="2_6o3kl"]
+[ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemy_characters/enemy_encounter.tscn" id="2_6o3kl"]
+[ext_resource type="PackedScene" uid="uid://b7g7f4xatlxx4" path="res://src/entities/death_particles.tscn" id="2_7hvae"]
 [ext_resource type="PackedScene" uid="uid://bugsw6gf5r0ex" path="res://src/ui/combat_screen.tscn" id="4_br53r"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
@@ -32,6 +33,7 @@ point_count = 2
 
 [node name="TestLevel" type="Node3D" unique_id=637251257]
 script = ExtResource("1_hdcac")
+death_particles_scene = ExtResource("2_7hvae")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2093976737]
 environment = SubResource("Environment_6o3kl")

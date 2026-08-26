@@ -1,6 +1,6 @@
 extends Control
 
-# Przeciągnij tutaj scenę character_card.tscn w Inspektorze!!
+# Scena character_card.tscn w Inspektorze musi być. Zakaz zapominania!!
 @export var card_scene: PackedScene
 @export var available_characters: Array[CharacterData] = [] 
 

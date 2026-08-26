@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cqcn1td6jk0tr"]
 
-[ext_resource type="Script" uid="uid://q80i5h331a5j" path="res://src/entities/enemies/enemy_encounter.gd" id="1_lhc3n"]
+[ext_resource type="Script" uid="uid://q80i5h331a5j" path="res://src/entities/enemy_characters/enemy_encounter.gd" id="1_lhc3n"]
 [ext_resource type="Resource" uid="uid://46ky414cmenh" path="res://config/enemy_1.tres" id="2_fil4t"]
 [ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_livm7"]
 

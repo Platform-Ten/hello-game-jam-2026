@@ -1,9 +1,11 @@
 extends Node3D
 
-@onready var camera_rig = $Path3D/PathFollow3D/CameraRig
-@onready var combat_screen = $CombatScreen
+@export var death_particles_scene: PackedScene
 
 var active_encounter: Node3D = null
+
+@onready var camera_rig = $Path3D/PathFollow3D/CameraRig
+@onready var combat_screen = $CombatScreen
 
 func _ready() -> void:
 	_inject_test_party()
@@ -43,6 +45,11 @@ func _win_encounter() -> void:
 		tween.tween_property(active_encounter, "scale", Vector3.ZERO, 0.3)\
 			.set_trans(Tween.TRANS_BACK)\
 			.set_ease(Tween.EASE_IN)
+		
+		if death_particles_scene:
+			var boom = death_particles_scene.instantiate()
+			add_child(boom)
+			boom.global_position = active_encounter.global_position
 		
 		await tween.finished
 		
