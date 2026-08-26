@@ -44,7 +44,7 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 		if enemy.element in synergy_data["beats"]:
 			is_success = true
 			
-			# Jeśli trafiliśmy krytycznie, zbieramy dodatkowe efekty z obu ziutków
+			# "Jeśli" trafiliśmy krytycznie, zbieramy dodatkowe efekty z obu ziutków
 			if char_a.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
 				triggered_effects.append(char_a.symbiosis_effect)
 			if char_b.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
@@ -52,7 +52,7 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 	else:
 		push_error("ERROR", pair)
 
-	# 3. Zapakowanie wyniku ataku
+	# Zmienne do odwoływania się gdzieś indziej
 	var result = {
 		"success": is_success,
 		"symbioza": symbiosis_name,
