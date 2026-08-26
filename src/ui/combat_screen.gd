@@ -63,7 +63,7 @@ func _on_party_member_clicked(char_data: CharacterData) -> void:
 		
 	_update_cards_visuals()
 	
-	# Przycisk ataku aktywuje się tylko, gdy wybrano równo 2 postacie
+	# Przycisk ataku aktywuje się tylko, gdy wybrano równo 2 postacie!!
 	attack_button.disabled = selected_for_symbiosis.size() != 2
 
 func _update_cards_visuals() -> void:
@@ -77,10 +77,15 @@ func _update_cards_visuals() -> void:
 
 ## Wykonanie ataku
 func _on_attack_pressed() -> void:
-	print("Atakujemy ", current_enemy.display_name, " używając: ", selected_for_symbiosis[0].display_name, " oraz ", selected_for_symbiosis[1].display_name)
+	print("Atakujemy ", current_enemy.display_name, " z: ", selected_for_symbiosis[0].display_name, " oraz ", selected_for_symbiosis[1].display_name)
+	# Ot takie zabezpieczenie
+	attack_button.disabled = true
+	
+	# Chowanie UI
 	ui_control.visible = false
 	
-	CombatResolver.resolve_attack( # <--- POPRAWIONA NAZWA
+	# Sprawdzanie w globalu walki
+	CombatResolver.resolve_attack(
 		selected_for_symbiosis[0],
 		selected_for_symbiosis[1],
 		current_enemy
@@ -88,7 +93,7 @@ func _on_attack_pressed() -> void:
 	
 ## Funkcja wywoływana z poziomu, gdy gracz przegra atak i dostanie obrażenia
 func reset_for_retry() -> void:
-	ui_control.visible = true # Upewniamy się, że UI wróciło po animacji
+	ui_control.visible = true
 	selected_for_symbiosis.clear()
 	attack_button.disabled = true
 	_update_cards_visuals()

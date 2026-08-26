@@ -6,7 +6,7 @@ signal attack_resolved(result: Dictionary)
 const T = CharacterData.Type
 
 # Ciekawostka: zawsze w słownik wpisujemy pary od mniejszej wartości enum do większej.
-# enum Type { ROCK(0), PAPER(1), SCISSORS(2), LIZARD(3), SPOCK(4) }
+# `character_data.gd` enum Type { ROCK(0), PAPER(1), SCISSORS(2), LIZARD(3), SPOCK(4) }
 ## Słownik wszystkich symbioz in-game
 var synergies: Dictionary = {
 	# 1. KAMIEŃ
