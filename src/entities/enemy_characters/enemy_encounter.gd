@@ -1,14 +1,29 @@
 extends Node3D
 
-@export var enemy_data: CharacterData
-@onready var sprite_3d: Sprite3D = $Sprite3D
+@export var enemies: Array[CharacterData] = []
+
+var active_enemies: Array[CharacterData] = []
+
 @onready var trigger_collision: CollisionShape3D = $EnemyTrigger/CollisionShape3D
+@onready var sprite_nodes = [$EnemySpriteLeft, $EnemySpriteMiddle, $EnemySpriteRight]
 
 func _ready() -> void:
-	if enemy_data:
-		sprite_3d.texture = enemy_data.sprite_texture
+	active_enemies = enemies.duplicate()
+	
+	for i in range(3):
+			if i < enemies.size() and enemies[i] != null:
+				sprite_nodes[i].texture = enemies[i].sprite_texture
+			else:
+				sprite_nodes[i].hide()
 
-# Funkcja wywoływana, gdy walka się zacznie (w teorii)
+## Funkcja wywoływana, gdy walka się zacznie (w teorii)
 func disable_trigger() -> void:
 	# Wyłączenie kolizji
 	trigger_collision.set_deferred("disabled", true)
+
+## Funkcja pomocnicza dla TestLevel, żeby wiedzieć, którego sprajta zmniejszyć przy śmierci
+func get_sprite_for_enemy(enemy_data: CharacterData) -> Sprite3D:
+	var index = enemies.find(enemy_data)
+	if index != -1:
+		return sprite_nodes[index]
+	return null

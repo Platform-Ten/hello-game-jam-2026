@@ -13,7 +13,6 @@ func _ready() -> void:
 	# Podpinamy sygnały z innych systemów
 	camera_rig.encounter_reached.connect(_on_encounter_reached)
 	CombatResolver.attack_resolved.connect(_on_attack_resolved)
-	GameManager.game_over.connect(_on_game_over)
 
 func _inject_test_party() -> void:
 	if GameManager.active_party.is_empty():
@@ -24,52 +23,44 @@ func _inject_test_party() -> void:
 
 func _on_encounter_reached(encounter_node: Node3D) -> void:
 	active_encounter = encounter_node
-	combat_screen.start_combat(encounter_node.enemy_data)
+	# Przekazujemy TERAZ TABLICĘ aktywnych wrogów, a nie pojedynczego
+	combat_screen.start_combat(encounter_node.active_enemies)
 
-## Rozpatrywanie wyniku walki
 func _on_attack_resolved(result: Dictionary) -> void:
-	if result["success"] == true:
-		print("GIT! Symbioza: ", result["symbioza"])
-		_win_encounter()
+	if result.get("success", false) == true:
+		var defeated_enemy = result.get("target_enemy")
+		print("Pokonano: ", defeated_enemy.display_name)
+		_kill_individual_enemy(defeated_enemy)
 	else:
-		print("OOF!")
+		print("PUDŁO! Zła kombinacja.")
 		_lose_encounter()
 
-func _win_encounter() -> void:
+func _kill_individual_enemy(enemy: CharacterData) -> void:
+	var sprite = active_encounter.get_sprite_for_enemy(enemy)
 	
-	if active_encounter:
+	if sprite:
 		var tween = create_tween()
-		
-		# Zmiana skali cwela od 100 do 0 w 0.3 sekundy.
-		# Efekt "zapadnięcia się w sobie"
-		tween.tween_property(active_encounter, "scale", Vector3.ZERO, 0.3)\
-			.set_trans(Tween.TRANS_BACK)\
-			.set_ease(Tween.EASE_IN)
-		
-		if death_particles_scene:
-			var boom = death_particles_scene.instantiate()
-			add_child(boom)
-			boom.global_position = active_encounter.global_position
-		
+		tween.tween_property(sprite, "scale", Vector3.ZERO, 0.3).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN)
 		await tween.finished
 		
+		# Tu idzie `death_particles.tscn` w miejscu sprite.global_position
+		
+	active_encounter.active_enemies.erase(enemy)
+	
+	if active_encounter.active_enemies.is_empty():
+		_win_encounter()
+	else:
+		combat_screen.reset_for_retry(active_encounter.active_enemies)
+
+## Ta funkcja odpala się dopiero, gdy padnie KAŻDY CWEL
+func _win_encounter() -> void:
+	if active_encounter:
 		active_encounter.queue_free()
 		active_encounter = null
 		
-	# Powrót do zwiedzania
 	camera_rig.is_in_encounter = false
 	camera_rig.set_moving(true)
 
 func _lose_encounter() -> void:
-	# 1. Gracz obrywa
 	GameManager.take_damage(1)
-	print("OOF! HP: ", GameManager.current_party_hp)
-	
-	# Tutaj efekty (np. screen shake, miganie)
-	
-	combat_screen.reset_for_retry()
-
-func _on_game_over() -> void:
-	print("GAME OVER!")
-	combat_screen.ui_control.visible = false
-	get_tree().reload_current_scene()
+	combat_screen.reset_for_retry(active_encounter.active_enemies)

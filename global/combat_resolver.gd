@@ -57,7 +57,8 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 		"success": is_success,
 		"symbioza": symbiosis_name,
 		"efekt": triggered_effects,
-		"postacie": [char_a.id, char_b.id]
+		"postacie": [char_a.id, char_b.id],
+		"target_enemy": enemy
 	}
 	
 	attack_resolved.emit(result)

@@ -40,16 +40,15 @@ grow_vertical = 2
 theme_override_constants/separation = 4
 alignment = 1
 
-[node name="EnemyLabel" type="Label" parent="Control/VBoxContainer" unique_id=669699010]
+[node name="Label" type="Label" parent="Control/VBoxContainer" unique_id=1383391020]
 layout_mode = 2
-horizontal_alignment = 1
-vertical_alignment = 1
+text = "Wybierz cel i swoich [2] ziutków"
 
-[node name="EnemyIcon" type="TextureRect" parent="Control/VBoxContainer" unique_id=1361129251]
-custom_minimum_size = Vector2(128, 128)
+[node name="EnemiesContainer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=85743488]
 layout_mode = 2
-expand_mode = 1
-stretch_mode = 5
+
+[node name="HSeparator" type="HSeparator" parent="Control/VBoxContainer" unique_id=1483176496]
+layout_mode = 2
 
 [node name="PartyContainer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=799471475]
 layout_mode = 2

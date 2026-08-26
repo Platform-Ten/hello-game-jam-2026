@@ -1,6 +1,5 @@
 extends PanelContainer
 
-# Customowy sygnał
 signal card_clicked(character_data: CharacterData)
 
 @onready var icon_rect: TextureRect = $VBoxContainer/IconRect

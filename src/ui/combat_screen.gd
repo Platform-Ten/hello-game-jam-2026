@@ -1,99 +1,97 @@
 extends CanvasLayer
 
-@export var card_scene: PackedScene # Tu idzie w inspektorze `CharacterCard.tscn` jak coś
+@export var card_scene: PackedScene
 
 @onready var ui_control: Control = $Control
-@onready var enemy_label: Label = $Control/VBoxContainer/EnemyLabel
-@onready var enemy_icon: TextureRect = $Control/VBoxContainer/EnemyIcon
+@onready var enemies_container: HBoxContainer = $Control/VBoxContainer/EnemiesContainer
 @onready var party_container: HBoxContainer = $Control/VBoxContainer/PartyContainer
 @onready var attack_button: Button = $Control/VBoxContainer/AttackButton
 
-var current_enemy: CharacterData
+var selected_target: CharacterData = null
 var selected_for_symbiosis: Array[CharacterData] = []
-var spawned_cards: Array[Node] = []
+
+var party_cards: Array[Node] = []
+var enemy_cards: Array[Node] = []
 
 func _ready() -> void:
-	# Ukrywamy na starcie
 	ui_control.visible = false
 	attack_button.pressed.connect(_on_attack_pressed)
-
-# Funkcja wywoływana, gdy kamera uderzy w trigger przeciwnika
-func start_combat(enemy: CharacterData) -> void:
-	current_enemy = enemy
-	enemy_label.text = "Cwel: " + enemy.display_name
-	enemy_icon.texture = enemy.sprite_texture
 	
+func start_combat(active_enemies: Array[CharacterData]) -> void:
+	selected_target = null
 	selected_for_symbiosis.clear()
 	attack_button.disabled = true
 	
-	_generate_party_cards()
+	_generate_cards(active_enemies)
 	ui_control.visible = true
-
-func _generate_party_cards() -> void:
-	# Czyszczenie starych kart (jeśli to kolejna walka)
-	for child in party_container.get_children():
-		child.queue_free()
-	spawned_cards.clear()
 	
-	# Zabezpieczenie na czas testów, jeśli pominąłeś Lobby
-	var party = GameManager.active_party
-	if party.is_empty():
-		printerr("ERROR")
-		return
-
-	# Generowanie 3 kart dla postaci z drużyny
-	for char_data in party:
+func _generate_cards(active_enemies: Array[CharacterData]) -> void:
+	# Czyszczenie
+	for child in party_container.get_children(): child.queue_free()
+	for child in enemies_container.get_children(): child.queue_free()
+	party_cards.clear()
+	enemy_cards.clear()
+	
+	# 1. Generowanie Wrogów
+	for enemy_data in active_enemies:
+		var card = card_scene.instantiate()
+		enemies_container.add_child(card)
+		card.setup(enemy_data)
+		# Wrogowie wysyłają sygnał do osobnej funkcji
+		card.card_clicked.connect(_on_enemy_clicked)
+		card.update_visual_state(false, false)
+		enemy_cards.append(card)
+		
+	# 2. Generowanie Drużyny
+	for char_data in GameManager.active_party:
 		var card = card_scene.instantiate()
 		party_container.add_child(card)
-		
 		card.setup(char_data)
+		# Drużyna idzie do starej funkcji
 		card.card_clicked.connect(_on_party_member_clicked)
-		
-		# Ustawiamy domyślny wygląd (niezaznaczona, niezablokowana)
 		card.update_visual_state(false, false)
-		spawned_cards.append(card)
+		party_cards.append(card)
 
-## Wybieranie symbiozy
+## Klikanie kart przeciwnika
+func _on_enemy_clicked(enemy_data: CharacterData) -> void:
+	# Wybieramy tylko 1 cel (kliknięcie innego zmienia cel)
+	selected_target = enemy_data
+	
+	for card in enemy_cards:
+		var is_selected = (card.data == selected_target)
+		# Karty wrogów odznaczają się, jeśli wybrano innego, ale nie blokują się trwale
+		card.update_visual_state(is_selected, false)
+		
+	_check_attack_ready()
+	
+## Klikanie naszych kart
 func _on_party_member_clicked(char_data: CharacterData) -> void:
-	# Zaznaczanie / Odznaczanie (tym razem limit to 2 postacie)
 	if selected_for_symbiosis.has(char_data):
 		selected_for_symbiosis.erase(char_data)
 	elif selected_for_symbiosis.size() < 2:
 		selected_for_symbiosis.append(char_data)
 		
-	_update_cards_visuals()
-	
-	# Przycisk ataku aktywuje się tylko, gdy wybrano równo 2 postacie!!
-	attack_button.disabled = selected_for_symbiosis.size() != 2
-
-func _update_cards_visuals() -> void:
 	var is_full = selected_for_symbiosis.size() == 2
-	
-	for card in spawned_cards:
+	for card in party_cards:
 		var is_selected = selected_for_symbiosis.has(card.data)
-		# Blokuj kartę, jeśli wybrano już dwie inne
-		var should_block = is_full and not is_selected
-		card.update_visual_state(is_selected, should_block)
-
-## Wykonanie ataku
-func _on_attack_pressed() -> void:
-	print("Atakujemy ", current_enemy.display_name, " z: ", selected_for_symbiosis[0].display_name, " oraz ", selected_for_symbiosis[1].display_name)
-	# Ot takie zabezpieczenie
-	attack_button.disabled = true
+		card.update_visual_state(is_selected, is_full and not is_selected)
+		
+	_check_attack_ready()
 	
-	# Chowanie UI
+func _check_attack_ready() -> void:
+	# Atak aktywny TYLKO gdy wybrano cel ORAZ 2 postacie do symbiozy
+	attack_button.disabled = (selected_target == null) or (selected_for_symbiosis.size() != 2)
+	
+func _on_attack_pressed() -> void:
+	attack_button.disabled = true
 	ui_control.visible = false
 	
-	# Sprawdzanie w globalu walki
 	CombatResolver.resolve_attack(
 		selected_for_symbiosis[0],
 		selected_for_symbiosis[1],
-		current_enemy
+		selected_target # Zmienione: wysyłamy wybranego wroga z UI
 	)
 	
-## Funkcja wywoływana z poziomu, gdy gracz przegra atak i dostanie obrażenia
-func reset_for_retry() -> void:
+func reset_for_retry(remaining_enemies: Array[CharacterData]) -> void:
 	ui_control.visible = true
-	selected_for_symbiosis.clear()
-	attack_button.disabled = true
-	_update_cards_visuals()
+	start_combat(remaining_enemies)
