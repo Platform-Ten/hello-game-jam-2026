@@ -1,64 +1,74 @@
 extends Node
 
 signal attack_resolved(result: Dictionary)
-
-# Skrót dla czytelności kodu, żeby nie pisać wszędzie CharacterData.Type... Zabiłbym się >.<
 const T = CharacterData.Type
 
-# Ciekawostka: zawsze w słownik wpisujemy pary od mniejszej wartości enum do większej.
-# `character_data.gd` enum Type { ROCK(0), PAPER(1), SCISSORS(2), LIZARD(3), SPOCK(4) }
-## Słownik wszystkich kombinacji symbioz i wyników walk
 var synergies: Dictionary = {
-	# 1. KAMIEŃ
-	[T.ROCK, T.PAPER]:      { "name": "KAMIEŃ PAPIER", "beats": [T.ROCK, T.SPOCK] },
-	[T.ROCK, T.SCISSORS]:   { "name": "KAMIEŃ NOŻYCE", "beats": [T.PAPER, T.LIZARD] },
-	[T.ROCK, T.LIZARD]:     { "name": "KAMIEŃ JASZCZURKA", "beats": [T.SCISSORS, T.SPOCK] },
-	[T.ROCK, T.SPOCK]:      { "name": "KAMIEŃ SPOCK", "beats": [T.PAPER, T.SCISSORS] },
-	
-	# 2. PAPIER
-	[T.PAPER, T.SCISSORS]:  { "name": "PAPIER NOŻYCE", "beats": [T.ROCK, T.LIZARD] },
-	[T.PAPER, T.LIZARD]:    { "name": "PAPIER JASZCZURKA", "beats": [T.SPOCK, T.SCISSORS] },
-	[T.PAPER, T.SPOCK]:     { "name": "PAPIER SPOCK", "beats": [T.ROCK, T.LIZARD] },
-	
-	# 3. NOŻYCE
-	[T.SCISSORS, T.LIZARD]: { "name": "NOŻYCE JASZCZURKA", "beats": [T.PAPER, T.SPOCK] },
-	[T.SCISSORS, T.SPOCK]:  { "name": "NOŻYCE SPOCK", "beats": [T.ROCK, T.PAPER] },
-	
-	# 4. JASZCZURKA
-	[T.LIZARD, T.SPOCK]:    { "name": "JASCZURKA SPOCK", "beats": [T.SCISSORS, T.ROCK] }
+	[T.ROCK, T.PAPER]: { "name": "Miażdżący Uścisk" },
+	[T.ROCK, T.SCISSORS]: { "name": "Iskrzące Ostrze" },
+	[T.ROCK, T.LIZARD]: { "name": "Skamielina" },
+	[T.ROCK, T.SPOCK]: { "name": "Meteoryt" },
+	[T.PAPER, T.SCISSORS]: { "name": "Ostrze Origami" },
+	[T.PAPER, T.LIZARD]: { "name": "Kamuflaż" },
+	[T.PAPER, T.SPOCK]: { "name": "Teza Naukowa" },
+	[T.SCISSORS, T.LIZARD]: { "name": "Kły i Pazury" },
+	[T.SCISSORS, T.SPOCK]: { "name": "Cyber-Chirurgia" },
+	[T.LIZARD, T.SPOCK]: { "name": "Zmiennocieplność" }
 }
 
-## Funkcja odpowiadająca za rozwiązanie potyczki i sprawdzenie symbiozy
 func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: CharacterData) -> void:
 	var pair = [char_a.element, char_b.element]
-	pair.sort() # Zawsze ustawi mniejszy enum na indeksie 0, co pasuje do naszego słownika
+	pair.sort()
+	
+	var score_a = _get_matchup_score(char_a.element, enemy.element)
+	var score_b = _get_matchup_score(char_b.element, enemy.element)
+	
+	var total_score = score_a + score_b
 	
 	var is_success = false
-	var symbiosis_name = ""
 	var triggered_effects: Array[CharacterData.SymbiosisEffect] = []
+	var symbiosis_name = "Podwójny ATAK"
 	
 	if synergies.has(pair):
-		var synergy_data = synergies[pair]
-		symbiosis_name = synergy_data["name"]
+		symbiosis_name = synergies[pair]["name"]
+	
+	if total_score >= 0:
+		is_success = true
 		
-		if enemy.element in synergy_data["beats"]:
-			is_success = true
+		# Dodajemy efekty wspierające tylko przy udanym ataku
+		if char_a.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
+			triggered_effects.append(char_a.symbiosis_effect)
+		if char_b.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
+			triggered_effects.append(char_b.symbiosis_effect)
 			
-			# "Jeśli" trafiliśmy krytycznie, zbieramy dodatkowe efekty z obu ziutków
-			if char_a.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
-				triggered_effects.append(char_a.symbiosis_effect)
-			if char_b.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
-				triggered_effects.append(char_b.symbiosis_effect)
-	else:
-		push_error("ERROR", pair)
-
-	# Zmienne do odwoływania się gdzieś indziej
 	var result = {
-		"success": is_success,
-		"symbioza": symbiosis_name,
-		"efekt": triggered_effects,
-		"postacie": [char_a.id, char_b.id],
-		"target_enemy": enemy
+		"success": is_success,                     
+		"symbiosis_name": symbiosis_name,         
+		"effects": triggered_effects,             
+		"involved_chars": [char_a.id, char_b.id],
+		"target_enemy": enemy,
+		"is_critical": (total_score > 0) # Przekazujemy dalej informację, czy było to gładkie zwycięstwo
 	}
 	
 	attack_resolved.emit(result)
+
+## Pomocnicza funkcja z klasycznymi zasadami Rock, Paper, Scissors, Lizard, Spock
+# Zwraca: 1 (wygrywa), 0 (remis), -1 (przegrywa)
+func _get_matchup_score(attacker: int, defender: int) -> int:
+	if attacker == defender:
+		return 0 # Ten sam żywioł = remis
+		
+	match attacker:
+		T.ROCK:
+			if defender in [T.SCISSORS, T.LIZARD]: return 1
+		T.PAPER:
+			if defender in [T.ROCK, T.SPOCK]: return 1
+		T.SCISSORS:
+			if defender in [T.PAPER, T.LIZARD]: return 1
+		T.LIZARD:
+			if defender in [T.PAPER, T.SPOCK]: return 1
+		T.SPOCK:
+			if defender in [T.ROCK, T.SCISSORS]: return 1
+			
+	# Jeśli to nie był remis, ani nie wygrywa... to przegrywa...
+	return -1

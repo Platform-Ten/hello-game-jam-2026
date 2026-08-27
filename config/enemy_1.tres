@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_yubyp")
 id = &"enemy_1"
-display_name = "Wróg"
+display_name = "Kamień"
 sprite_texture = ExtResource("2_jsayj")
 symbiosis_effect = 4
 max_hp = 1

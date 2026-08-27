@@ -4,13 +4,15 @@
 [ext_resource type="Resource" uid="uid://46ky414cmenh" path="res://config/enemy_1.tres" id="2_fil4t"]
 [ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_livm7"]
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="2_lusdl"]
+[ext_resource type="Resource" uid="uid://co7kx7koe2ta8" path="res://config/enemy_2.tres" id="4_7f8i0"]
+[ext_resource type="Resource" uid="uid://bt4eqtfbhewaw" path="res://config/enemy_3.tres" id="5_07stt"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fil4t"]
 size = Vector3(2.5, 2.5, 2.5)
 
 [node name="EnemyEncounter" type="Node3D" unique_id=1724587407]
 script = ExtResource("1_lhc3n")
-enemies = Array[ExtResource("2_lusdl")]([ExtResource("2_fil4t"), ExtResource("2_fil4t"), ExtResource("2_fil4t")])
+enemies = Array[ExtResource("2_lusdl")]([ExtResource("2_fil4t"), ExtResource("4_7f8i0"), ExtResource("5_07stt")])
 
 [node name="EnemySpriteLeft" type="Sprite3D" parent="." unique_id=2124410471]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 0)
