@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c6hma42yb0e7u"]
+
+[ext_resource type="PackedScene" uid="uid://dy0pjecfultm4" path="res://Assets/sprites/tiles/grass_1.glb" id="1_v4ky8"]
+[ext_resource type="PackedScene" uid="uid://ceb0on3q1vgeb" path="res://Assets/sprites/tiles/grass_2.glb" id="2_5htr5"]
+[ext_resource type="PackedScene" uid="uid://1m0uihaxiitx" path="res://Assets/sprites/tiles/grass_3.glb" id="3_kkw7t"]
+[ext_resource type="PackedScene" uid="uid://nuqcvhpk30j5" path="res://Assets/sprites/tiles/small_grass_1.glb" id="4_kkw7t"]
+[ext_resource type="PackedScene" uid="uid://cacmucnlqbwbv" path="res://Assets/sprites/tiles/small_grass_2.glb" id="5_21ed6"]
+
+[node name="Tiles" type="Node3D" unique_id=56059381]
+
+[node name="grass_1" parent="." unique_id=1070523317 instance=ExtResource("1_v4ky8")]
+
+[node name="grass_2" parent="." unique_id=1923041659 instance=ExtResource("2_5htr5")]
+
+[node name="grass_3" parent="." unique_id=1938942362 instance=ExtResource("3_kkw7t")]
+
+[node name="small_grass_1" parent="." unique_id=2052146097 instance=ExtResource("4_kkw7t")]
+
+[node name="small_grass_2" parent="." unique_id=23390272 instance=ExtResource("5_21ed6")]
