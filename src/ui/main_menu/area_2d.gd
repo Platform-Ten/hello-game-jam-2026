@@ -1,19 +1,9 @@
 extends Area2D
 
-@export var focus_scale: Vector2 = Vector2(1.3, 1.3)
-var default_scale: Vector2
+# Pobieramy bezpośredniego rodzica (MalpaInfo)
+@onready var malpa_info = $".."
 
-func _ready() -> void:
-	default_scale = scale
-
-func _on_mouse_entered() -> void:
-
-	var tween = create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
-	tween.tween_property(self, "scale", focus_scale, 0.25)
-	
-
-func _on_mouse_exited() -> void:
-
-	var tween = create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
-	tween.tween_property(self, "scale", default_scale, 0.25)
-	
+func _input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if malpa_info and malpa_info.has_method("pokaz_goryla"):
+			malpa_info.pokaz_goryla()
