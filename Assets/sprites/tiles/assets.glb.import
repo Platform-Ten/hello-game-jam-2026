@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://ceb0on3q1vgeb"
-path="res://.godot/imported/grass_2.glb-0c1b60e64ad3cefc3e73d26e5f8d61cd.scn"
+uid="uid://cjxh8sef0rr0x"
+path="res://.godot/imported/assets.glb-b0b976e4b2d41efd9d12b3c439f76c5e.scn"
 
 [deps]
 
-source_file="res://Assets/sprites/tiles/grass_2.glb"
-dest_files=["res://.godot/imported/grass_2.glb-0c1b60e64ad3cefc3e73d26e5f8d61cd.scn"]
+source_file="res://Assets/sprites/tiles/assets.glb"
+dest_files=["res://.godot/imported/assets.glb-b0b976e4b2d41efd9d12b3c439f76c5e.scn"]
 
 [params]
 
