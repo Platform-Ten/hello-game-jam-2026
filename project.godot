@@ -13,13 +13,17 @@ config_version=5
 config/name="Hello Game Jam 2026"
 run/main_scene="uid://cvo2luup0q5wd"
 config/features=PackedStringArray("4.6", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://beqj4x8x5hjwi"
 boot_splash/minimum_display_time=2000
 
 [autoload]
 
 GameManager="*uid://dq8y8e6jmll0u"
 CombatResolver="*uid://la7la3m2u2un"
+
+[dotnet]
+
+project/assembly_name="Hello Game Jam 2026"
 
 [file_customization]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b7g7f4xatlxx4"]
 
 [ext_resource type="Script" uid="uid://pf0p27lorkrn" path="res://src/entities/death_particles.gd" id="1_5h053"]
-[ext_resource type="Texture2D" uid="uid://bn3tf6w33t8xc" path="res://Assets/sprites/effects/Hit.png" id="1_xcj38"]
+[ext_resource type="Texture2D" uid="uid://c2co8cns1umj0" path="res://Assets/sprites/effects/hit.png" id="1_xcj38"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pbuog"]
 transparency = 1
@@ -16,7 +16,7 @@ orientation = 2
 _data = [Vector2(0.015957452, 0.6067416), 0.0, 0.92685175, 0, 0, Vector2(1, 0.24719107), -2.4071074, 0.0, 0, 0]
 point_count = 2
 
-[node name="DeathParticles" type="CPUParticles3D" unique_id=1218172305]
+[node name="DeathParticles2" type="CPUParticles3D" unique_id=1218172305]
 amount = 16
 explosiveness = 1.0
 randomness = 0.14
