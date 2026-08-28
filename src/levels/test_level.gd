@@ -6,6 +6,7 @@ var active_encounter: Node3D = null
 
 @onready var camera_rig = $Path3D/PathFollow3D/CameraRig
 @onready var combat_screen = $CombatScreen
+@onready var feedback_hud = $HUD
 
 func _ready() -> void:
 	_inject_test_party()
@@ -28,12 +29,42 @@ func _on_encounter_reached(encounter_node: Node3D) -> void:
 
 func _on_attack_resolved(result: Dictionary) -> void:
 	if result.get("success", false) == true:
-		var defeated_enemy = result.get("target_enemy")
-		print("Pokonano: ", defeated_enemy.display_name)
-		_kill_individual_enemy(defeated_enemy)
+		var name_of_attack = result.get("symbiosis_name", "Atak")
+		var target = result.get("target_enemy")
+		var is_critical = result.get("is_critical", false)
+		if is_critical:
+			# Pokazujemy epicki napis i odpalamy efekty z kart!
+			_show_feedback_text("SYMBIOZA!\n" + name_of_attack, Color.GOLD)
+			_apply_symbiosis_effects(result.get("effects", []))
+		else:
+			_show_feedback_text(name_of_attack, Color.WHITE)
+			
+		_kill_individual_enemy(target)
 	else:
-		print("PUDŁO! Zła kombinacja.")
+		_show_feedback_text("PUDŁO!", Color.RED)
 		_lose_encounter()
+
+func _apply_symbiosis_effects(effects: Array) -> void:
+	for effect in effects:
+		match effect:
+			CharacterData.SymbiosisEffect.HEAL:
+				# Leczymy drużynę do maksimum (lub o 1 HP)
+				if GameManager.current_party_hp < GameManager.max_party_hp:
+					GameManager.current_party_hp += 1
+					print("Uleczono 1 HP! Obecne HP: ", GameManager.current_party_hp)
+			
+			CharacterData.SymbiosisEffect.SHIELD:
+				print("ZDOBYTO TARCZĘ! (Do oprogramowania: ignoruje następne obrażenia)")
+				
+			CharacterData.SymbiosisEffect.PIERCE:
+				print("PRZEBICIE! (Do oprogramowania: zabija dodatkowego wroga w tle)")
+			
+			CharacterData.SymbiosisEffect.POISON:
+				print("TRUCIZNA! (Do oprogramowania: nakłada status na wrogów)")
+
+func _show_feedback_text(msg: String, color: Color) -> void:
+	# Delegujemy zadanie do naszej nowej, mądrej sceny UI!
+	feedback_hud.show_message(msg, color)
 
 func _kill_individual_enemy(enemy: CharacterData) -> void:
 	var sprite = active_encounter.get_sprite_for_enemy(enemy)

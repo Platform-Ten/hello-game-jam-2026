@@ -36,10 +36,11 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 		is_success = true
 		
 		# Dodajemy efekty wspierające tylko przy udanym ataku
-		if char_a.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
-			triggered_effects.append(char_a.symbiosis_effect)
-		if char_b.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
-			triggered_effects.append(char_b.symbiosis_effect)
+		if total_score > 0:
+			if char_a.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
+				triggered_effects.append(char_a.symbiosis_effect)
+			if char_b.symbiosis_effect != CharacterData.SymbiosisEffect.NONE:
+				triggered_effects.append(char_b.symbiosis_effect)
 			
 	var result = {
 		"success": is_success,                     
