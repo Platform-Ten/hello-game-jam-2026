@@ -5,8 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemy_characters/enemy_encounter.tscn" id="2_6o3kl"]
 [ext_resource type="PackedScene" uid="uid://b7g7f4xatlxx4" path="res://src/entities/death_particles.tscn" id="2_7hvae"]
 [ext_resource type="PackedScene" uid="uid://bugsw6gf5r0ex" path="res://src/ui/combat_screen.tscn" id="4_br53r"]
-[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://assets/sprites/Enviro/tileset.meshlib" id="6_t1chq"]
-[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://assets/sprites/Enviro/sky.png" id="7_45v6v"]
+[ext_resource type="PackedScene" uid="uid://bgqf3at5tny5n" path="res://src/ui/hud/hud.tscn" id="6_q3sum"]
+[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://assets/sprites/enviro/tileset.meshlib" id="6_t1chq"]
+[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://assets/sprites/enviro/sky.png" id="7_45v6v"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -95,6 +96,8 @@ fov = 60.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.105176, 4.900473)
 
 [node name="CombatScreen" parent="." unique_id=1916083414 instance=ExtResource("4_br53r")]
+
+[node name="HUD" parent="." unique_id=983872162 instance=ExtResource("6_q3sum")]
 
 [node name="GridMap_grass" type="GridMap" parent="." unique_id=901188441]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 10)

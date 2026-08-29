@@ -35,12 +35,12 @@ func _on_attack_resolved(result: Dictionary) -> void:
 		var name_of_attack = result.get("symbiosis_name", "Atak")
 		var target = result.get("target_enemy")
 		var is_critical = result.get("is_critical", false)
+		## Efekt z karty + napis
 		if is_critical:
-			# Pokazujemy epicki napis i odpalamy efekty z kart!
-			_show_feedback_text("SYMBIOZA!\n" + name_of_attack, Color.GOLD)
+			feedback_hud.show_message("SYMBIOZA!\n" + name_of_attack, Color.GOLD, true)
 			_apply_symbiosis_effects(result.get("effects", []))
 		else:
-			_show_feedback_text(name_of_attack, Color.WHITE)
+			feedback_hud.show_message(name_of_attack, Color.WHITE, false)
 			
 		_kill_individual_enemy(target)
 	else:

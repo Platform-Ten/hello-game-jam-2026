@@ -31,10 +31,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -121.5
+offset_top = -37.0
+offset_right = 121.5
+offset_bottom = 37.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 4
@@ -46,6 +46,7 @@ text = "Wybierz cel i swoich [2] ziutków"
 
 [node name="EnemiesContainer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=85743488]
 layout_mode = 2
+alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="Control/VBoxContainer" unique_id=1483176496]
 layout_mode = 2

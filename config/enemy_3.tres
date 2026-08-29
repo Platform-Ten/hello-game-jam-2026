@@ -1,13 +1,14 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://bt4eqtfbhewaw"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_6xr3k"]
-[ext_resource type="Texture2D" uid="uid://cps1g4l24m65w" path="res://icon.svg" id="2_q3xpc"]
+[ext_resource type="Texture2D" uid="uid://7uph508qil2c" path="res://assets/sprites/enemies/SnakeYellow.png" id="2_6xr3k"]
 
 [resource]
 script = ExtResource("1_6xr3k")
 id = &"enemy_2"
 display_name = "Nożyce"
-sprite_texture = ExtResource("2_q3xpc")
+sprite_texture = ExtResource("2_6xr3k")
+use_empty_card_bg = true
 element = 2
 symbiosis_effect = 4
 max_hp = 1
