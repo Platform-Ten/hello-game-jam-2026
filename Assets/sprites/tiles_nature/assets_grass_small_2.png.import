@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4ldvcl3gvt3h"
-path.s3tc="res://.godot/imported/assets_grass_tall_2.png-10969cd0a659c687ce15ebb607af0bba.s3tc.ctex"
+uid="uid://bdht0mg7n8vu4"
+path.s3tc="res://.godot/imported/assets_grass_small_2.png-39dd9df6c743adbf4bfb8a6369a1b96a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "8b793fb8a9718597c9e4170ed445cce8"
+"md5": "8cdd02e2e3c76ed2469c372690c6f774"
 }
 
 [deps]
 
-source_file="res://assets/sprites/tiles/assets_grass_tall_2.png"
-dest_files=["res://.godot/imported/assets_grass_tall_2.png-10969cd0a659c687ce15ebb607af0bba.s3tc.ctex"]
+source_file="res://Assets/sprites/tiles_nature/assets_grass_small_2.png"
+dest_files=["res://.godot/imported/assets_grass_small_2.png-39dd9df6c743adbf4bfb8a6369a1b96a.s3tc.ctex"]
 
 [params]
 
