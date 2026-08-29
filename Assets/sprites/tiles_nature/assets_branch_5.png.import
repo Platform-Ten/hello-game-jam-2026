@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwsctan1xsecd"
-path.s3tc="res://.godot/imported/assets_tree_big_2.png-4b51a131f8eae12683906c04ef00a10b.s3tc.ctex"
+uid="uid://baak0ibtf3755"
+path.s3tc="res://.godot/imported/assets_branch_5.png-0afa628660797c6471afc697e9d640fd.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a5568dc8fa1b0f58eb0cb4beddd6824b"
+"md5": "8be4ec4766e72c8aa9674d39ed50e2a7"
 }
 
 [deps]
 
-source_file="res://Assets/sprites/tiles/assets_tree_big_2.png"
-dest_files=["res://.godot/imported/assets_tree_big_2.png-4b51a131f8eae12683906c04ef00a10b.s3tc.ctex"]
+source_file="res://Assets/sprites/tiles_nature/assets_branch_5.png"
+dest_files=["res://.godot/imported/assets_branch_5.png-0afa628660797c6471afc697e9d640fd.s3tc.ctex"]
 
 [params]
 

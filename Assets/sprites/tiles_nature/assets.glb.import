@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://s1b8bcdvdqde"
-path="res://.godot/imported/assets.glb-b0b976e4b2d41efd9d12b3c439f76c5e.scn"
+path="res://.godot/imported/assets.glb-c0e6dc28be45c210319fb5370fb29e1b.scn"
 
 [deps]
 
-source_file="res://Assets/sprites/tiles/assets.glb"
-dest_files=["res://.godot/imported/assets.glb-b0b976e4b2d41efd9d12b3c439f76c5e.scn"]
+source_file="res://Assets/sprites/tiles_nature/assets.glb"
+dest_files=["res://.godot/imported/assets.glb-c0e6dc28be45c210319fb5370fb29e1b.scn"]
 
 [params]
 
