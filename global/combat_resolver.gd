@@ -4,10 +4,10 @@ signal attack_resolved(result: Dictionary)
 const T = CharacterData.Type
 
 var synergies: Dictionary = {
-	[T.ROCK, T.PAPER]: { "name": "Miażdżący Uścisk" },
-	[T.ROCK, T.SCISSORS]: { "name": "Iskrzące Ostrze" },
-	[T.ROCK, T.LIZARD]: { "name": "Skamielina" },
-	[T.ROCK, T.SPOCK]: { "name": "Meteoryt" },
+	[T.ROCK, T.PAPER]: { "name": "KAMIEŃ + PAPIER" },
+	[T.ROCK, T.SCISSORS]: { "name": "KAMIEŃ + NOŻYCE" },
+	[T.ROCK, T.LIZARD]: { "name": "KAMIEŃ + JASZCZURKA" },
+	[T.ROCK, T.SPOCK]: { "name": "KAMIEŃ + SPOCK" },
 	[T.PAPER, T.SCISSORS]: { "name": "Ostrze Origami" },
 	[T.PAPER, T.LIZARD]: { "name": "Kamuflaż" },
 	[T.PAPER, T.SPOCK]: { "name": "Teza Naukowa" },
@@ -46,7 +46,7 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 		"success": is_success,                     
 		"symbiosis_name": symbiosis_name,         
 		"effects": triggered_effects,             
-		"involved_chars": [char_a.id, char_b.id],
+		"involved_chars": [char_a, char_b],
 		"target_enemy": enemy,
 		"is_critical": (total_score > 0) # Przekazujemy dalej informację, czy było to gładkie zwycięstwo
 	}

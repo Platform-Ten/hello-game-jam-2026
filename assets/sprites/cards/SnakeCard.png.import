@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3wl8opbcow57"
-valid=false
+uid="uid://cwrk1igpn8mij"
+path="res://.godot/imported/SnakeCard.png-d62207e2a64faa6a68dd7b34af958a89.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://assets/sprites/tiles/small_grass_1_small_grass_1.png"
+source_file="res://assets/sprites/cards/SnakeCard.png"
+dest_files=["res://.godot/imported/SnakeCard.png-d62207e2a64faa6a68dd7b34af958a89.ctex"]
 
 [params]
 

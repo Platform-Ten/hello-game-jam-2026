@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cwpbpe8ld0byj"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_ncf4j"]
-[ext_resource type="Texture2D" uid="uid://dtavtas5ytcvg" path="res://icon2.svg" id="2_wn787"]
+[ext_resource type="Texture2D" uid="uid://bla012c847mnd" path="res://assets/sprites/cards/BearCard.png" id="2_wn787"]
 
 [resource]
 script = ExtResource("1_ncf4j")

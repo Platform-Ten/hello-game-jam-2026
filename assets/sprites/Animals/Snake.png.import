@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://sme82baglxjj"
-valid=false
+uid="uid://bddbb7gvr30c3"
+path="res://.godot/imported/Snake.png-936888fd3124cc48ffff6e0d5ea24b6a.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://assets/sprites/tiles/small_grass_2_small_grass_2.png"
+source_file="res://assets/sprites/Animals/Snake.png"
+dest_files=["res://.godot/imported/Snake.png-936888fd3124cc48ffff6e0d5ea24b6a.ctex"]
 
 [params]
 

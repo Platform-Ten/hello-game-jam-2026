@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dt75co6rv4miw"
-valid=false
+uid="uid://cdf63hu5hx0hh"
+path="res://.godot/imported/HandShake.png-b7b88b0c2907f2ac314950071f32ff9b.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://assets/sprites/tiles/grass_3_grass_3.png"
+source_file="res://assets/sprites/effects/HandShake.png"
+dest_files=["res://.godot/imported/HandShake.png-b7b88b0c2907f2ac314950071f32ff9b.ctex"]
 
 [params]
 

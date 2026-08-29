@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4lph712qu5mj"
-valid=false
+uid="uid://drbeu24x1dqsi"
+path="res://.godot/imported/SnakePurple.png-96ca3e0e7f1fcbbd65b6693ccbdfe0b4.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://assets/sprites/tiles/grass_1_grass_1.png"
+source_file="res://assets/sprites/Enemies/SnakePurple.png"
+dest_files=["res://.godot/imported/SnakePurple.png-96ca3e0e7f1fcbbd65b6693ccbdfe0b4.ctex"]
 
 [params]
 

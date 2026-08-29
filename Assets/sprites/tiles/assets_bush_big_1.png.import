@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cn1ng2ovnwfx2"
-path.s3tc="res://.godot/imported/assets_bush_big_1.png-1dd370fa52175328080c3be9de162216.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_bush_big_1.png-9c4fd14e753a5937d042c433a1b6a30d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/sprites/tiles/assets_bush_big_1.png"
-dest_files=["res://.godot/imported/assets_bush_big_1.png-1dd370fa52175328080c3be9de162216.s3tc.ctex"]
+source_file="res://assets/sprites/tiles/assets_bush_big_1.png"
+dest_files=["res://.godot/imported/assets_bush_big_1.png-9c4fd14e753a5937d042c433a1b6a30d.s3tc.ctex"]
 
 [params]
 
