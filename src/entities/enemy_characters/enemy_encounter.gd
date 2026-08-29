@@ -12,7 +12,10 @@ func _ready() -> void:
 	
 	for i in range(3):
 			if i < enemies.size() and enemies[i] != null:
-				sprite_nodes[i].texture = enemies[i].sprite_texture
+				if enemies[i].world_texture != null:
+					sprite_nodes[i].texture = enemies[i].world_texture
+				else:
+					sprite_nodes[i].texture = enemies[i].sprite_texture
 			else:
 				sprite_nodes[i].hide()
 

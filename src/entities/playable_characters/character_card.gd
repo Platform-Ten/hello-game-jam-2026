@@ -3,31 +3,58 @@ extends PanelContainer
 signal card_clicked(character_data: CharacterData)
 
 @onready var icon_rect: TextureRect = $VBoxContainer/IconRect
+@onready var portrait_rect: TextureRect = $VBoxContainer/IconRect/PortraitRect
 @onready var name_label: Label = $VBoxContainer/NameLabel
+@onready var hp_label: Label = $VBoxContainer/HPLabel
 @onready var click_button: Button = $ClickButton
 
 var data: CharacterData
 
-func setup(_data: CharacterData) -> void:
-	data = _data
-	icon_rect.texture = data.sprite_texture
-	name_label.text = data.display_name
-	
-	# Podpinamy sygnał przycisku pod naszą funkcję
+func _ready() -> void:
+	# Nasłuchujemy kliknięcia w nasz niewidzialny przycisk
 	click_button.pressed.connect(_on_button_pressed)
 
+func setup(new_data: CharacterData) -> void:
+	data = new_data
+	name_label.text = data.display_name
+	
+	# Nakładanie portretów (Gracz vs Wróg)
+	if data.use_empty_card_bg:
+		icon_rect.texture = load("res://assets/sprites/cards/EmptyCard.png")
+		portrait_rect.texture = data.sprite_texture
+		portrait_rect.show()
+	else:
+		icon_rect.texture = data.sprite_texture
+		portrait_rect.hide()
+		
+	_update_hp_display()
+
+func _update_hp_display() -> void:
+	if GameManager.party_hp.has(data):
+		var current_hp = GameManager.party_hp[data]
+		hp_label.text = "HP: %d/%d" % [current_hp, data.max_hp]
+		
+		if current_hp <= 0:
+			modulate = Color(0.4, 0.4, 0.4, 1.0) # Zgaszona karta po śmierci
+	else:
+		# Dla wrogów lub testów, gdzie HP nie jest w GameManagerze
+		hp_label.text = "HP: 1/1"
+
+# Funkcja wysyłająca sygnał do CombatScreen
 func _on_button_pressed() -> void:
-	# Ziutek nie decyduje czy może "dołączyć"
 	card_clicked.emit(data)
 
-# Funkcja wywoływana przez $Global/game_manager.gd
-func update_visual_state(is_selected: bool, is_roster_full: bool) -> void:
+# Funkcja kontrolowana przez CombatScreen (podświetlanie i blokowanie)
+func update_visual_state(is_selected: bool, is_blocked: bool) -> void:
 	if is_selected:
-		# Zaznaczona karta
-		modulate = Color(0.343, 1.0, 0.765, 1.0)
-		click_button.disabled = false
+		modulate = Color(0.5, 1.0, 0.5, 1.0) # Zielone podświetlenie wybranych
+	elif is_blocked:
+		modulate = Color(0.5, 0.5, 0.5, 1.0) # Szare zablokowane
 	else:
-		# Odznaczona wraca do normy
-		modulate = Color.WHITE
-		# Zablokuj kliknięcie, jeśli gracz ma już 3 postacie, a ta nie jest zaznaczona
-		click_button.disabled = is_roster_full
+		# Upewniamy się, że martwa postać pozostanie szara, nawet gdy jest odznaczona
+		if GameManager.party_hp.has(data) and GameManager.party_hp[data] <= 0:
+			modulate = Color(0.4, 0.4, 0.4, 1.0)
+		else:
+			modulate = Color(1.0, 1.0, 1.0, 1.0) # Normalny biały kolor
+			
+	click_button.disabled = is_blocked

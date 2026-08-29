@@ -17,10 +17,13 @@ func _ready() -> void:
 
 func _inject_test_party() -> void:
 	if GameManager.active_party.is_empty():
-		# Ścieżki do plików .tres
-		GameManager.active_party.append(load("res://config/char_1.tres"))
-		GameManager.active_party.append(load("res://config/char_2.tres"))
-		GameManager.active_party.append(load("res://config/char_3.tres"))
+		var char1 = load("res://config/char_1.tres")
+		var char2 = load("res://config/char_2.tres")
+		var char3 = load("res://config/char_3.tres")
+		
+		if char1: GameManager.toggle_character(char1)
+		if char2: GameManager.toggle_character(char2)
+		if char3: GameManager.toggle_character(char3)
 
 func _on_encounter_reached(encounter_node: Node3D) -> void:
 	active_encounter = encounter_node
@@ -32,35 +35,39 @@ func _on_attack_resolved(result: Dictionary) -> void:
 		var name_of_attack = result.get("symbiosis_name", "Atak")
 		var target = result.get("target_enemy")
 		var is_critical = result.get("is_critical", false)
+		## Efekt z karty + napis
 		if is_critical:
-			# Pokazujemy epicki napis i odpalamy efekty z kart!
-			_show_feedback_text("SYMBIOZA!\n" + name_of_attack, Color.GOLD)
+			feedback_hud.show_message("SYMBIOZA!\n" + name_of_attack, Color.GOLD, true)
 			_apply_symbiosis_effects(result.get("effects", []))
 		else:
-			_show_feedback_text(name_of_attack, Color.WHITE)
+			feedback_hud.show_message(name_of_attack, Color.WHITE, false)
 			
 		_kill_individual_enemy(target)
 	else:
-		_show_feedback_text("PUDŁO!", Color.RED)
-		_lose_encounter()
+		var bad_combo = result.get("involved_chars", [])
+		_lose_encounter(bad_combo)
 
 func _apply_symbiosis_effects(effects: Array) -> void:
 	for effect in effects:
 		match effect:
 			CharacterData.SymbiosisEffect.HEAL:
-				# Leczymy drużynę do maksimum (lub o 1 HP)
-				if GameManager.current_party_hp < GameManager.max_party_hp:
-					GameManager.current_party_hp += 1
-					print("Uleczono 1 HP! Obecne HP: ", GameManager.current_party_hp)
+				# Przechodzimy przez wszystkie postacie w drużynie
+				for char_data in GameManager.active_party:
+					# Sprawdzamy, czy postać jest w słowniku HP i czy nadal żyje
+					if GameManager.party_hp.has(char_data) and GameManager.party_hp[char_data] > 0:
+						# Leczymy tylko tych, którym brakuje HP
+						if GameManager.party_hp[char_data] < char_data.max_hp:
+							GameManager.party_hp[char_data] += 1
+				print("EFEKT SYMBIOZY: Drużyna została uleczona o 1 HP!")
 			
 			CharacterData.SymbiosisEffect.SHIELD:
-				print("ZDOBYTO TARCZĘ! (Do oprogramowania: ignoruje następne obrażenia)")
+				print("EFEKT SYMBIOZY: ZDOBYTO TARCZĘ!")
 				
 			CharacterData.SymbiosisEffect.PIERCE:
-				print("PRZEBICIE! (Do oprogramowania: zabija dodatkowego wroga w tle)")
+				print("EFEKT SYMBIOZY: PRZEBICIE!")
 			
 			CharacterData.SymbiosisEffect.POISON:
-				print("TRUCIZNA! (Do oprogramowania: nakłada status na wrogów)")
+				print("EFEKT SYMBIOZY: TRUCIZNA!")
 
 func _show_feedback_text(msg: String, color: Color) -> void:
 	# Delegujemy zadanie do naszej nowej, mądrej sceny UI!
@@ -92,6 +99,19 @@ func _win_encounter() -> void:
 	camera_rig.is_in_encounter = false
 	camera_rig.set_moving(true)
 
-func _lose_encounter() -> void:
-	GameManager.take_damage(1)
+func _lose_encounter(involved_chars: Array) -> void:
+	# 1. Zadajemy po 1 pkt obrażeń nieudacznikom
+	for char_data in involved_chars:
+		GameManager.take_damage(char_data, 1)
+		
+	# 2. Sprawdzamy stan drużyny (czy przeżyło co najmniej 2?)
+	var alive_count = 0
+	for hp in GameManager.party_hp.values():
+		if hp > 0: alive_count += 1
+		
+	if alive_count < 1:
+		print("GAME OVER!")
+		# Tu później wezwiesz ekran końcowy
+		return
+		
 	combat_screen.reset_for_retry(active_encounter.active_enemies)

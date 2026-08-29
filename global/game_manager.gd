@@ -6,30 +6,31 @@ extends Node
 
 ## Customowy sygnał, odpowiada za sprawdzanie najpierw czy postać została dodana do drużyny, czy też zginęła w walce.
 signal party_updated(active_party: Array[CharacterData])
-signal party_hp_changed(current_hp: int)
 signal game_over
 
 ## Stała odpowiadająca za rozmiar drużyny.
 ## Gracze uwielbiają trójki, więc się ich trzymamy.
 const MAX_PARTY_SIZE = 3
 var active_party: Array[CharacterData] = []
-var max_party_hp: int = 3
-var current_party_hp: int = 3
 
-## System życia drużyny
-func take_damage(amount: int = 1) -> void:
-	current_party_hp -= amount
-	party_hp_changed.emit(current_party_hp)
-	
-	if current_party_hp <= 0:
-		game_over.emit()
+var party_hp: Dictionary = {}
 
 func toggle_character(character: CharacterData) -> void:
-	# Jeśli postać jest już w drużynie, to ją usuwa
 	if active_party.has(character):
 		active_party.erase(character)
-	# W przeciwnym razie, jeśli jest miejsce, ją dodaje
+		party_hp.erase(character)
 	elif active_party.size() < MAX_PARTY_SIZE:
 		active_party.append(character)
+		party_hp[character] = character.max_hp # Przypisanie max HP z pliku .tres na start
 		
 	party_updated.emit(active_party)
+
+## System życia drużyny
+func take_damage(char_data: CharacterData, amount: int = 1) -> void:
+	if party_hp.has(char_data):
+		party_hp[char_data] -= amount
+		
+		# Zabezpieczenie przed ujemnym HP
+		if party_hp[char_data] <= 0:
+			party_hp[char_data] = 0
+			print(char_data.display_name, " został(a) wyeliminowana!")
