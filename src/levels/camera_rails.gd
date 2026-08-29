@@ -6,7 +6,7 @@ signal encounter_reached(encounter_node: Node3D)
 
 @export_group("Movement speed")
 ## Podstawowa prędkość poruszania się "po szynach" (jednostki/sekundę)
-@export var base_speed: float = 3.0
+@export var base_speed: float = 10.0
 ## Płynność przyspieszania i hamowania
 @export var acceleration: float = 4.0
 

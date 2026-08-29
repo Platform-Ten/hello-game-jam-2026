@@ -25,6 +25,7 @@ mouse_filter = 2
 [node name="HandshakeIcon" type="TextureRect" parent="VBoxContainer" unique_id=1561282634]
 visible = false
 layout_mode = 2
+mouse_filter = 2
 texture = ExtResource("2_cvkdw")
 stretch_mode = 3
 

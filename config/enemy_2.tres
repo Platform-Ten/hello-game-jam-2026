@@ -1,14 +1,15 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://co7kx7koe2ta8"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_0r5m2"]
-[ext_resource type="Texture2D" uid="uid://bok6exiyvigpn" path="res://assets/sprites/enemies/SnakeGreen.png" id="2_0r5m2"]
+[ext_resource type="Texture2D" uid="uid://cwrk1igpn8mij" path="res://assets/sprites/cards/SnakeCard.png" id="2_0r5m2"]
+[ext_resource type="Texture2D" uid="uid://c3gerogx6uh4a" path="res://assets/sprites/enemies/SnakeBlue.png" id="3_7ljuk"]
 
 [resource]
 script = ExtResource("1_0r5m2")
 id = &"enemy_2"
 display_name = "Papier"
 sprite_texture = ExtResource("2_0r5m2")
-use_empty_card_bg = true
+world_texture = ExtResource("3_7ljuk")
 element = 1
 symbiosis_effect = 4
 max_hp = 1
