@@ -1,37 +1,20 @@
 [gd_scene format=3 uid="uid://c235ykg18lhri"]
 
-<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://df3rdixo4dffc" path="res://Assets/Lobby/tl21.png" id="1_2i7rb"]
 [ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_a6w0l"]
 [ext_resource type="Script" uid="uid://bpr8g3ii8cbkp" path="res://src/ui/lobby/lobby.gd" id="1_dy84s"]
 [ext_resource type="Texture2D" uid="uid://b374sy4i62wk4" path="res://Assets/Lobby/tl121.png" id="1_gc26w"]
 [ext_resource type="Texture2D" uid="uid://dnhjtnntlsh5l" path="res://Assets/sprites/cards/MonkeyCard.png" id="3_m14ik"]
-=======
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://assets/fonts/Tengoku.ttf" id="1_a6w0l"]
-[ext_resource type="Texture2D" uid="uid://b2ct74gjcb2at" path="res://src/ui/lobby/lobby_sprites/trawa.png" id="2_qnu34"]
->>>>>>> 3bb8cca4eb85a185786f6f3e12b071c28b513c21
 [ext_resource type="Texture2D" uid="uid://y3d0u3e21ra" path="res://src/ui/lobby/lobby_sprites/fire.png" id="4_1vpbn"]
 [ext_resource type="Texture2D" uid="uid://cmcf1ffpl4rxy" path="res://Assets/Lobby/info2.png" id="4_dy84s"]
 [ext_resource type="Script" uid="uid://opg16qpa554r" path="res://src/ui/lobby/ogien.gd" id="4_qnu34"]
-<<<<<<< HEAD
-[ext_resource type="Script" uid="uid://dmsnpi8pfhgbt" path="res://src/ui/lobby/malpa_info.gd" id="5_qnu34"]
-[ext_resource type="Texture2D" uid="uid://cjriowwidtd8w" path="res://src/entities/playable_characters/AllAnimals.png" id="5_vdp6k"]
 [ext_resource type="Texture2D" uid="uid://bla012c847mnd" path="res://Assets/sprites/cards/BearCard.png" id="5_wy2oi"]
 [ext_resource type="Texture2D" uid="uid://ql7jx0ucxacv" path="res://Assets/sprites/cards/BirdCard.png" id="6_24ukj"]
-[ext_resource type="Texture2D" uid="uid://bj06io1ohvbxl" path="res://Assets/Lobby/mokey-bigger.png" id="6_ockfk"]
-[ext_resource type="Script" uid="uid://np3a7vas2roh" path="res://src/ui/main_menu/area_2d.gd" id="7_dhada"]
 [ext_resource type="Texture2D" uid="uid://dhcr5xuxnu87p" path="res://Assets/sprites/cards/PigCard.png" id="7_nwl5s"]
 [ext_resource type="Texture2D" uid="uid://c4cqsbfny65ow" path="res://Assets/Lobby/Gorilla24x26.png" id="8_dy84s"]
-[ext_resource type="Texture2D" uid="uid://ddkmf46mrucir" path="res://Assets/sprites/Animals/Bear.png" id="8_kdde2"]
 [ext_resource type="Texture2D" uid="uid://dvso7fvc3w8a0" path="res://Assets/sprites/cards/SkunkCard.png" id="8_uhnci"]
-[ext_resource type="Script" uid="uid://80r2qnylwrm6" path="res://src/ui/lobby/area_2d.gd" id="9_6sc5e"]
 [ext_resource type="Texture2D" uid="uid://cl68xydina6qv" path="res://Assets/Lobby/Gorilla24x26glow.png" id="9_fem1y"]
 [ext_resource type="Script" uid="uid://vd6gscl1uy26" path="res://src/ui/lobby/goryl.gd" id="9_fo6s1"]
-[ext_resource type="Texture2D" uid="uid://0lgllply2rny" path="res://Assets/Lobby/karta_2.png" id="10_5lypq"]
-[ext_resource type="Texture2D" uid="uid://c34oxws2xifvv" path="res://Assets/Lobby/bea_2.png" id="11_oxg5f"]
-[ext_resource type="Texture2D" uid="uid://cwhyee7prhqfi" path="res://Assets/sprites/Animals/Pig.png" id="11_x52in"]
-[ext_resource type="Texture2D" uid="uid://u0f21if73bom" path="res://Assets/Lobby/pig-bigger.png" id="12_iejem"]
-[ext_resource type="Script" uid="uid://c5tlkne23vfv6" path="res://src/ui/lobby/area_2d_pig.gd" id="13_6sc5e"]
 [ext_resource type="Texture2D" uid="uid://di5vohapl56bn" path="res://Assets/Lobby/Bear18.png" id="15_ruicn"]
 [ext_resource type="Texture2D" uid="uid://c60gp0qtn8kc0" path="res://Assets/Lobby/Bear18glow.png" id="16_u15kd"]
 [ext_resource type="Texture2D" uid="uid://cn0cje1hd8pg5" path="res://Assets/Lobby/swietlik.png" id="18_be2up"]
@@ -39,34 +22,9 @@
 [ext_resource type="Texture2D" uid="uid://crut67put6biy" path="res://Assets/Lobby/Bird15.png" id="20_qb00w"]
 [ext_resource type="Texture2D" uid="uid://3u0aokr18ycc" path="res://Assets/Lobby/Pig2glow.png" id="20_uhnci"]
 [ext_resource type="Texture2D" uid="uid://dilfqcui6amnq" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
-[ext_resource type="Texture2D" uid="uid://4kfitjrfs8ld" path="res://Assets/sprites/Animals/Skunk.png" id="22_2i7rb"]
 [ext_resource type="Texture2D" uid="uid://dbdpj6la0xxfh" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
 [ext_resource type="Texture2D" uid="uid://j05adtpg8mrm" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
-[ext_resource type="Texture2D" uid="uid://kyolq3ded51s" path="res://Assets/Lobby/SKUNDS.png" id="23_gc26w"]
-[ext_resource type="Script" uid="uid://c0f8hw5gph482" path="res://src/ui/lobby/area_2d_skunks.gd" id="23_wp5bh"]
-[ext_resource type="Texture2D" uid="uid://cqxme7eghyvfd" path="res://Assets/sprites/Animals/Bird.png" id="24_wp5bh"]
 [ext_resource type="Texture2D" uid="uid://b68pr5s4m7r2m" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
-=======
-[ext_resource type="Texture2D" uid="uid://dgkj53ujlavq3" path="res://assets/lobby/trawa1.png" id="5_5lypq"]
-[ext_resource type="Script" uid="uid://dmsnpi8pfhgbt" path="res://src/ui/lobby/malpa_info.gd" id="5_qnu34"]
-[ext_resource type="Texture2D" uid="uid://cjriowwidtd8w" path="res://src/entities/playable_characters/AllAnimals.png" id="5_vdp6k"]
-[ext_resource type="Texture2D" uid="uid://bj06io1ohvbxl" path="res://assets/lobby/mokey-bigger.png" id="6_ockfk"]
-[ext_resource type="Texture2D" uid="uid://b1lom63qsbfic" path="res://assets/lobby/trawa2.png" id="6_oxg5f"]
-[ext_resource type="Script" uid="uid://np3a7vas2roh" path="res://src/ui/main_menu/area_2d.gd" id="7_dhada"]
-[ext_resource type="Texture2D" uid="uid://ddkmf46mrucir" path="res://assets/sprites/animals/Bear.png" id="8_kdde2"]
-[ext_resource type="Script" uid="uid://80r2qnylwrm6" path="res://src/ui/lobby/area_2d.gd" id="9_6sc5e"]
-[ext_resource type="Texture2D" uid="uid://eq6s8g1iwnuh" path="res://assets/lobby/bear-bigger.png" id="10_be2up"]
-[ext_resource type="Texture2D" uid="uid://cwhyee7prhqfi" path="res://assets/sprites/animals/Pig.png" id="11_x52in"]
-[ext_resource type="Texture2D" uid="uid://u0f21if73bom" path="res://assets/lobby/pig-bigger.png" id="12_iejem"]
-[ext_resource type="Script" uid="uid://c5tlkne23vfv6" path="res://src/ui/lobby/area_2d_pig.gd" id="13_6sc5e"]
-[ext_resource type="Texture2D" uid="uid://cn0cje1hd8pg5" path="res://assets/lobby/swietlik.png" id="18_be2up"]
-[ext_resource type="Texture2D" uid="uid://4kfitjrfs8ld" path="res://assets/sprites/animals/Skunk.png" id="22_2i7rb"]
-[ext_resource type="Texture2D" uid="uid://kyolq3ded51s" path="res://assets/lobby/SKUNDS.png" id="23_gc26w"]
-[ext_resource type="Script" uid="uid://c0f8hw5gph482" path="res://src/ui/lobby/area_2d_skunks.gd" id="23_wp5bh"]
-[ext_resource type="Texture2D" uid="uid://cqxme7eghyvfd" path="res://assets/sprites/animals/Bird.png" id="24_wp5bh"]
->>>>>>> 3bb8cca4eb85a185786f6f3e12b071c28b513c21
-[ext_resource type="Script" uid="uid://p64t00ccdqcm" path="res://src/ui/lobby/area_2d_bird.gd" id="26_m14ik"]
-[ext_resource type="Texture2D" uid="uid://bhr2rl661hklt" path="res://assets/lobby/BIRD.png" id="27_dy84s"]
 
 [sub_resource type="Gradient" id="Gradient_6sc5e"]
 offsets = PackedFloat32Array(0.021857923, 0.30327868, 0.77868855)
@@ -167,21 +125,6 @@ animations = [{
 "name": &"default",
 "speed": 5.0
 }]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yy83c"]
-size = Vector2(149, 130)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ii5oi"]
-size = Vector2(106, 107.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_o0uaa"]
-size = Vector2(103, 103.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_m14ik"]
-size = Vector2(141.5, 98.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_5lypq"]
-size = Vector2(129.15419, 115.93198)
 
 [node name="Lobby" type="Node2D" unique_id=241285708]
 script = ExtResource("1_dy84s")
@@ -309,7 +252,7 @@ scale = Vector2(4.285, 4.285)
 texture = ExtResource("8_uhnci")
 
 [node name="MarginContainerGoryl" type="MarginContainer" parent="." unique_id=251852661]
-anchors_preset = -1
+visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
@@ -367,7 +310,6 @@ theme_override_font_sizes/font_size = 49
 text = "UI_CHOOSE_PLAYER"
 
 [node name="Goryl" type="TextureButton" parent="." unique_id=1349095819]
-anchors_preset = -1
 offset_left = 472.0
 offset_top = 272.0
 offset_right = 512.0
@@ -382,7 +324,6 @@ flip_h = true
 script = ExtResource("9_fo6s1")
 
 [node name="Bear" type="TextureButton" parent="." unique_id=1454709633]
-anchors_preset = -1
 offset_left = 368.0
 offset_top = 384.0
 offset_right = 408.0
@@ -404,7 +345,6 @@ speed_scale = 2.0
 script = ExtResource("4_qnu34")
 
 [node name="Pig" type="TextureButton" parent="." unique_id=1589699231]
-anchors_preset = -1
 offset_left = 656.0
 offset_top = 408.00003
 offset_right = 696.0
@@ -418,7 +358,6 @@ stretch_mode = 0
 metadata/_edit_use_anchors_ = true
 
 [node name="Bird" type="TextureButton" parent="." unique_id=624892306]
-anchors_preset = -1
 offset_left = 692.0
 offset_top = 498.0
 offset_right = 732.0
@@ -431,7 +370,6 @@ ignore_texture_size = true
 stretch_mode = 0
 
 [node name="Skunks" type="TextureButton" parent="." unique_id=1639288110]
-anchors_preset = -1
 offset_left = 312.0
 offset_top = 477.00003
 offset_right = 367.23157
@@ -458,320 +396,6 @@ scale = Vector2(1.47, 1.47)
 mouse_filter = 2
 texture = ExtResource("26_gc26w")
 
-[node name="STARE" type="Node" parent="." unique_id=142102489]
-
-[node name="MalpaInfo" type="Control" parent="STARE" unique_id=1053879244]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 118.0
-offset_top = 230.00002
-offset_right = 1271.0
-offset_bottom = 882.0
-scale = Vector2(0.81, 0.81)
-mouse_filter = 2
-script = ExtResource("5_qnu34")
-
-[node name="Malpa" type="Sprite2D" parent="STARE/MalpaInfo" unique_id=1490143197]
-position = Vector2(610, 420)
-scale = Vector2(0.6122287, 0.61222875)
-texture = ExtResource("5_vdp6k")
-flip_h = true
-hframes = 5
-frame = 1
-
-[node name="Area2DMalpa" type="Area2D" parent="STARE/MalpaInfo" unique_id=1613975696]
-position = Vector2(600.00006, 395.06174)
-script = ExtResource("7_dhada")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="STARE/MalpaInfo/Area2DMalpa" unique_id=1588029680]
-position = Vector2(8.641907, 11.111084)
-shape = SubResource("RectangleShape2D_yy83c")
-
-[node name="TabliczkaMalpa" type="Sprite2D" parent="STARE/MalpaInfo" unique_id=979117653]
-visible = false
-position = Vector2(609.8766, 23.456757)
-scale = Vector2(4.17, 4.17)
-texture = ExtResource("6_ockfk")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="STARE/MalpaInfo/TabliczkaMalpa" unique_id=2008468826]
-clip_contents = true
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 1.9184686
-offset_top = -19.904072
-offset_right = 1.9184723
-offset_bottom = -19.904072
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.32, 0.32)
-alignment = 1
-
-[node name="RasaMalpa" type="Label" parent="STARE/MalpaInfo/TabliczkaMalpa/VBoxContainer" unique_id=604588378]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 30
-text = "Goryl"
-horizontal_alignment = 1
-
-[node name="ImieMalpa" type="Label" parent="STARE/MalpaInfo/TabliczkaMalpa/VBoxContainer" unique_id=1896624710]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-text = "Zbyszek"
-horizontal_alignment = 1
-
-[node name="BearInfo" type="Control" parent="STARE" unique_id=1156761187]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 119.0
-offset_top = 50.0
-offset_right = 1262.0
-offset_bottom = 700.0
-scale = Vector2(0.81, 0.81)
-mouse_filter = 2
-
-[node name="Bear" type="Sprite2D" parent="STARE/BearInfo" unique_id=553731702]
-position = Vector2(473.99997, 473.99997)
-scale = Vector2(6.585, 6.585)
-texture = ExtResource("8_kdde2")
-flip_h = true
-
-[node name="Area2DBear" type="Area2D" parent="STARE/BearInfo" unique_id=745247755]
-position = Vector2(475.3087, 460.49387)
-script = ExtResource("9_6sc5e")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="STARE/BearInfo/Area2DBear" unique_id=1297355435]
-position = Vector2(-2.4692383, 13.58017)
-shape = SubResource("RectangleShape2D_ii5oi")
-
-[node name="NinePatchRect" type="NinePatchRect" parent="STARE/BearInfo" unique_id=1142760564]
-layout_mode = 0
-offset_left = 603.7038
-offset_top = 160.49384
-offset_right = 649.7038
-offset_bottom = 200.49384
-scale = Vector2(4.12, 4.12)
-texture = ExtResource("10_5lypq")
-region_rect = Rect2(50, 3, 48, 56)
-patch_margin_left = 10
-patch_margin_top = 10
-patch_margin_right = 10
-patch_margin_bottom = 10
-axis_stretch_horizontal = 1
-axis_stretch_vertical = 1
-
-[node name="TextureRect" type="TextureRect" parent="STARE/BearInfo" unique_id=192170728]
-layout_mode = 0
-offset_left = 392.59265
-offset_top = 123.456795
-offset_right = 496.59265
-offset_bottom = 182.45679
-scale = Vector2(4.12, 4.12)
-texture = ExtResource("11_oxg5f")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="STARE/BearInfo/TextureRect" unique_id=950422651]
-clip_contents = true
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 54.380905
-offset_top = 9.519962
-offset_right = 54.380905
-offset_bottom = 9.5199585
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.32, 0.32)
-alignment = 1
-
-[node name="Rasa" type="Label" parent="STARE/BearInfo/TextureRect/VBoxContainer" unique_id=2043000949]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 30
-text = "Misiek"
-horizontal_alignment = 1
-
-[node name="Imie" type="Label" parent="STARE/BearInfo/TextureRect/VBoxContainer" unique_id=575662277]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-text = "COS"
-horizontal_alignment = 1
-
-[node name="PigInfo" type="Control" parent="STARE" unique_id=229042114]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 107.99998
-offset_top = 20.999998
-offset_right = 147.99997
-offset_bottom = 61.0
-scale = Vector2(0.81, 0.81)
-mouse_filter = 2
-
-[node name="Pig" type="Sprite2D" parent="STARE/PigInfo" unique_id=1373222513]
-position = Vector2(729, 498)
-scale = Vector2(6.435, 6.435)
-texture = ExtResource("11_x52in")
-
-[node name="Area2DPig" type="Area2D" parent="STARE/PigInfo" unique_id=837333736]
-position = Vector2(722.2223, 483.95068)
-script = ExtResource("13_6sc5e")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="STARE/PigInfo/Area2DPig" unique_id=181278895]
-position = Vector2(7.4073496, 13.580189)
-shape = SubResource("RectangleShape2D_o0uaa")
-
-[node name="TabliczkaPig" type="Sprite2D" parent="STARE/PigInfo" unique_id=821316051]
-visible = false
-position = Vector2(622.2222, 281.48148)
-scale = Vector2(4.17, 4.17)
-texture = ExtResource("12_iejem")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="STARE/PigInfo/TabliczkaPig" unique_id=1287410439]
-clip_contents = true
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 1.9184686
-offset_top = -19.904072
-offset_right = 1.9184723
-offset_bottom = -19.904072
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.32, 0.32)
-alignment = 1
-
-[node name="Rasa" type="Label" parent="STARE/PigInfo/TabliczkaPig/VBoxContainer" unique_id=408224865]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 30
-text = "Swinia"
-horizontal_alignment = 1
-
-[node name="Imie" type="Label" parent="STARE/PigInfo/TabliczkaPig/VBoxContainer" unique_id=1614418205]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-text = "COS"
-horizontal_alignment = 1
-
-[node name="SkunksInfo" type="Control" parent="STARE" unique_id=1332596157]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 106.0
-offset_top = 29.999998
-offset_right = 1263.0
-offset_bottom = 677.0
-scale = Vector2(0.81, 0.81)
-mouse_filter = 2
-
-[node name="Skunks" type="Sprite2D" parent="STARE/SkunksInfo" unique_id=1666118625]
-position = Vector2(482.0001, 579)
-scale = Vector2(6.435, 6.435)
-texture = ExtResource("22_2i7rb")
-flip_h = true
-
-[node name="Area2DSkunks" type="Area2D" parent="STARE/SkunksInfo" unique_id=1449794657]
-position = Vector2(490.12347, 579.0124)
-script = ExtResource("23_wp5bh")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="STARE/SkunksInfo/Area2DSkunks" unique_id=1533768595]
-position = Vector2(3.33786e-06, -1.2345445)
-shape = SubResource("RectangleShape2D_m14ik")
-
-[node name="TabliczkaSkunks" type="Sprite2D" parent="STARE/SkunksInfo" unique_id=1960147815]
-visible = false
-position = Vector2(687.65436, 241.97531)
-scale = Vector2(4.17, 4.17)
-texture = ExtResource("23_gc26w")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="STARE/SkunksInfo/TabliczkaSkunks" unique_id=815704125]
-clip_contents = true
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 1.9184686
-offset_top = -19.904072
-offset_right = 1.9184723
-offset_bottom = -19.904072
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.32, 0.32)
-alignment = 1
-
-[node name="Rasa" type="Label" parent="STARE/SkunksInfo/TabliczkaSkunks/VBoxContainer" unique_id=751127402]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 30
-text = "Swinia"
-horizontal_alignment = 1
-
-[node name="Imie" type="Label" parent="STARE/SkunksInfo/TabliczkaSkunks/VBoxContainer" unique_id=1379872192]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-text = "COS"
-horizontal_alignment = 1
-
-[node name="BirdInfo" type="Control" parent="STARE" unique_id=1472497312]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 96.0
-offset_top = 55.0
-offset_right = 1253.0
-offset_bottom = 702.0
-scale = Vector2(0.81, 0.81)
-mouse_filter = 2
-
-[node name="Bird" type="Sprite2D" parent="STARE/BirdInfo" unique_id=515625267]
-position = Vector2(809, 567)
-scale = Vector2(6.435, 6.435)
-texture = ExtResource("24_wp5bh")
-
-[node name="Area2DBird" type="Area2D" parent="STARE/BirdInfo" unique_id=1470329121]
-position = Vector2(804.93835, 559.2593)
-script = ExtResource("26_m14ik")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="STARE/BirdInfo/Area2DBird" unique_id=629935810]
-position = Vector2(6.172798, 7.407387)
-scale = Vector2(1.0000005, 1.0000005)
-shape = SubResource("RectangleShape2D_5lypq")
-
-[node name="TabliczkaBird" type="Sprite2D" parent="STARE/BirdInfo" unique_id=1248552681]
-visible = false
-position = Vector2(637.03705, 239.50618)
-scale = Vector2(4.17, 4.17)
-texture = ExtResource("27_dy84s")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="STARE/BirdInfo/TabliczkaBird" unique_id=142771670]
-clip_contents = true
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 1.9184686
-offset_top = -19.904072
-offset_right = 1.9184723
-offset_bottom = -19.904072
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.32, 0.32)
-alignment = 1
-
-[node name="Rasa" type="Label" parent="STARE/BirdInfo/TabliczkaBird/VBoxContainer" unique_id=78747826]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 30
-text = "Swinia"
-horizontal_alignment = 1
-
-[node name="Imie" type="Label" parent="STARE/BirdInfo/TabliczkaBird/VBoxContainer" unique_id=647057430]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_a6w0l")
-text = "COS"
-horizontal_alignment = 1
-
 [connection signal="mouse_entered" from="Goryl" to="." method="_on_goryl_mouse_entered"]
 [connection signal="mouse_exited" from="Goryl" to="." method="_on_goryl_mouse_exited"]
 [connection signal="pressed" from="Goryl" to="." method="_on_goryl_pressed"]
@@ -784,13 +408,3 @@ horizontal_alignment = 1
 [connection signal="mouse_entered" from="Skunks" to="." method="_on_skunks_mouse_entered"]
 [connection signal="mouse_exited" from="Skunks" to="." method="_on_skunks_mouse_exited"]
 [connection signal="pressed" from="Skunks" to="." method="_on_skunks_pressed"]
-[connection signal="mouse_entered" from="STARE/MalpaInfo/Area2DMalpa" to="STARE/MalpaInfo/Area2DMalpa" method="_on_mouse_entered"]
-[connection signal="mouse_exited" from="STARE/MalpaInfo/Area2DMalpa" to="STARE/MalpaInfo/Area2DMalpa" method="_on_mouse_exited"]
-[connection signal="mouse_entered" from="STARE/BearInfo/Area2DBear" to="STARE/MalpaInfo" method="_on_area_2d_bear_mouse_entered"]
-[connection signal="mouse_exited" from="STARE/BearInfo/Area2DBear" to="STARE/MalpaInfo" method="_on_area_2d_bear_mouse_exited"]
-[connection signal="mouse_entered" from="STARE/PigInfo/Area2DPig" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_entered"]
-[connection signal="mouse_exited" from="STARE/PigInfo/Area2DPig" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_exited"]
-[connection signal="mouse_entered" from="STARE/SkunksInfo/Area2DSkunks" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_entered"]
-[connection signal="mouse_exited" from="STARE/SkunksInfo/Area2DSkunks" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_exited"]
-[connection signal="mouse_entered" from="STARE/BirdInfo/Area2DBird" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_entered"]
-[connection signal="mouse_exited" from="STARE/BirdInfo/Area2DBird" to="STARE/MalpaInfo" method="_on_area_2d_pig_mouse_exited"]

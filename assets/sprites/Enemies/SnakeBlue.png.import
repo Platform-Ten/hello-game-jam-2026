@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3gerogx6uh4a"
-path="res://.godot/imported/SnakeBlue.png-e425a843a6e52c72b7372db8e7f56ce5.ctex"
+path="res://.godot/imported/SnakeBlue.png-2a2bdc3e82345e39d679522d70f6c8ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/enemies/SnakeBlue.png"
-dest_files=["res://.godot/imported/SnakeBlue.png-e425a843a6e52c72b7372db8e7f56ce5.ctex"]
+source_file="res://Assets/sprites/Enemies/SnakeBlue.png"
+dest_files=["res://.godot/imported/SnakeBlue.png-2a2bdc3e82345e39d679522d70f6c8ee.ctex"]
 
 [params]
 

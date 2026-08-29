@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://eq6s8g1iwnuh"
-path="res://.godot/imported/bear-bigger.png-74497b61942b66a191095d0ee133435d.ctex"
+path="res://.godot/imported/bear-bigger.png-a01b02df628e6961f5bab4306984342f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/bear-bigger.png"
-dest_files=["res://.godot/imported/bear-bigger.png-74497b61942b66a191095d0ee133435d.ctex"]
+source_file="res://Assets/Lobby/bear-bigger.png"
+dest_files=["res://.godot/imported/bear-bigger.png-a01b02df628e6961f5bab4306984342f.ctex"]
 
 [params]
 
