@@ -2,15 +2,13 @@
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_yubyp"]
 [ext_resource type="Texture2D" uid="uid://cwrk1igpn8mij" path="res://assets/sprites/cards/SnakeCard.png" id="2_jsayj"]
-[ext_resource type="Texture2D" uid="uid://dms5dbf46evlj" path="res://assets/sprites/Enemies/SnakeBase.png" id="3_avhps"]
+[ext_resource type="Texture2D" uid="uid://dms5dbf46evlj" path="res://assets/sprites/enemies/SnakeBase.png" id="3_avhps"]
 
 [resource]
 script = ExtResource("1_yubyp")
 id = &"enemy_1"
-display_name = "Kamień"
 sprite_texture = ExtResource("2_jsayj")
 world_texture = ExtResource("3_avhps")
-use_empty_card_bg = true
 symbiosis_effect = 4
 max_hp = 1
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2lb2060hsp1n"
-path="res://.godot/imported/HP2.png-0b246487f6d3b34811c6494b151dd859.ctex"
+path="res://.godot/imported/HP2.png-1226c4efa93db671c7fd32c665adccf9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/effects/HP2.png"
-dest_files=["res://.godot/imported/HP2.png-0b246487f6d3b34811c6494b151dd859.ctex"]
+source_file="res://assets/sprites/effects/HP2.png"
+dest_files=["res://.godot/imported/HP2.png-1226c4efa93db671c7fd32c665adccf9.ctex"]
 
 [params]
 

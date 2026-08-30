@@ -9,7 +9,8 @@ var active_encounter: Node3D = null
 @onready var feedback_hud = $HUD
 
 func _ready() -> void:
-	_inject_test_party()
+	if GameManager.active_party.is_empty():
+		_inject_test_party()
 	
 	camera_rig.encounter_reached.connect(_on_encounter_reached)
 	CombatResolver.attack_resolved.connect(_on_attack_resolved)
@@ -46,13 +47,13 @@ func _on_attack_resolved(result: Dictionary) -> void:
 		
 		_kill_silently(target)
 	else:
-		feedback_hud.show_message("PUDŁO!", Color.RED, false)
+		feedback_hud.show_message("OOF!", Color.RED, false)
 		_take_damage_logic(result.get("involved_chars", []))
 	
 	# KROK 2: Obrażenia z trucizny (Kwas wyżera wroga!)
 	for p_enemy in dying_from_poison:
 		if active_encounter and active_encounter.active_enemies.has(p_enemy):
-			print("EFEKT: Trucizna zabija wroga: ", p_enemy.display_name)
+			print("SYMBIOZA: Trucizna zabija wroga: ", p_enemy.display_name)
 			_kill_silently(p_enemy)
 	
 	# KROK 3: Sprawdzenie stanu (Czy to koniec walki, czy gramy dalej?)
@@ -104,22 +105,22 @@ func _apply_symbiosis_effects(effects: Array) -> void:
 					if GameManager.party_hp.has(char_data) and GameManager.party_hp[char_data] > 0:
 						if GameManager.party_hp[char_data] < char_data.max_hp:
 							GameManager.party_hp[char_data] += 1
-				print("EFEKT: Uleczono żyjących o 1 HP!")
+				print("SYMBIOZA: Uleczono żyjących o 1 HP!")
 			
 			CharacterData.SymbiosisEffect.SHIELD:
 				GameManager.active_shields += 1
-				print("EFEKT: Dodano ładunek tarczy!")
+				print("SYMBIOZA: Dodano ładunek tarczy!")
 				
 			CharacterData.SymbiosisEffect.FOCUS:
 				GameManager.has_focus = true
-				print("EFEKT: Następny atak będzie z buffem +1 (Skupienie)!")
+				print("SYMBIOZA: Następny atak będzie z buffem +1 (Skupienie)!")
 				
 			CharacterData.SymbiosisEffect.REVIVE:
 				for char_data in GameManager.active_party:
 					# Szukamy martwego członka drużyny
 					if GameManager.party_hp.has(char_data) and GameManager.party_hp[char_data] <= 0:
 						GameManager.party_hp[char_data] = 1
-						print("EFEKT: Wskrzeszono postać z 1 HP: ", char_data.display_name)
+						print("SYMBIOZA: Wskrzeszono postać z 1 HP: ", char_data.display_name)
 						break # Wskrzeszamy tylko jednego na raz
 			
 			CharacterData.SymbiosisEffect.POISON:
@@ -141,7 +142,7 @@ func _apply_symbiosis_effects(effects: Array) -> void:
 						var sprite = active_encounter.get_sprite_for_enemy(unlucky_enemy)
 						if sprite:
 							sprite.modulate = Color(0.3, 1.0, 0.3, 1.0) # Zazielenienie sprite'a 3D
-						print("EFEKT: Zatruto wroga obok!")
+						print("SYMBIOZA: Zatruto wroga obok!")
 
 func _show_feedback_text(msg: String, color: Color) -> void:
 	# Delegujemy zadanie do naszej nowej, mądrej sceny UI!
@@ -192,8 +193,8 @@ func _lose_encounter(involved_chars: Array) -> void:
 	for hp in GameManager.party_hp.values():
 		if hp > 0: alive_count += 1
 		
-	if alive_count < 2:
-		print("GAME OVER! Nie masz wystarczającej liczby postaci do tworzenia symbiozy.")
+	if alive_count < 1:
+		print("GAME OVER!")
 		return
 		
 	# Odświeżamy UI (żeby karty pokazały ew. utratę HP lub nowe tło)
