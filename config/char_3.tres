@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cwpbpe8ld0byj"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_ncf4j"]
-[ext_resource type="Texture2D" uid="uid://bla012c847mnd" path="res://Assets/sprites/cards/BearCard.png" id="2_wn787"]
+[ext_resource type="Texture2D" uid="uid://bla012c847mnd" path="res://assets/sprites/cards/BearCard.png" id="2_wn787"]
 
 [resource]
 script = ExtResource("1_ncf4j")
 id = &"char_3"
-display_name = "Scissors"
+display_name = "Chuck"
 sprite_texture = ExtResource("2_wn787")
 element = 2
 symbiosis_effect = 2

@@ -6,10 +6,10 @@ uid="uid://nmuccofeqisc"
 
 [deps]
 
-files=["res://Assets/fonts/Peaberry Regular Spacing/translations.en.translation", "res://Assets/fonts/Peaberry Regular Spacing/translations.pl.translation"]
+files=["res://assets/fonts/Peaberry Regular Spacing/translations.en.translation", "res://assets/fonts/Peaberry Regular Spacing/translations.pl.translation"]
 
-source_file="res://Assets/fonts/Peaberry Regular Spacing/translations.csv"
-dest_files=["res://Assets/fonts/Peaberry Regular Spacing/translations.en.translation", "res://Assets/fonts/Peaberry Regular Spacing/translations.pl.translation"]
+source_file="res://assets/fonts/Peaberry Regular Spacing/translations.csv"
+dest_files=["res://assets/fonts/Peaberry Regular Spacing/translations.en.translation", "res://assets/fonts/Peaberry Regular Spacing/translations.pl.translation"]
 
 [params]
 

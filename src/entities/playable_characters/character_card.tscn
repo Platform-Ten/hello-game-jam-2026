@@ -3,8 +3,20 @@
 [ext_resource type="Script" uid="uid://c5cqjxlq33rwu" path="res://src/entities/playable_characters/character_card.gd" id="1_oxyr8"]
 [ext_resource type="Texture2D" uid="uid://b0m0d7uubhucb" path="res://assets/sprites/cards/EmptyCard.png" id="2_3e5vd"]
 [ext_resource type="Texture2D" uid="uid://qwskvj2a5m51" path="res://assets/sprites/effects/HPFull.png" id="3_by3km"]
+[ext_resource type="FontFile" uid="uid://bhifxmodfwg4r" path="res://assets/fonts/peaberry_base.woff" id="4_0hfoo"]
+[ext_resource type="Texture2D" uid="uid://cds755afl1vxr" path="res://assets/sprites/Frame2.png" id="4_s1der"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_by3km"]
+
+[sub_resource type="Theme" id="Theme_eykkr"]
+Label/fonts/font = ExtResource("4_0hfoo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0hfoo"]
+texture = ExtResource("4_s1der")
+texture_margin_left = 10.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
 
 [node name="CharacterCard" type="PanelContainer" unique_id=2058065441]
 custom_minimum_size = Vector2(128, 192)
@@ -35,20 +47,27 @@ grow_vertical = 2
 mouse_filter = 2
 expand_mode = 1
 stretch_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="HPIndicator" type="TextureRect" parent="VBoxContainer/IconRect" unique_id=120301940]
-custom_minimum_size = Vector2(45, 45)
+custom_minimum_size = Vector2(30, 30)
 layout_mode = 0
-offset_left = 19.0
-offset_top = 102.0
-offset_right = 64.0
-offset_bottom = 147.0
+anchor_left = 0.15625
+anchor_top = 0.6217949
+anchor_right = 0.5078125
+anchor_bottom = 0.9102564
 mouse_filter = 2
 texture = ExtResource("3_by3km")
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="NameLabel" type="Label" parent="VBoxContainer" unique_id=1043856571]
 layout_mode = 2
+size_flags_vertical = 1
+theme = SubResource("Theme_eykkr")
+theme_override_styles/normal = SubResource("StyleBoxTexture_0hfoo")
 horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="ClickButton" type="Button" parent="." unique_id=1016618035]
 layout_mode = 2

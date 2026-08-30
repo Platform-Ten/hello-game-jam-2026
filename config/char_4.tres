@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://b00n0s8pw5064"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_w1v3j"]
-[ext_resource type="Texture2D" uid="uid://dvso7fvc3w8a0" path="res://Assets/sprites/cards/SkunkCard.png" id="2_kktsl"]
+[ext_resource type="Texture2D" uid="uid://dvso7fvc3w8a0" path="res://assets/sprites/cards/SkunkCard.png" id="2_kktsl"]
 
 [resource]
 script = ExtResource("1_w1v3j")
 id = &"char_4"
-display_name = "Lizard"
+display_name = "Stinkers"
 sprite_texture = ExtResource("2_kktsl")
 element = 3
 symbiosis_effect = 3

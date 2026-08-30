@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dasg1wp421q0n"
-path="res://.godot/imported/Peaberry.png-783e190cb188371927122e612920e1a0.ctex"
+uid="uid://b64ih2ts44iy5"
+path="res://.godot/imported/BacgroundForest.png-3bc6acc2eeb4fea70d070ef5304a09b5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/fonts/Peaberry Regular Spacing/Peaberry.png"
-dest_files=["res://.godot/imported/Peaberry.png-783e190cb188371927122e612920e1a0.ctex"]
+source_file="res://src/ui/main_menu/BacgroundForest.png"
+dest_files=["res://.godot/imported/BacgroundForest.png-3bc6acc2eeb4fea70d070ef5304a09b5.ctex"]
 
 [params]
 

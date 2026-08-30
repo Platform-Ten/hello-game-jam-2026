@@ -35,4 +35,4 @@ func take_damage(char_data: CharacterData, amount: int = 1) -> void:
 		# Zabezpieczenie przed ujemnym HP
 		if party_hp[char_data] <= 0:
 			party_hp[char_data] = 0
-			print(char_data.display_name, " został(a) wyeliminowana!")
+			print(char_data.display_name, " OOF!")

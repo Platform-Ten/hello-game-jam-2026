@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://imlodl4lahfx"
-path="res://.godot/imported/HeadBear.png-77544277f00b2e5a0fece8d36c707429.ctex"
+path="res://.godot/imported/HeadBear.png-b484bac079aaab0b2aadfd79cbf273e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/Animals/heads/HeadBear.png"
-dest_files=["res://.godot/imported/HeadBear.png-77544277f00b2e5a0fece8d36c707429.ctex"]
+source_file="res://assets/sprites/animals/heads/HeadBear.png"
+dest_files=["res://.godot/imported/HeadBear.png-b484bac079aaab0b2aadfd79cbf273e2.ctex"]
 
 [params]
 

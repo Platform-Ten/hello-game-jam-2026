@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2tgeliqxfkqx"
-path="res://.godot/imported/Bear18glow.png-110004e19288e1a8cb16dff292f4153b.ctex"
+path="res://.godot/imported/Bear18glow.png-ad1c30a74f87974640be499052244d61.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Lobby/Bear18glow.png"
-dest_files=["res://.godot/imported/Bear18glow.png-110004e19288e1a8cb16dff292f4153b.ctex"]
+source_file="res://assets/lobby/Bear18glow.png"
+dest_files=["res://.godot/imported/Bear18glow.png-ad1c30a74f87974640be499052244d61.ctex"]
 
 [params]
 

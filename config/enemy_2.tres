@@ -2,12 +2,11 @@
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://src/data/character_data.gd" id="1_0r5m2"]
 [ext_resource type="Texture2D" uid="uid://cwrk1igpn8mij" path="res://assets/sprites/cards/SnakeCard.png" id="2_0r5m2"]
-[ext_resource type="Texture2D" uid="uid://c3gerogx6uh4a" path="res://assets/sprites/enemies/SnakeBlue.png" id="3_7ljuk"]
+[ext_resource type="Texture2D" uid="uid://cjngj3mapxrcw" path="res://assets/sprites/enemies/SnakeBlue.png" id="3_7ljuk"]
 
 [resource]
 script = ExtResource("1_0r5m2")
 id = &"enemy_2"
-display_name = "Papier"
 sprite_texture = ExtResource("2_0r5m2")
 world_texture = ExtResource("3_7ljuk")
 element = 1

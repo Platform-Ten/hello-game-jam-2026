@@ -77,5 +77,5 @@ func _get_matchup_score(attacker: int, defender: int) -> int:
 		T.SPOCK:
 			if defender in [T.ROCK, T.SCISSORS]: return 1
 			
-	# Jeśli to nie był remis, ani nie wygrywa... to przegrywa...
+	# Jeśli to nie był remis i ani nie wygrywa- TO PRZEGRYWA!!!
 	return -1

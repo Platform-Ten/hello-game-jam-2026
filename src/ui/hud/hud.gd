@@ -9,7 +9,7 @@ func _ready() -> void:
 	container.modulate.a = 0.0
 	label.text = ""
 
-# Cała logika animacji żyje teraz tutaj!
+## Funkcja odpowiadająca za logikę i samą "animację" efektów z walki
 func show_message(msg: String, color: Color, show_icon: bool = false) -> void:
 	label.text = msg
 	label.add_theme_color_override("font_color", color)
@@ -23,7 +23,6 @@ func show_message(msg: String, color: Color, show_icon: bool = false) -> void:
 	
 	var tween = create_tween().set_parallel(true)
 	
-	# Animujemy cały VBoxContainer (obrazek i tekst razem)
 	tween.tween_property(container, "scale", Vector2.ONE, 0.4)\
 		.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	
