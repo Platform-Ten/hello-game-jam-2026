@@ -14,3 +14,14 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# Ignore exported games/builds (adjust these folder names if you export elsewhere)
+bin/
+build/
+builds/
+exports/
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
+Desktop.ini
