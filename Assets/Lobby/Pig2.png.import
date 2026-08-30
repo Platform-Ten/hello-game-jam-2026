@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b736x3i8x26a3"
-path="res://.godot/imported/Pig2.png-33bb8cd0ade1dfa92913643c0c5d7584.ctex"
+path="res://.godot/imported/Pig2.png-b5f4cfed9d8e821508eb2f184c4e2117.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/Pig2.png"
-dest_files=["res://.godot/imported/Pig2.png-33bb8cd0ade1dfa92913643c0c5d7584.ctex"]
+source_file="res://Assets/Lobby/Pig2.png"
+dest_files=["res://.godot/imported/Pig2.png-b5f4cfed9d8e821508eb2f184c4e2117.ctex"]
 
 [params]
 

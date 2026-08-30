@@ -1,31 +1,32 @@
 [gd_scene format=3 uid="uid://c235ykg18lhri"]
 
-[ext_resource type="Texture2D" uid="uid://df3rdixo4dffc" path="res://Assets/Lobby/tl21.png" id="1_2i7rb"]
+[ext_resource type="Texture2D" uid="uid://cffxqac0y1eld" path="res://Assets/Lobby/tl21.png" id="1_2i7rb"]
 [ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_a6w0l"]
 [ext_resource type="Script" uid="uid://bpr8g3ii8cbkp" path="res://src/ui/lobby/lobby.gd" id="1_dy84s"]
-[ext_resource type="Texture2D" uid="uid://b374sy4i62wk4" path="res://Assets/Lobby/tl121.png" id="1_gc26w"]
+[ext_resource type="Texture2D" uid="uid://dnpsdbw1bj7kw" path="res://Assets/Lobby/tl121.png" id="1_gc26w"]
 [ext_resource type="Texture2D" uid="uid://dnhjtnntlsh5l" path="res://Assets/sprites/cards/MonkeyCard.png" id="3_m14ik"]
 [ext_resource type="Texture2D" uid="uid://y3d0u3e21ra" path="res://src/ui/lobby/lobby_sprites/fire.png" id="4_1vpbn"]
-[ext_resource type="Texture2D" uid="uid://cmcf1ffpl4rxy" path="res://Assets/Lobby/info2.png" id="4_dy84s"]
+[ext_resource type="Texture2D" uid="uid://d0y1df365xfp" path="res://Assets/Lobby/info2.png" id="4_dy84s"]
 [ext_resource type="Script" uid="uid://opg16qpa554r" path="res://src/ui/lobby/ogien.gd" id="4_qnu34"]
 [ext_resource type="Texture2D" uid="uid://bla012c847mnd" path="res://Assets/sprites/cards/BearCard.png" id="5_wy2oi"]
 [ext_resource type="Texture2D" uid="uid://ql7jx0ucxacv" path="res://Assets/sprites/cards/BirdCard.png" id="6_24ukj"]
 [ext_resource type="Texture2D" uid="uid://dhcr5xuxnu87p" path="res://Assets/sprites/cards/PigCard.png" id="7_nwl5s"]
-[ext_resource type="Texture2D" uid="uid://c4cqsbfny65ow" path="res://Assets/Lobby/Gorilla24x26.png" id="8_dy84s"]
+[ext_resource type="Texture2D" uid="uid://lpvm17brvsa0" path="res://Assets/Lobby/Gorilla24x26.png" id="8_dy84s"]
 [ext_resource type="Texture2D" uid="uid://dvso7fvc3w8a0" path="res://Assets/sprites/cards/SkunkCard.png" id="8_uhnci"]
-[ext_resource type="Texture2D" uid="uid://cl68xydina6qv" path="res://Assets/Lobby/Gorilla24x26glow.png" id="9_fem1y"]
+[ext_resource type="Texture2D" uid="uid://jyljg54ltncr" path="res://Assets/Lobby/Gorilla24x26glow.png" id="9_fem1y"]
 [ext_resource type="Script" uid="uid://vd6gscl1uy26" path="res://src/ui/lobby/goryl.gd" id="9_fo6s1"]
-[ext_resource type="Texture2D" uid="uid://di5vohapl56bn" path="res://Assets/Lobby/Bear18.png" id="15_ruicn"]
-[ext_resource type="Texture2D" uid="uid://c60gp0qtn8kc0" path="res://Assets/Lobby/Bear18glow.png" id="16_u15kd"]
-[ext_resource type="Texture2D" uid="uid://cn0cje1hd8pg5" path="res://Assets/Lobby/swietlik.png" id="18_be2up"]
-[ext_resource type="Texture2D" uid="uid://cj65pkt2sc7xx" path="res://Assets/Lobby/Pig2.png" id="19_nwl5s"]
-[ext_resource type="Texture2D" uid="uid://crut67put6biy" path="res://Assets/Lobby/Bird15.png" id="20_qb00w"]
-[ext_resource type="Texture2D" uid="uid://3u0aokr18ycc" path="res://Assets/Lobby/Pig2glow.png" id="20_uhnci"]
-[ext_resource type="Texture2D" uid="uid://dilfqcui6amnq" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
-[ext_resource type="Texture2D" uid="uid://dbdpj6la0xxfh" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
-[ext_resource type="Texture2D" uid="uid://j05adtpg8mrm" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="10_gc26w"]
+[ext_resource type="Texture2D" uid="uid://cbxl8rx7my5is" path="res://Assets/Lobby/Bear18.png" id="15_ruicn"]
+[ext_resource type="Texture2D" uid="uid://c2tgeliqxfkqx" path="res://Assets/Lobby/Bear18glow.png" id="16_u15kd"]
+[ext_resource type="Texture2D" uid="uid://bofuk03x04mjw" path="res://Assets/Lobby/swietlik.png" id="18_be2up"]
+[ext_resource type="Texture2D" uid="uid://b736x3i8x26a3" path="res://Assets/Lobby/Pig2.png" id="19_nwl5s"]
+[ext_resource type="Texture2D" uid="uid://dbk4gwggi25wd" path="res://Assets/Lobby/Bird15.png" id="20_qb00w"]
+[ext_resource type="Texture2D" uid="uid://j0awgl2llwo4" path="res://Assets/Lobby/Pig2glow.png" id="20_uhnci"]
+[ext_resource type="Texture2D" uid="uid://csyh4jm0vy5nl" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
+[ext_resource type="Texture2D" uid="uid://bxdpfo6nh2aw5" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
+[ext_resource type="Texture2D" uid="uid://dquut68ikjlq3" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
 [ext_resource type="AudioStream" uid="uid://bl4naauwlb2a1" path="res://Assets/Audio/lobby.wav" id="26_2i7rb"]
-[ext_resource type="Texture2D" uid="uid://b68pr5s4m7r2m" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
+[ext_resource type="Texture2D" uid="uid://p82u5gg7rg44" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
 
 [sub_resource type="Gradient" id="Gradient_6sc5e"]
 offsets = PackedFloat32Array(0.021857923, 0.30327868, 0.77868855)
@@ -275,7 +276,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 33
 text = "RASA_GORYL"
 horizontal_alignment = 1
@@ -286,7 +287,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 20
 text = "INFO_GORYL"
 horizontal_alignment = 1
@@ -314,7 +315,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 33
 text = "RASA_BEAR"
 horizontal_alignment = 1
@@ -325,7 +326,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 20
 text = "INFO_BEAR"
 horizontal_alignment = 1
@@ -353,7 +354,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 33
 text = "RASA_BIRD"
 horizontal_alignment = 1
@@ -364,7 +365,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 20
 text = "INFO_BIRD"
 horizontal_alignment = 1
@@ -392,7 +393,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 33
 text = "RASA_PIG"
 horizontal_alignment = 1
@@ -403,7 +404,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 20
 text = "INFO_PIG"
 horizontal_alignment = 1
@@ -431,7 +432,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 33
 text = "RASA_SKUNKS"
 horizontal_alignment = 1
@@ -442,7 +443,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_fonts/font = ExtResource("10_gc26w")
 theme_override_font_sizes/font_size = 20
 text = "INFO_SKUNKS"
 horizontal_alignment = 1

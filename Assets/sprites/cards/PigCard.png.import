@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhcr5xuxnu87p"
-path="res://.godot/imported/PigCard.png-1b42c50e133caa2baef8c824fdfb487e.ctex"
+path="res://.godot/imported/PigCard.png-dc1ea000c1a829f3569d417eddbf491a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/cards/PigCard.png"
-dest_files=["res://.godot/imported/PigCard.png-1b42c50e133caa2baef8c824fdfb487e.ctex"]
+source_file="res://Assets/sprites/cards/PigCard.png"
+dest_files=["res://.godot/imported/PigCard.png-dc1ea000c1a829f3569d417eddbf491a.ctex"]
 
 [params]
 

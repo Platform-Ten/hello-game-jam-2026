@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://cdwharbfgewrh"
-path="res://.godot/imported/Tengoku.ttf-c99b98e729f883a496639f0a6af435ca.fontdata"
+path="res://.godot/imported/Tengoku.ttf-214df357305ea778a04628c7e4ba370d.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/Tengoku.ttf"
-dest_files=["res://.godot/imported/Tengoku.ttf-c99b98e729f883a496639f0a6af435ca.fontdata"]
+source_file="res://Assets/fonts/Tengoku.ttf"
+dest_files=["res://.godot/imported/Tengoku.ttf-214df357305ea778a04628c7e4ba370d.fontdata"]
 
 [params]
 

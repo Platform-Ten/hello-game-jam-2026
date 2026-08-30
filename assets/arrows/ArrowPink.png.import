@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k0vtan85cax"
-path="res://.godot/imported/ArrowPink.png-11dac4386c831be8fce533ffe6c1618e.ctex"
+path="res://.godot/imported/ArrowPink.png-40dba9953a788a1ef2bab9e7dc017b4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/arrows/ArrowPink.png"
-dest_files=["res://.godot/imported/ArrowPink.png-11dac4386c831be8fce533ffe6c1618e.ctex"]
+source_file="res://Assets/arrows/ArrowPink.png"
+dest_files=["res://.godot/imported/ArrowPink.png-40dba9953a788a1ef2bab9e7dc017b4b.ctex"]
 
 [params]
 

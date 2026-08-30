@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1bludehs7axo"
-path="res://.godot/imported/Snake.png-936888fd3124cc48ffff6e0d5ea24b6a.ctex"
+path="res://.godot/imported/Snake.png-20dc562c2757c978b920126ee204b52b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Animals/Snake.png"
-dest_files=["res://.godot/imported/Snake.png-936888fd3124cc48ffff6e0d5ea24b6a.ctex"]
+source_file="res://Assets/sprites/Animals/Snake.png"
+dest_files=["res://.godot/imported/Snake.png-20dc562c2757c978b920126ee204b52b.ctex"]
 
 [params]
 

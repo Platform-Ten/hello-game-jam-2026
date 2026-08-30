@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b32p5whd2cthx"
-path.s3tc="res://.godot/imported/assets_stones_2.png-9c46300be7c4ce7b7c9cb836560699e0.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_stones_2.png-5ced00885532bbbbea337c33ce55c025.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/sprites/tiles_nature/assets_stones_2.png"
-dest_files=["res://.godot/imported/assets_stones_2.png-9c46300be7c4ce7b7c9cb836560699e0.s3tc.ctex"]
+source_file="res://Assets/sprites/tiles_nature/assets_stones_2.png"
+dest_files=["res://.godot/imported/assets_stones_2.png-5ced00885532bbbbea337c33ce55c025.s3tc.ctex"]
 
 [params]
 

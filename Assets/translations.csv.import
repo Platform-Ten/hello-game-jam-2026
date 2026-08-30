@@ -6,10 +6,10 @@ uid="uid://bapgpq2g4f2tb"
 
 [deps]
 
-files=["res://assets/translations.en.translation", "res://assets/translations.pl.translation"]
+files=["res://Assets/translations.en.translation", "res://Assets/translations.pl.translation"]
 
-source_file="res://assets/translations.csv"
-dest_files=["res://assets/translations.en.translation", "res://assets/translations.pl.translation"]
+source_file="res://Assets/translations.csv"
+dest_files=["res://Assets/translations.en.translation", "res://Assets/translations.pl.translation"]
 
 [params]
 
