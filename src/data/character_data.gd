@@ -3,7 +3,7 @@ extends Resource # Kocham pliki .tres
 ## Customowy plik `Resource`, czyli `.tres` do przechowywania danych o grywalnych i wrogich postaciach.
 
 enum Type { ROCK, PAPER, SCISSORS, LIZARD, SPOCK }
-enum SymbiosisEffect { HEAL, SHIELD, PIERCE, POISON, NONE }
+enum SymbiosisEffect { NONE, HEAL, SHIELD, POISON, REVIVE, FOCUS }
 
 @export var id: StringName
 @export var display_name: String
