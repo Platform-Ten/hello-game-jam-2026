@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://u0f21if73bom"
-path="res://.godot/imported/pig-bigger.png-58691a169d378ff7af4c9c3bb3c813a1.ctex"
+uid="uid://bi7n8m5v6sro3"
+path="res://.godot/imported/pig-bigger.png-f781fb2dd5388e9b0a319f28dc3140cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/pig-bigger.png"
-dest_files=["res://.godot/imported/pig-bigger.png-58691a169d378ff7af4c9c3bb3c813a1.ctex"]
+source_file="res://Assets/Lobby/pig-bigger.png"
+dest_files=["res://.godot/imported/pig-bigger.png-f781fb2dd5388e9b0a319f28dc3140cd.ctex"]
 
 [params]
 

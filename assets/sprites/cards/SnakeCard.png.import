@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwrk1igpn8mij"
-path="res://.godot/imported/SnakeCard.png-d62207e2a64faa6a68dd7b34af958a89.ctex"
+path="res://.godot/imported/SnakeCard.png-42a86c1ab9208bd3d05e9c5ec1690bd7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/cards/SnakeCard.png"
-dest_files=["res://.godot/imported/SnakeCard.png-d62207e2a64faa6a68dd7b34af958a89.ctex"]
+source_file="res://Assets/sprites/cards/SnakeCard.png"
+dest_files=["res://.godot/imported/SnakeCard.png-42a86c1ab9208bd3d05e9c5ec1690bd7.ctex"]
 
 [params]
 

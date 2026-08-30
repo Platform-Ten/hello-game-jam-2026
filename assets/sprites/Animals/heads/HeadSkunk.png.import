@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbwt4wkv3uwr"
-path="res://.godot/imported/HeadSkunk.png-36ff304e3bb99b9d95c97cd659c6ad53.ctex"
+uid="uid://el6akf4c350h"
+path="res://.godot/imported/HeadSkunk.png-75d85868130277b29787e4d49a6e97e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/animals/heads/HeadSkunk.png"
-dest_files=["res://.godot/imported/HeadSkunk.png-36ff304e3bb99b9d95c97cd659c6ad53.ctex"]
+source_file="res://Assets/sprites/Animals/heads/HeadSkunk.png"
+dest_files=["res://.godot/imported/HeadSkunk.png-75d85868130277b29787e4d49a6e97e5.ctex"]
 
 [params]
 

@@ -1,56 +1,73 @@
 extends Node2D
 
-# Karty postaci
+# 1. Dźwięki postaci
+@onready var sfx_goryl: AudioStreamPlayer = $GorylSFX
+@onready var sfx_bear: AudioStreamPlayer = $BearSFX
+@onready var sfx_pig: AudioStreamPlayer = $PigSFX
+@onready var sfx_bird: AudioStreamPlayer = $BirdSFX
+@onready var sfx_skunks: AudioStreamPlayer = $SkunksSFX
+
+# 2. Karty postaci
 @onready var karta_goryl = $KartaGORYL
 @onready var karta_bear = $KartaBEAR
 @onready var karta_bird = $KartaBIRD
 @onready var karta_pig = $KartaPIG
 @onready var karta_skunks = $KartaSKUNKS
 
-
-@onready var info_goryl = $MarginContainerGoryl
+# 3. Opisy postaci (tabliczki info)
+@onready var info_goryl = $backgroundGoryl
+@onready var info_bear = $backgroundBEAR
+@onready var info_bird = $backgroundBIRD
+@onready var info_pig = $backgroundPIG
+@onready var info_skunks = $backgroundSKUNKS
 
 func _ready() -> void:
-	karta_goryl.visible = false
-	karta_bear.visible = false
-	karta_bird.visible = false
-	karta_pig.visible = false
-	karta_skunks.visible = false
-	info_goryl.visible = false
+	# Ukrywamy wszystkie karty i opisy na starcie
+	_hide_all()
 
-# --- GORYL ---
-func _on_goryl_mouse_entered() -> void:
-	karta_goryl.visible = true
-	info_goryl.visible = true
+func _hide_all() -> void:
+	# Ukrywanie kart
+	if karta_goryl: karta_goryl.visible = false
+	if karta_bear: karta_bear.visible = false
+	if karta_bird: karta_bird.visible = false
+	if karta_pig: karta_pig.visible = false
+	if karta_skunks: karta_skunks.visible = false
 
-func _on_goryl_mouse_exited() -> void:
-	karta_goryl.visible = false
-	info_goryl.visible = false
+	# Ukrywanie opisów
+	if info_goryl: info_goryl.visible = false
+	if info_bear: info_bear.visible = false
+	if info_bird: info_bird.visible = false
+	if info_pig: info_pig.visible = false
+	if info_skunks: info_skunks.visible = false
 
-# --- ŚWINIA (PIG) ---
-func _on_pig_mouse_entered() -> void:
-	karta_pig.visible = true
+# --- Sygnały kliknięcia poszczególnych zwierzaków ---
 
-func _on_pig_mouse_exited() -> void:
-	karta_pig.visible = false
+func _on_goryl_pressed() -> void:
+	if sfx_goryl: sfx_goryl.play()
+	_hide_all()
+	if karta_goryl: karta_goryl.visible = true
+	if info_goryl: info_goryl.visible = true
 
-# --- PTAK (BIRD) ---
-func _on_bird_mouse_entered() -> void:
-	karta_bird.visible = true
+func _on_bear_pressed() -> void:
+	if sfx_bear: sfx_bear.play()
+	_hide_all()
+	if karta_bear: karta_bear.visible = true
+	if info_bear: info_bear.visible = true
 
-func _on_bird_mouse_exited() -> void:
-	karta_bird.visible = false
+func _on_pig_pressed() -> void:
+	if sfx_pig: sfx_pig.play()
+	_hide_all()
+	if karta_pig: karta_pig.visible = true
+	if info_pig: info_pig.visible = true
 
-# --- SKUNKS ---
-func _on_skunks_mouse_entered() -> void:
-	karta_skunks.visible = true
+func _on_bird_pressed() -> void:
+	if sfx_bird: sfx_bird.play()
+	_hide_all()
+	if karta_bird: karta_bird.visible = true
+	if info_bird: info_bird.visible = true
 
-func _on_skunks_mouse_exited() -> void:
-	karta_skunks.visible = false
-
-# --- NIEDŹWIEDŹ (BEAR) ---
-func _on_bear_mouse_entered() -> void:
-	karta_bear.visible = true
-
-func _on_bear_mouse_exited() -> void:
-	karta_bear.visible = false
+func _on_skunks_pressed() -> void:
+	if sfx_skunks: sfx_skunks.play()
+	_hide_all()
+	if karta_skunks: karta_skunks.visible = true
+	if info_skunks: info_skunks.visible = true

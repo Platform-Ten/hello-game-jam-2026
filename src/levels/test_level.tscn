@@ -7,8 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://bugsw6gf5r0ex" path="res://src/ui/combat_screen.tscn" id="4_br53r"]
 [ext_resource type="Script" uid="uid://cv3pc21vdx7bd" path="res://src/levels/camera_sway.gd" id="5_202rx"]
 [ext_resource type="PackedScene" uid="uid://bgqf3at5tny5n" path="res://src/ui/hud/hud.tscn" id="6_q3sum"]
-[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://assets/sprites/enviro/tileset.meshlib" id="6_t1chq"]
-[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://assets/sprites/enviro/sky.png" id="7_45v6v"]
+[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://Assets/sprites/Enviro/tileset.meshlib" id="6_t1chq"]
+[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://Assets/sprites/Enviro/sky.png" id="7_45v6v"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://h7qw7of5a6j1"
-path="res://.godot/imported/Gorilla.png-cf05446f6c02d67c4ead36fd8727100f.ctex"
+uid="uid://dpeay3condmrp"
+path="res://.godot/imported/Gorilla.png-71202ef474ac186212a3656d72b996db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/animals/Gorilla.png"
-dest_files=["res://.godot/imported/Gorilla.png-cf05446f6c02d67c4ead36fd8727100f.ctex"]
+source_file="res://Assets/sprites/Animals/Gorilla.png"
+dest_files=["res://.godot/imported/Gorilla.png-71202ef474ac186212a3656d72b996db.ctex"]
 
 [params]
 

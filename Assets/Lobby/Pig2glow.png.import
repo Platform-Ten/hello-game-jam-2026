@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3u0aokr18ycc"
-path="res://.godot/imported/Pig2glow.png-5c7f3bb4360a4d957178a808cef3dcc7.ctex"
+uid="uid://j0awgl2llwo4"
+path="res://.godot/imported/Pig2glow.png-2a0d12095ae517008d0a9af14eecd4ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/Pig2glow.png"
-dest_files=["res://.godot/imported/Pig2glow.png-5c7f3bb4360a4d957178a808cef3dcc7.ctex"]
+source_file="res://Assets/Lobby/Pig2glow.png"
+dest_files=["res://.godot/imported/Pig2glow.png-2a0d12095ae517008d0a9af14eecd4ec.ctex"]
 
 [params]
 

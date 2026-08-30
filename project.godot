@@ -20,6 +20,7 @@ boot_splash/minimum_display_time=2000
 
 GameManager="*uid://dq8y8e6jmll0u"
 CombatResolver="*uid://la7la3m2u2un"
+AudioManager="*uid://bxwtoihn2kxy6"
 
 [display]
 
@@ -41,6 +42,10 @@ folder_colors={
 "res://src/": "blue",
 "res://src/ui/": "green"
 }
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Assets/translations.en.translation", "res://Assets/translations.pl.translation")
 
 [physics]
 

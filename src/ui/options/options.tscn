@@ -2,14 +2,15 @@
 
 [ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_jye21"]
 [ext_resource type="Script" uid="uid://b7h55emvqfmj6" path="res://src/ui/options/options.gd" id="1_wnpl8"]
-[ext_resource type="Texture2D" uid="uid://mx7nv0eh7gxq" path="res://Assets/Menu/kartka.png" id="2_63ebd"]
+[ext_resource type="Texture2D" uid="uid://b2b66y4e7cb1s" path="res://Assets/Menu/kartka.png" id="2_63ebd"]
 [ext_resource type="Script" uid="uid://dnrclku2h7lr3" path="res://src/ui/options/glowne_menu.gd" id="3_xvfpn"]
-[ext_resource type="Script" uid="uid://bovii6tr7v8ie" path="res://src/ui/options/graphic.gd" id="4_ana63"]
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="4_f0s7f"]
 [ext_resource type="Script" uid="uid://cnm3oyoac0euk" path="res://src/ui/options/audio.gd" id="5_8e6ri"]
-[ext_resource type="Texture2D" uid="uid://qm8k4qir7luc" path="res://Assets/Lobby/logobez-export.png" id="7_g1jbo"]
+[ext_resource type="Script" uid="uid://deedn0pi3jwgh" path="res://src/ui/options/language.gd" id="6_w3e4y"]
+[ext_resource type="Texture2D" uid="uid://cbtuthnfyi4m" path="res://Assets/Lobby/logobez-export.png" id="7_g1jbo"]
 [ext_resource type="FontFile" uid="uid://w4hq5yn1bxsh" path="res://Assets/fonts/LEMONMILK-Medium.otf" id="8_w3e4y"]
-[ext_resource type="FontFile" uid="uid://dpf01aaagr05t" path="res://Assets/fonts/ArchivoBlack-Regular.ttf" id="9_f0s7f"]
 [ext_resource type="Texture2D" uid="uid://clgds44hbv64m" path="res://Assets/sprites/effects/Death.png" id="10_w3e4y"]
+[ext_resource type="AudioStream" uid="uid://c68b507xtxlt7" path="res://Assets/Audio/button.wav" id="11_f0s7f"]
 
 [sub_resource type="Shader" id="Shader_63ebd"]
 code = "shader_type canvas_item;
@@ -77,14 +78,6 @@ shader_parameter/burn_progress = 0.0
 shader_parameter/ember_color = Color(1, 0.6, 0.1, 1)
 shader_parameter/smoke_color = Color(0.2, 0.2, 0.2, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_63ebd"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_bottom = 4
-border_color = Color(0.46666667, 0.26666668, 0.039215688, 1)
-border_blend = true
-
-[sub_resource type="GDScript" id="GDScript_63ebd"]
-
 [node name="Options" type="Control" unique_id=1719740571]
 material = SubResource("ShaderMaterial_8e6ri")
 layout_mode = 3
@@ -109,7 +102,8 @@ grow_vertical = 2
 scale = Vector2(1.52, 1.52)
 texture = ExtResource("2_63ebd")
 
-[node name="GlowneMenu" type="VBoxContainer" parent="KartkaPanel" unique_id=790125626 node_paths=PackedStringArray("main_menu", "back_button", "panel_graphic", "panel_audio", "panel_credits", "btn_graphic", "btn_audio", "btn_controls", "btn_credits", "btn_language")]
+[node name="GlowneMenu" type="VBoxContainer" parent="KartkaPanel" unique_id=790125626 node_paths=PackedStringArray("main_menu", "back_button", "panel_audio", "panel_credits", "panel_language", "btn_audio", "btn_controls", "btn_credits", "btn_language")]
+visible = false
 material = SubResource("ShaderMaterial_xvfpn")
 layout_mode = 1
 anchors_preset = -1
@@ -117,39 +111,28 @@ anchor_left = 0.30862153
 anchor_top = 0.28469434
 anchor_right = 0.6699708
 anchor_bottom = 0.7607034
-offset_left = -3.0517578e-05
-offset_right = 234.44995
-offset_bottom = 173.69998
+offset_left = 1.5258789e-05
+offset_top = 23.68422
+offset_right = 234.45001
+offset_bottom = 197.38419
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.55, 0.55)
 script = ExtResource("3_xvfpn")
 main_menu = NodePath(".")
 back_button = NodePath("../../BACK")
-panel_graphic = NodePath("../Graphic")
 panel_audio = NodePath("../Audio")
 panel_credits = NodePath("../Credits")
-btn_graphic = NodePath("Graphic")
+panel_language = NodePath("../Language")
 btn_audio = NodePath("Audio")
 btn_controls = NodePath("Controls")
 btn_credits = NodePath("Credits")
 btn_language = NodePath("Language")
 
-[node name="Graphic" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=258685926]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
-theme_override_font_sizes/font_size = 65
-theme_override_styles/focus = SubResource("StyleBoxFlat_63ebd")
-text = "OPT_GRAPHICS"
-flat = true
-icon_alignment = 1
-script = SubResource("GDScript_63ebd")
-
 [node name="Audio" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1939438302]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 65
 text = "OPT_AUDIO"
 flat = true
@@ -157,7 +140,7 @@ flat = true
 [node name="Controls" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1342728528]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 65
 text = "OPT_CONTROLS"
 flat = true
@@ -165,7 +148,7 @@ flat = true
 [node name="Credits" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=626138530]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 65
 text = "OPT_CREDITS"
 flat = true
@@ -173,70 +156,12 @@ flat = true
 [node name="Language" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=808109300]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 65
 text = "OPT_LANGUAGE"
 flat = true
 
-[node name="Graphic" type="VBoxContainer" parent="KartkaPanel" unique_id=440008614 node_paths=PackedStringArray("resolution_option", "fullscreen_check")]
-visible = false
-custom_minimum_size = Vector2(329.795, 207.435)
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -164.92102
-offset_top = -79.57895
-offset_right = 164.87402
-offset_bottom = 127.85605
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 23
-script = ExtResource("4_ana63")
-resolution_option = NodePath("HBoxContainer/Resolution")
-fullscreen_check = NodePath("HBoxContainer2/Fullscreen")
-
-[node name="Label" type="Label" parent="KartkaPanel/Graphic" unique_id=629921982]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
-theme_override_font_sizes/font_size = 34
-text = "GRAPHIC"
-horizontal_alignment = 1
-
-[node name="HBoxContainer" type="HBoxContainer" parent="KartkaPanel/Graphic" unique_id=2133076186]
-layout_mode = 2
-size_flags_horizontal = 0
-theme_override_constants/separation = 50
-
-[node name="ResolutionLabel" type="Label" parent="KartkaPanel/Graphic/HBoxContainer" unique_id=1834828889]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
-theme_override_font_sizes/font_size = 36
-text = "Resolution"
-
-[node name="Resolution" type="OptionButton" parent="KartkaPanel/Graphic/HBoxContainer" unique_id=1816751297]
-layout_mode = 2
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="KartkaPanel/Graphic" unique_id=555845944]
-layout_mode = 2
-size_flags_horizontal = 0
-theme_override_constants/separation = 50
-
-[node name="FullscreenLabel" type="Label" parent="KartkaPanel/Graphic/HBoxContainer2" unique_id=185030506]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
-theme_override_font_sizes/font_size = 33
-text = "Fullscreen"
-
-[node name="Fullscreen" type="CheckBox" parent="KartkaPanel/Graphic/HBoxContainer2" unique_id=1561970052]
-layout_mode = 2
-
-[node name="Audio" type="VBoxContainer" parent="KartkaPanel" unique_id=1353397759 node_paths=PackedStringArray("master_slider", "music_slider", "sfx_slider")]
+[node name="Audio" type="VBoxContainer" parent="KartkaPanel" unique_id=1353397759]
 visible = false
 custom_minimum_size = Vector2(329.795, 207.435)
 layout_mode = 1
@@ -253,16 +178,13 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 25
 script = ExtResource("5_8e6ri")
-master_slider = NodePath("HBoxContainer/Master")
-music_slider = NodePath("HBoxContainer2/Music")
-sfx_slider = NodePath("HBoxContainer3/SFX")
 
 [node name="Label" type="Label" parent="KartkaPanel/Audio" unique_id=533053369]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 34
-text = "AUDIO"
+text = "TITLE_AUDIO"
 horizontal_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="KartkaPanel/Audio" unique_id=850852538]
@@ -271,15 +193,17 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer" unique_id=957184132]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 36
-text = "Master"
+text = "LABEL_MASTER"
 
 [node name="Master" type="HSlider" parent="KartkaPanel/Audio/HBoxContainer" unique_id=451713061]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+max_value = 200.0
+value = 50.0
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="KartkaPanel/Audio" unique_id=332711087]
 layout_mode = 2
@@ -287,15 +211,16 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer2" unique_id=2100167435]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 36
-text = "Music"
+text = "LABEL_MUSIC"
 
 [node name="Music" type="HSlider" parent="KartkaPanel/Audio/HBoxContainer2" unique_id=875735378]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+value = 50.0
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="KartkaPanel/Audio" unique_id=1724579864]
 layout_mode = 2
@@ -303,18 +228,19 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer3" unique_id=1788660071]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 36
-text = "SFX"
+text = "LABEL_SFX"
 
 [node name="SFX" type="HSlider" parent="KartkaPanel/Audio/HBoxContainer3" unique_id=100868553]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+max_value = 200.0
+value = 50.0
 
 [node name="Language" type="VBoxContainer" parent="KartkaPanel" unique_id=2005824882]
-visible = false
 custom_minimum_size = Vector2(329.795, 207.435)
 layout_mode = 1
 anchors_preset = 8
@@ -322,12 +248,58 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -164.8975
-offset_top = -103.7175
-offset_right = 164.89758
-offset_bottom = 103.7175
+offset_left = -164.92102
+offset_top = -76.94737
+offset_right = 164.87408
+offset_bottom = 130.48761
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 36
+script = ExtResource("6_w3e4y")
+
+[node name="Label" type="Label" parent="KartkaPanel/Language" unique_id=377824486]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("4_f0s7f")
+theme_override_font_sizes/font_size = 34
+text = "OPT_LANGUAGE"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="KartkaPanel/Language" unique_id=1444579032]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="KartkaPanel/Language/VBoxContainer" unique_id=557839745]
+layout_mode = 2
+
+[node name="POlish2" type="Label" parent="KartkaPanel/Language/VBoxContainer/HBoxContainer" unique_id=1593941028]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("4_f0s7f")
+theme_override_font_sizes/font_size = 34
+text = "Polish"
+
+[node name="CheckBox" type="CheckBox" parent="KartkaPanel/Language/VBoxContainer/HBoxContainer" unique_id=544595527]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="KartkaPanel/Language/VBoxContainer" unique_id=1240454498]
+layout_mode = 2
+
+[node name="English2" type="Label" parent="KartkaPanel/Language/VBoxContainer/HBoxContainer2" unique_id=1363629595]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("4_f0s7f")
+theme_override_font_sizes/font_size = 34
+text = "English"
+
+[node name="CheckBox" type="CheckBox" parent="KartkaPanel/Language/VBoxContainer/HBoxContainer2" unique_id=1886877095]
+layout_mode = 2
+size_flags_horizontal = 10
+alignment = 2
+icon_alignment = 2
+vertical_icon_alignment = 0
 
 [node name="Credits" type="VBoxContainer" parent="KartkaPanel" unique_id=808051568]
 visible = false
@@ -381,7 +353,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1027087785]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("9_f0s7f")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 20
 text = "JAKUB WÓJCIK"
 horizontal_alignment = 1
@@ -389,7 +361,7 @@ horizontal_alignment = 1
 [node name="Label2" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1215778514]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("9_f0s7f")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 20
 text = "FILIP ŁĄTKA"
 horizontal_alignment = 1
@@ -397,7 +369,7 @@ horizontal_alignment = 1
 [node name="Label3" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1122083725]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("9_f0s7f")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 20
 text = "ZUZANNA STAŃCZYK"
 horizontal_alignment = 1
@@ -405,7 +377,7 @@ horizontal_alignment = 1
 [node name="Label4" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=492917559]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("9_f0s7f")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 20
 text = "GABRIELA WILCZYŃSKA"
 horizontal_alignment = 1
@@ -413,7 +385,7 @@ horizontal_alignment = 1
 [node name="Label5" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=2146369517]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("9_f0s7f")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 20
 text = "ROKSANA ŁAZARSKA"
 horizontal_alignment = 1
@@ -473,14 +445,15 @@ offset_top = 519.0
 offset_right = 282.0
 offset_bottom = 567.0
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_f0s7f")
 theme_override_font_sizes/font_size = 39
-text = "BACK"
+text = "BTN_BACK"
 flat = true
 
-[connection signal="mouse_entered" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_mouse_entered"]
-[connection signal="mouse_exited" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_mouse_exited"]
-[connection signal="pressed" from="KartkaPanel/GlowneMenu/Graphic" to="." method="_on_graphic_pressed"]
+[node name="ClickSound" type="AudioStreamPlayer2D" parent="." unique_id=43920243]
+stream = ExtResource("11_f0s7f")
+bus = &"SFX"
+
 [connection signal="pressed" from="KartkaPanel/GlowneMenu/Audio" to="." method="_on_audio_pressed"]
 [connection signal="pressed" from="KartkaPanel/GlowneMenu/Controls" to="." method="_on_controls_pressed"]
 [connection signal="pressed" from="KartkaPanel/GlowneMenu/Credits" to="." method="_on_credits_pressed"]
