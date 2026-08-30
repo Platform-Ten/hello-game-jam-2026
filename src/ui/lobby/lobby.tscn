@@ -252,32 +252,24 @@ grow_vertical = 2
 scale = Vector2(4.285, 4.285)
 texture = ExtResource("8_uhnci")
 
-[node name="MarginContainerGoryl" type="MarginContainer" parent="." unique_id=251852661]
+[node name="backgroundGoryl" type="MarginContainer" parent="." unique_id=251852661]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOGORYL" type="NinePatchRect" parent="MarginContainerGoryl" unique_id=1443553949]
+[node name="INFOGORYL" type="NinePatchRect" parent="backgroundGoryl" unique_id=1443553949]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainerGoryl/INFOGORYL" unique_id=1669121554]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundGoryl" unique_id=95425760]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContainerGoryl/INFOGORYL/MarginContainer" unique_id=1842487620]
+[node name="Label" type="Label" parent="backgroundGoryl/VBoxContainer" unique_id=1842487620]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
@@ -285,35 +277,38 @@ theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.0470588
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 33
+text = "RASA_GORYL"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundGoryl/VBoxContainer" unique_id=452476726]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_GORYL"
 horizontal_alignment = 1
 
-[node name="MarginContainerBEAR" type="MarginContainer" parent="." unique_id=726140488]
+[node name="backgroundBEAR" type="MarginContainer" parent="." unique_id=726140488]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOBEAR" type="NinePatchRect" parent="MarginContainerBEAR" unique_id=288079456]
+[node name="INFOBEAR" type="NinePatchRect" parent="backgroundBEAR" unique_id=288079456]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainerBEAR/INFOBEAR" unique_id=789217447]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundBEAR" unique_id=1878021054]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContainerBEAR/INFOBEAR/MarginContainer" unique_id=534276582]
+[node name="Label" type="Label" parent="backgroundBEAR/VBoxContainer" unique_id=1435693574]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
@@ -321,35 +316,38 @@ theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.0470588
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 33
+text = "RASA_BEAR"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundBEAR/VBoxContainer" unique_id=1286580538]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_BEAR"
 horizontal_alignment = 1
 
-[node name="MarginContaineBIRD" type="MarginContainer" parent="." unique_id=436827846]
+[node name="backgroundBIRD" type="MarginContainer" parent="." unique_id=436827846]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOBIRD" type="NinePatchRect" parent="MarginContaineBIRD" unique_id=1047918256]
+[node name="INFOBIRD" type="NinePatchRect" parent="backgroundBIRD" unique_id=1047918256]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContaineBIRD/INFOBIRD" unique_id=307355938]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundBIRD" unique_id=683839111]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContaineBIRD/INFOBIRD/MarginContainer" unique_id=895141154]
+[node name="Label" type="Label" parent="backgroundBIRD/VBoxContainer" unique_id=2130300976]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
@@ -357,35 +355,38 @@ theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.0470588
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 33
+text = "RASA_BIRD"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundBIRD/VBoxContainer" unique_id=936699427]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_BIRD"
 horizontal_alignment = 1
 
-[node name="MarginContainePIG" type="MarginContainer" parent="." unique_id=543073748]
+[node name="backgroundPIG" type="MarginContainer" parent="." unique_id=543073748]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOPIG" type="NinePatchRect" parent="MarginContainePIG" unique_id=610005876]
+[node name="INFOPIG" type="NinePatchRect" parent="backgroundPIG" unique_id=610005876]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainePIG/INFOPIG" unique_id=1837397796]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundPIG" unique_id=1274816627]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContainePIG/INFOPIG/MarginContainer" unique_id=1596471852]
+[node name="Label" type="Label" parent="backgroundPIG/VBoxContainer" unique_id=1590442012]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
@@ -393,35 +394,38 @@ theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.0470588
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 33
+text = "RASA_PIG"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundPIG/VBoxContainer" unique_id=603245195]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_PIG"
 horizontal_alignment = 1
 
-[node name="MarginContaineSKUNKS" type="MarginContainer" parent="." unique_id=1702000259]
+[node name="backgroundSKUNKS" type="MarginContainer" parent="." unique_id=1702000259]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOSKUNKS" type="NinePatchRect" parent="MarginContaineSKUNKS" unique_id=640793744]
+[node name="INFOSKUNKS" type="NinePatchRect" parent="backgroundSKUNKS" unique_id=640793744]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContaineSKUNKS/INFOSKUNKS" unique_id=475642704]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundSKUNKS" unique_id=637068192]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContaineSKUNKS/INFOSKUNKS/MarginContainer" unique_id=2093830047]
+[node name="Label" type="Label" parent="backgroundSKUNKS/VBoxContainer" unique_id=1466343379]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
@@ -429,6 +433,17 @@ theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.0470588
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 33
+text = "RASA_SKUNKS"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundSKUNKS/VBoxContainer" unique_id=124883890]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_SKUNKS"
 horizontal_alignment = 1
 

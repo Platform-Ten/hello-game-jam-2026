@@ -43,6 +43,10 @@ folder_colors={
 "res://src/ui/": "green"
 }
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://Assets/translations.en.translation", "res://Assets/translations.pl.translation")
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

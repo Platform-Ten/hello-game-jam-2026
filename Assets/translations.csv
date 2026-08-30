@@ -1,0 +1,26 @@
+id,en,pl
+BTN_PLAY,Play,Graj
+BTN_OPTIONS,Options,Opcje
+BTN_EXIT,Exit,Wyjdź
+UI_CHOOSE_PLAYER,Choose your player:,Wybierz gracza:
+INFO_GORYL,His name is Spock.,Ma na imię Spock.
+RASA_GORYL,GORILLA,GORYL
+INFO_BEAR,Claws as sharp as scissors (kitchen ones).,Pazurki ma ostre jak nożyczki (kuchenne).
+RASA_BEAR,BEAR,NIEDŹWIEDŹ
+INFO_BIRD,Feathers as breezy as a sheet of paper.,Piórka ma zwiewne co karta papieru.
+RASA_BIRD,BIRD,PTAK
+INFO_PIG,High speed and aggressive charges.,Duża prędkość i agresywne szarże.
+RASA_PIG,PIG,ŚWINIA
+INFO_SKUNKS,Lizards really can't stand his smell...,Jego zapachu bynajmniej nie lubią gady...
+RASA_SKUNKS,SKUNK,SKUNKS
+TITLE_OPTIONS,OPTIONS,OPCJE
+OPT_GRAPHICS,Graphics,Grafika
+OPT_AUDIO,Audio,Dźwięk
+OPT_CONTROLS,Controls,Sterowanie
+OPT_CREDITS,Credits,Twórcy
+OPT_LANGUAGE,Language,Język
+TITLE_AUDIO,AUDIO,DŹWIĘK
+LABEL_MASTER,MASTER,OGÓLNA
+LABEL_MUSIC,MUSIC,MUZYKA
+LABEL_SFX,SFX,EFEKTY
+BTN_BACK,BACK,WRÓĆ

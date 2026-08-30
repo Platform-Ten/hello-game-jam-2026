@@ -8,11 +8,11 @@ extends Node2D
 @onready var karta_skunks = $KartaSKUNKS
 
 # Opisy postaci (tabliczki info)
-@onready var info_goryl = $MarginContainerGoryl
-@onready var info_bear = $MarginContainerBEAR
-@onready var info_bird = $MarginContaineBIRD
-@onready var info_pig = $MarginContainePIG
-@onready var info_skunks = $MarginContaineSKUNKS
+@onready var info_goryl = $backgroundGoryl
+@onready var info_bear = $backgroundBEAR
+@onready var info_bird = $backgroundBIRD
+@onready var info_pig = $backgroundPIG
+@onready var info_skunks = $backgroundSKUNKS
 
 func _ready() -> void:
 	# Ukrycie kart na starcie
