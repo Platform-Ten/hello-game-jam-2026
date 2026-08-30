@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="FontFile" uid="uid://cdwharbfgewrh" path="res://Assets/fonts/Tengoku.ttf" id="1_bdvca"]
 [ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
-[ext_resource type="Texture2D" uid="uid://cdd1wujowe5ph" path="res://Assets/Menu/background1.png" id="2_4ubwh"]
 [ext_resource type="Texture2D" uid="uid://kdyxknlgvcug" path="res://Assets/sprites/Enviro/VineShort.png" id="2_hirmo"]
 [ext_resource type="Texture2D" uid="uid://dnpsdbw1bj7kw" path="res://Assets/Lobby/tl121.png" id="2_r7gqr"]
 [ext_resource type="Texture2D" uid="uid://hgtbkq5k7liv" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
@@ -56,78 +54,42 @@ color = Color(0.12941177, 0.12941177, 0.12941177, 0.4745098)
 [node name="TextureRect3" type="TextureRect" parent="." unique_id=131217205]
 layout_mode = 0
 offset_left = 319.0
-offset_top = 258.0
+offset_top = 318.0
 offset_right = 377.0
-offset_bottom = 354.0
+offset_bottom = 414.0
 texture = ExtResource("2_hirmo")
 
 [node name="TextureRect4" type="TextureRect" parent="." unique_id=790202618]
 layout_mode = 0
 offset_left = 546.0
-offset_top = 259.0
+offset_top = 319.0
 offset_right = 604.0
-offset_bottom = 355.0
+offset_bottom = 415.0
 texture = ExtResource("2_hirmo")
 
 [node name="TextureRect5" type="TextureRect" parent="." unique_id=241322445]
 layout_mode = 0
 offset_left = 851.0
-offset_top = 259.0
+offset_top = 319.0
 offset_right = 909.0
-offset_bottom = 355.0
+offset_bottom = 415.0
 texture = ExtResource("2_hirmo")
 
-[node name="TextureRect2" type="TextureRect" parent="." unique_id=744066578]
-visible = false
-layout_mode = 0
-offset_left = 1.0
-offset_right = 1153.0
-offset_bottom = 649.0
-texture = ExtResource("2_4ubwh")
-
-[node name="Label" type="Label" parent="." unique_id=1769582756]
-visible = false
-layout_mode = 0
-offset_left = 254.0
-offset_top = 188.0
-offset_right = 924.0
-offset_bottom = 411.0
-theme_override_fonts/font = ExtResource("1_bdvca")
-theme_override_font_sizes/font_size = 109
-text = "Beast of 5
-"
-
-[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1714361799]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -166.0
-offset_top = -61.0
-offset_right = 214.0
-offset_bottom = 244.5
-grow_horizontal = 2
-grow_vertical = 2
-alignment = 1
-vertical = true
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1574870121]
+[node name="Beast of 5" type="TextureRect" parent="." unique_id=1574870121]
 layout_mode = 0
 offset_left = 213.0
-offset_top = 135.0
+offset_top = 195.0
 offset_right = 495.0
-offset_bottom = 195.0
+offset_bottom = 255.0
 scale = Vector2(2.57, 2.57)
 texture = ExtResource("6_4ubwh")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=170812815]
 layout_mode = 0
 offset_left = 279.0
-offset_top = 327.0
+offset_top = 387.0
 offset_right = 1138.0
-offset_bottom = 424.0
+offset_bottom = 484.0
 scale = Vector2(0.765, 0.765)
 theme_override_constants/separation = 92
 
@@ -203,5 +165,6 @@ stream = ExtResource("8_eeh1r")
 autoplay = true
 bus = &"Music"
 
+[connection signal="pressed" from="HBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="HBoxContainer/Options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="HBoxContainer/Exit" to="." method="_on_exit_pressed"]
