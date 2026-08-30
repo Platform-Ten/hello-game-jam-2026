@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://uor3t570k4uf"
-path="res://.godot/imported/CircleBlue.png-a3e3fbac227faee1aac653625258a9bf.ctex"
+path="res://.godot/imported/CircleBlue.png-662b3cb2a30db59119c4391f3f337d20.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/arrows/CircleBlue.png"
-dest_files=["res://.godot/imported/CircleBlue.png-a3e3fbac227faee1aac653625258a9bf.ctex"]
+source_file="res://Assets/arrows/CircleBlue.png"
+dest_files=["res://.godot/imported/CircleBlue.png-662b3cb2a30db59119c4391f3f337d20.ctex"]
 
 [params]
 
