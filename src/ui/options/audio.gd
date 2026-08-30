@@ -1,49 +1,41 @@
 extends VBoxContainer
- 
-@export var master_slider: HSlider
-@export var music_slider: HSlider
-@export var sfx_slider: HSlider
- 
-const MIN_DB = -60.0
-const MAX_DB = 0.0
- 
-func _ready():
-	_sync_sliders()
- 
-	master_slider.value_changed.connect(_on_master_volume_changed)
-	music_slider.value_changed.connect(_on_music_volume_changed)
-	sfx_slider.value_changed.connect(_on_sfx_volume_changed)
- 
-func _sync_sliders():
-	master_slider.value = _db_to_slider(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Master")))
-	music_slider.value = _db_to_slider(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Music")))
-	sfx_slider.value = _db_to_slider(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("SFX")))
- 
-func _slider_to_db(value: float) -> float:
-	if value <= 0.0:
-		return MIN_DB
- 
-	var linear = value / 100.0
-	var db = linear_to_db(linear)
-	return clamp(db, MIN_DB, MAX_DB)
- 
-func _db_to_slider(db: float) -> float:
-	if db <= MIN_DB:
-		return 0.0
-	var linear = db_to_linear(db)
-	return clamp(linear * 100.0, 0.0, 100.0)
- 
-func _set_volume(bus_name: String, value: float):
-	var db = _slider_to_db(value)
-	var bus_index = AudioServer.get_bus_index(bus_name)
-	AudioServer.set_bus_volume_db(bus_index, db)
-	AudioServer.set_bus_mute(bus_index, db <= MIN_DB)
- 
-func _on_master_volume_changed(value: float):
-	_set_volume("Master", value)
- 
-func _on_music_volume_changed(value: float):
-	_set_volume("Music", value)
- 
-func _on_sfx_volume_changed(value: float):
-	_set_volume("SFX", value)
+
+@onready var master_slider: HSlider = $HBoxContainer/Master
+@onready var music_slider: HSlider = $HBoxContainer2/Music
+@onready var sfx_slider: HSlider = $HBoxContainer3/SFX
+
+func _ready() -> void:
+	# Wczytujemy aktualną głośność z szyn silnika na suwaki
+	_sync_slider("Master", master_slider)
+	_sync_slider("Music", music_slider)
+	_sync_slider("SFX", sfx_slider)
+
+	# Podpinamy reakcję na ruch suwaka
+	if master_slider:
+		master_slider.value_changed.connect(func(val): _set_bus_volume("Master", val))
+	if music_slider:
+		music_slider.value_changed.connect(func(val): _set_bus_volume("Music", val))
+	if sfx_slider:
+		sfx_slider.value_changed.connect(func(val): _set_bus_volume("SFX", val))
+
+func _sync_slider(bus_name: String, slider: HSlider) -> void:
+	if not slider: return
+	var idx = AudioServer.get_bus_index(bus_name)
+	if idx != -1:
+		if AudioServer.is_bus_mute(idx):
+			slider.set_value_no_signal(0.0)
+		else:
+			var db = AudioServer.get_bus_volume_db(idx)
+			slider.set_value_no_signal(db_to_linear(db) * 100.0)
+
+func _set_bus_volume(bus_name: String, val: float) -> void:
+	var idx = AudioServer.get_bus_index(bus_name)
+	if idx == -1: return
+
+	if val <= 0.0:
+		AudioServer.set_bus_mute(idx, true)
+	else:
+		AudioServer.set_bus_mute(idx, false)
+		# Przeliczamy 0-100 (lub 0-200) bezpośrednio na decybele
+		var linear = val / 100.0
+		AudioServer.set_bus_volume_db(idx, linear_to_db(linear))

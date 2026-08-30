@@ -236,7 +236,7 @@ text = "Fullscreen"
 [node name="Fullscreen" type="CheckBox" parent="KartkaPanel/Graphic/HBoxContainer2" unique_id=1561970052]
 layout_mode = 2
 
-[node name="Audio" type="VBoxContainer" parent="KartkaPanel" unique_id=1353397759 node_paths=PackedStringArray("master_slider", "music_slider", "sfx_slider")]
+[node name="Audio" type="VBoxContainer" parent="KartkaPanel" unique_id=1353397759]
 visible = false
 custom_minimum_size = Vector2(329.795, 207.435)
 layout_mode = 1
@@ -253,9 +253,6 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 25
 script = ExtResource("5_8e6ri")
-master_slider = NodePath("HBoxContainer/Master")
-music_slider = NodePath("HBoxContainer2/Music")
-sfx_slider = NodePath("HBoxContainer3/SFX")
 
 [node name="Label" type="Label" parent="KartkaPanel/Audio" unique_id=533053369]
 layout_mode = 2
@@ -280,6 +277,8 @@ custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+max_value = 200.0
+value = 50.0
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="KartkaPanel/Audio" unique_id=332711087]
 layout_mode = 2
@@ -296,6 +295,7 @@ custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+value = 50.0
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="KartkaPanel/Audio" unique_id=1724579864]
 layout_mode = 2
@@ -312,6 +312,8 @@ custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
+max_value = 200.0
+value = 50.0
 
 [node name="Language" type="VBoxContainer" parent="KartkaPanel" unique_id=2005824882]
 visible = false
