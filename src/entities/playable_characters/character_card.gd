@@ -5,7 +5,7 @@ signal card_clicked(character_data: CharacterData)
 @onready var icon_rect: TextureRect = $VBoxContainer/IconRect
 @onready var portrait_rect: TextureRect = $VBoxContainer/IconRect/PortraitRect
 @onready var name_label: Label = $VBoxContainer/NameLabel
-@onready var hp_label: Label = $VBoxContainer/HPLabel
+@onready var hp_indicator: TextureRect = $VBoxContainer/IconRect/HPIndicator
 @onready var click_button: Button = $ClickButton
 
 var data: CharacterData
@@ -32,13 +32,23 @@ func setup(new_data: CharacterData) -> void:
 func _update_hp_display() -> void:
 	if GameManager.party_hp.has(data):
 		var current_hp = GameManager.party_hp[data]
-		hp_label.text = "HP: %d/%d" % [current_hp, data.max_hp]
 		
-		if current_hp <= 0:
-			modulate = Color(0.4, 0.4, 0.4, 1.0) # Zgaszona karta po śmierci
+		# Ładujemy odpowiednią grafikę w zależności od HP
+		match current_hp:
+			0:
+				hp_indicator.texture = load("res://assets/sprites/effects/Death.png")
+				modulate = Color(0.4, 0.4, 0.4, 1.0) # Zgaszona karta
+			1:
+				hp_indicator.texture = load("res://assets/sprites/effects/HP1.png")
+			2:
+				hp_indicator.texture = load("res://assets/sprites/effects/HP2.png")
+			_:
+				# Dla 3 lub więcej HP ładujemy pełną łapę
+				hp_indicator.texture = load("res://assets/sprites/effects/HPFull.png")
 	else:
-		# Dla wrogów lub testów, gdzie HP nie jest w GameManagerze
-		hp_label.text = "HP: 1/1"
+		# Awaryjnie dla wrogów (którzy nie mają HP w GameManagerze) 
+		# ukrywamy łapę, chyba że wrogowie też mają mieć 1 HP, to możesz to zmienić.
+		hp_indicator.hide()
 
 # Funkcja wysyłająca sygnał do CombatScreen
 func _on_button_pressed() -> void:
