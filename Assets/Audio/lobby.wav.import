@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bl4naauwlb2a1"
-path="res://.godot/imported/lobby.wav-4a352213a4da4fc04bb305ff648985ca.sample"
+path="res://.godot/imported/lobby.wav-51ca3aad27bd646d0bb2c5981b56be87.sample"
 
 [deps]
 
-source_file="res://Assets/Audio/lobby.wav"
-dest_files=["res://.godot/imported/lobby.wav-4a352213a4da4fc04bb305ff648985ca.sample"]
+source_file="res://assets/Audio/lobby.wav"
+dest_files=["res://.godot/imported/lobby.wav-51ca3aad27bd646d0bb2c5981b56be87.sample"]
 
 [params]
 

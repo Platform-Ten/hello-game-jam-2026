@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dasg1wp421q0n"
-path="res://.godot/imported/Peaberry.png-783e190cb188371927122e612920e1a0.ctex"
+path="res://.godot/imported/Peaberry.png-4d3f273594856f26e40664fd63027fb2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/fonts/Peaberry Regular Spacing/Peaberry.png"
-dest_files=["res://.godot/imported/Peaberry.png-783e190cb188371927122e612920e1a0.ctex"]
+source_file="res://assets/fonts/Peaberry Regular Spacing/Peaberry.png"
+dest_files=["res://.godot/imported/Peaberry.png-4d3f273594856f26e40664fd63027fb2.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cotdtkvy2nm6p"
-path="res://.godot/imported/AttackBird.png-3ed19792ca71628dc3a2de706b76face.ctex"
+path="res://.godot/imported/AttackBird.png-f33612e7646bfa705acc5251486b0e22.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/effects/attack/AttackBird.png"
-dest_files=["res://.godot/imported/AttackBird.png-3ed19792ca71628dc3a2de706b76face.ctex"]
+source_file="res://assets/sprites/effects/attack/AttackBird.png"
+dest_files=["res://.godot/imported/AttackBird.png-f33612e7646bfa705acc5251486b0e22.ctex"]
 
 [params]
 

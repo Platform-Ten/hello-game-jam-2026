@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://twicdtyyefo2"
-path="res://.godot/imported/AttackSkunk.png-d1294d65d6622effb5754455fd9e93ef.ctex"
+path="res://.godot/imported/AttackSkunk.png-f0cb5a194a4279c6c7a92a5f4153f927.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/effects/attack/AttackSkunk.png"
-dest_files=["res://.godot/imported/AttackSkunk.png-d1294d65d6622effb5754455fd9e93ef.ctex"]
+source_file="res://assets/sprites/effects/attack/AttackSkunk.png"
+dest_files=["res://.godot/imported/AttackSkunk.png-f0cb5a194a4279c6c7a92a5f4153f927.ctex"]
 
 [params]
 
