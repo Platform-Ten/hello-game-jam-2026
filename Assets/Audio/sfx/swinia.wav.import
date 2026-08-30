@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cj6v7wlkos541"
-path="res://.godot/imported/swinia.wav-ccd89c11c40b1368debb6172a977727e.sample"
+path="res://.godot/imported/swinia.wav-c146c4a30547b929ce4fb4547ad6cede.sample"
 
 [deps]
 
-source_file="res://Assets/Audio/sfx/swinia.wav"
-dest_files=["res://.godot/imported/swinia.wav-ccd89c11c40b1368debb6172a977727e.sample"]
+source_file="res://assets/Audio/sfx/swinia.wav"
+dest_files=["res://.godot/imported/swinia.wav-c146c4a30547b929ce4fb4547ad6cede.sample"]
 
 [params]
 
