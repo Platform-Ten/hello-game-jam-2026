@@ -10,7 +10,11 @@
 [ext_resource type="Texture2D" uid="uid://k0vtan85cax" path="res://assets/arrows/ArrowPink.png" id="8_7smm1"]
 [ext_resource type="Texture2D" uid="uid://b7etni4cl4nfq" path="res://assets/arrows/ArrowYellow.png" id="9_ltk30"]
 [ext_resource type="Texture2D" uid="uid://dbqsqhk7vdxca" path="res://assets/arrows/ArrowRed.png" id="10_1fxt3"]
-[ext_resource type="Texture2D" uid="uid://1bludehs7axo" path="res://assets/sprites/Animals/Snake.png" id="11_lclwg"]
+[ext_resource type="Texture2D" uid="uid://dms5dbf46evlj" path="res://assets/sprites/Enemies/SnakeBase.png" id="11_xa5ej"]
+[ext_resource type="Texture2D" uid="uid://cjngj3mapxrcw" path="res://assets/sprites/Enemies/SnakeBlue.png" id="12_ain2m"]
+[ext_resource type="Texture2D" uid="uid://bok6exiyvigpn" path="res://assets/sprites/Enemies/SnakeGreen.png" id="13_nys5y"]
+[ext_resource type="Texture2D" uid="uid://845kerjug0ie" path="res://assets/sprites/Enemies/SnakePurple.png" id="14_mv0de"]
+[ext_resource type="Texture2D" uid="uid://7uph508qil2c" path="res://assets/sprites/Enemies/SnakeYellow.png" id="15_oouvr"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=574560570]
 
@@ -75,6 +79,16 @@ rotation = -0.9721484
 scale = Vector2(8.656, 18.5)
 texture = ExtResource("8_7smm1")
 
+[node name="ArrowPink2" type="TextureRect" parent="." unique_id=777570472]
+z_index = 2
+offset_left = 712.0
+offset_top = 536.0
+offset_right = 719.0
+offset_bottom = 555.0
+rotation = 3.8554323
+scale = Vector2(7, 7)
+texture = ExtResource("8_7smm1")
+
 [node name="ArrowGreen" type="TextureRect" parent="." unique_id=1127578836]
 z_index = 1
 offset_left = 440.00003
@@ -114,11 +128,23 @@ rotation = -3.515093
 scale = Vector2(8.694, 18.522)
 texture = ExtResource("10_1fxt3")
 
-[node name="Snake" type="TextureRect" parent="." unique_id=1679390641]
+[node name="SnakeBase" type="Sprite2D" parent="." unique_id=807649290]
+position = Vector2(416, 56)
+texture = ExtResource("11_xa5ej")
+
+[node name="SnakeBlue" type="Sprite2D" parent="." unique_id=626841229]
+position = Vector2(360, 296)
+texture = ExtResource("12_ain2m")
+
+[node name="SnakeGreen" type="Sprite2D" parent="." unique_id=889053961]
+position = Vector2(784, 64)
+texture = ExtResource("13_nys5y")
+
+[node name="SnakePurple" type="Sprite2D" parent="." unique_id=308313522]
+position = Vector2(840, 296)
+texture = ExtResource("14_mv0de")
+
+[node name="SnakeYellow" type="Sprite2D" parent="." unique_id=73755804]
 z_index = 2
-offset_left = 560.0
-offset_top = 248.00002
-offset_right = 582.0
-offset_bottom = 275.0
-scale = Vector2(4.9367523, 4.5008626)
-texture = ExtResource("11_lclwg")
+position = Vector2(600, 448)
+texture = ExtResource("15_oouvr")
