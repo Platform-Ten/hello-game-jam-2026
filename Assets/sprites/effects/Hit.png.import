@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://o52n6vmod2r4"
-path.s3tc="res://.godot/imported/Hit.png-84c08c7d0a23728d65bd68fcf868d025.s3tc.ctex"
+path.s3tc="res://.godot/imported/hit.png-5810a5a5c45d6abb8b0d3f840f9daf7c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/sprites/effects/Hit.png"
-dest_files=["res://.godot/imported/Hit.png-84c08c7d0a23728d65bd68fcf868d025.s3tc.ctex"]
+source_file="res://Assets/sprites/effects/hit.png"
+dest_files=["res://.godot/imported/hit.png-5810a5a5c45d6abb8b0d3f840f9daf7c.s3tc.ctex"]
 
 [params]
 
