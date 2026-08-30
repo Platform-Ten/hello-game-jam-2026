@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bckq516wh28a5"
-path="res://.godot/imported/naazwa2.png-b16cfbc35c5d2056ec30b1f68686abe9.ctex"
+path="res://.godot/imported/naazwa2.png-bb51651d3ba53c9e1c8bc62fcb924d59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Menu/naazwa2.png"
-dest_files=["res://.godot/imported/naazwa2.png-b16cfbc35c5d2056ec30b1f68686abe9.ctex"]
+source_file="res://assets/menu/naazwa2.png"
+dest_files=["res://.godot/imported/naazwa2.png-bb51651d3ba53c9e1c8bc62fcb924d59.ctex"]
 
 [params]
 

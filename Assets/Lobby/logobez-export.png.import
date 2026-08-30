@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qm8k4qir7luc"
-path="res://.godot/imported/logobez-export.png-5cf6cfd09191f250e6194cd3b13e86e6.ctex"
+path="res://.godot/imported/logobez-export.png-fed1ac22dd820e3b6adffbb68f27e638.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/logobez-export.png"
-dest_files=["res://.godot/imported/logobez-export.png-5cf6cfd09191f250e6194cd3b13e86e6.ctex"]
+source_file="res://assets/lobby/logobez-export.png"
+dest_files=["res://.godot/imported/logobez-export.png-fed1ac22dd820e3b6adffbb68f27e638.ctex"]
 
 [params]
 
