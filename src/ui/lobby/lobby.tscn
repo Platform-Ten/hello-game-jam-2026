@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://dvso7fvc3w8a0" path="res://Assets/sprites/cards/SkunkCard.png" id="8_uhnci"]
 [ext_resource type="Texture2D" uid="uid://jyljg54ltncr" path="res://Assets/Lobby/Gorilla24x26glow.png" id="9_fem1y"]
 [ext_resource type="Script" uid="uid://vd6gscl1uy26" path="res://src/ui/lobby/goryl.gd" id="9_fo6s1"]
+<<<<<<< Updated upstream
 [ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="10_gc26w"]
 [ext_resource type="Texture2D" uid="uid://cbxl8rx7my5is" path="res://Assets/Lobby/Bear18.png" id="15_ruicn"]
 [ext_resource type="Texture2D" uid="uid://c2tgeliqxfkqx" path="res://Assets/Lobby/Bear18glow.png" id="16_u15kd"]
@@ -25,6 +26,18 @@
 [ext_resource type="Texture2D" uid="uid://csyh4jm0vy5nl" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
 [ext_resource type="Texture2D" uid="uid://bxdpfo6nh2aw5" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
 [ext_resource type="Texture2D" uid="uid://dquut68ikjlq3" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
+=======
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="10_wp5bh"]
+[ext_resource type="Texture2D" uid="uid://di5vohapl56bn" path="res://Assets/Lobby/Bear18.png" id="15_ruicn"]
+[ext_resource type="Texture2D" uid="uid://c60gp0qtn8kc0" path="res://Assets/Lobby/Bear18glow.png" id="16_u15kd"]
+[ext_resource type="Texture2D" uid="uid://cn0cje1hd8pg5" path="res://Assets/Lobby/swietlik.png" id="18_be2up"]
+[ext_resource type="Texture2D" uid="uid://cj65pkt2sc7xx" path="res://Assets/Lobby/Pig2.png" id="19_nwl5s"]
+[ext_resource type="Texture2D" uid="uid://crut67put6biy" path="res://Assets/Lobby/Bird15.png" id="20_qb00w"]
+[ext_resource type="Texture2D" uid="uid://3u0aokr18ycc" path="res://Assets/Lobby/Pig2glow.png" id="20_uhnci"]
+[ext_resource type="Texture2D" uid="uid://dilfqcui6amnq" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
+[ext_resource type="Texture2D" uid="uid://dbdpj6la0xxfh" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
+[ext_resource type="Texture2D" uid="uid://j05adtpg8mrm" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
+>>>>>>> Stashed changes
 [ext_resource type="AudioStream" uid="uid://bl4naauwlb2a1" path="res://Assets/Audio/lobby.wav" id="26_2i7rb"]
 [ext_resource type="Texture2D" uid="uid://p82u5gg7rg44" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
 [ext_resource type="AudioStream" uid="uid://b45h6nbiyp8nt" path="res://Assets/Audio/sfx/goryl.wav" id="28_fo6s1"]
@@ -281,7 +294,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 33
 text = "RASA_GORYL"
 horizontal_alignment = 1
@@ -292,7 +309,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "INFO_GORYL"
 horizontal_alignment = 1
@@ -320,7 +341,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 33
 text = "RASA_BEAR"
 horizontal_alignment = 1
@@ -331,7 +356,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "INFO_BEAR"
 horizontal_alignment = 1
@@ -359,7 +388,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 33
 text = "RASA_BIRD"
 horizontal_alignment = 1
@@ -370,7 +403,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "INFO_BIRD"
 horizontal_alignment = 1
@@ -398,7 +435,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 33
 text = "RASA_PIG"
 horizontal_alignment = 1
@@ -409,7 +450,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "INFO_PIG"
 horizontal_alignment = 1
@@ -437,7 +482,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 33
 text = "RASA_SKUNKS"
 horizontal_alignment = 1
@@ -448,7 +497,11 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("10_gc26w")
+=======
+theme_override_fonts/font = ExtResource("10_wp5bh")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "INFO_SKUNKS"
 horizontal_alignment = 1
@@ -467,13 +520,19 @@ process_material = SubResource("ParticleProcessMaterial_x52in")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1568363056]
 
 [node name="ChoosePlayer" type="Label" parent="CanvasLayer" unique_id=140798658]
-offset_left = 304.0
-offset_top = 104.0
-offset_right = 866.0
-offset_bottom = 154.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -281.0
+offset_top = 131.0
+offset_right = 281.0
+offset_bottom = 181.0
+grow_horizontal = 2
+size_flags_horizontal = 6
 theme_override_fonts/font = ExtResource("1_a6w0l")
 theme_override_font_sizes/font_size = 49
 text = "UI_CHOOSE_PLAYER"
+horizontal_alignment = 1
 
 [node name="Goryl" type="TextureButton" parent="." unique_id=1349095819]
 offset_left = 472.0

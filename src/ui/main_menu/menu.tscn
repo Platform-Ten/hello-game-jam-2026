@@ -6,8 +6,14 @@
 [ext_resource type="Texture2D" uid="uid://hgtbkq5k7liv" path="res://Assets/Menu/tabliczka.png" id="3_308ss"]
 [ext_resource type="Texture2D" uid="uid://7t7eu0iwaa0w" path="res://Assets/sprites/tiles_nature/assets_piramid.png" id="3_tp4gu"]
 [ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
+<<<<<<< Updated upstream
 [ext_resource type="Texture2D" uid="uid://bvk7flio2wfxx" path="res://Assets/Menu/tabliczka-expor2t.png" id="5_laliy"]
 [ext_resource type="Texture2D" uid="uid://dw2vsnomua4ye" path="res://Assets/Menu/naazwa2.png" id="6_4ubwh"]
+=======
+[ext_resource type="Texture2D" uid="uid://b6cdiry405tsl" path="res://Assets/Menu/tabliczka-expor2t.png" id="5_laliy"]
+[ext_resource type="Texture2D" uid="uid://bckq516wh28a5" path="res://Assets/Menu/naazwa2.png" id="6_4ubwh"]
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="7_hirmo"]
+>>>>>>> Stashed changes
 [ext_resource type="AudioStream" uid="uid://cvmmifjtb4m4d" path="res://Assets/Audio/lobby1.wav" id="8_eeh1r"]
 [ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="8_vqu7c"]
 [ext_resource type="AudioStream" uid="uid://c68b507xtxlt7" path="res://Assets/Audio/button.wav" id="9_0n3in"]
@@ -109,7 +115,11 @@ offset_right = 32.69934
 offset_bottom = -10.464058
 mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("8_vqu7c")
+=======
+theme_override_fonts/font = ExtResource("7_hirmo")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 46
 text = "BTN_PLAY"
 flat = true
@@ -130,7 +140,11 @@ offset_right = -0.2857666
 offset_bottom = -8.428558
 mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("8_vqu7c")
+=======
+theme_override_fonts/font = ExtResource("7_hirmo")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 46
 text = "BTN_OPTIONS"
 flat = true
@@ -151,7 +165,11 @@ offset_right = -1.5258789e-05
 offset_bottom = -10.5
 mouse_filter = 2
 theme_override_colors/font_color = Color(0.3254902, 0.16470589, 0.15686275, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("8_vqu7c")
+=======
+theme_override_fonts/font = ExtResource("7_hirmo")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 46
 text = "BTN_EXIT"
 flat = true

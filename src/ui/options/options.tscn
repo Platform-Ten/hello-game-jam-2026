@@ -4,7 +4,11 @@
 [ext_resource type="Script" uid="uid://b7h55emvqfmj6" path="res://src/ui/options/options.gd" id="1_wnpl8"]
 [ext_resource type="Texture2D" uid="uid://b2b66y4e7cb1s" path="res://Assets/Menu/kartka.png" id="2_63ebd"]
 [ext_resource type="Script" uid="uid://dnrclku2h7lr3" path="res://src/ui/options/glowne_menu.gd" id="3_xvfpn"]
+<<<<<<< Updated upstream
 [ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="4_f0s7f"]
+=======
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="4_rwujb"]
+>>>>>>> Stashed changes
 [ext_resource type="Script" uid="uid://cnm3oyoac0euk" path="res://src/ui/options/audio.gd" id="5_8e6ri"]
 [ext_resource type="Script" uid="uid://deedn0pi3jwgh" path="res://src/ui/options/language.gd" id="6_w3e4y"]
 [ext_resource type="Texture2D" uid="uid://cbtuthnfyi4m" path="res://Assets/Lobby/logobez-export.png" id="7_g1jbo"]
@@ -132,7 +136,11 @@ btn_language = NodePath("Language")
 [node name="Audio" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1939438302]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 65
 text = "OPT_AUDIO"
 flat = true
@@ -140,7 +148,11 @@ flat = true
 [node name="Controls" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=1342728528]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 65
 text = "OPT_CONTROLS"
 flat = true
@@ -148,7 +160,11 @@ flat = true
 [node name="Credits" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=626138530]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 65
 text = "OPT_CREDITS"
 flat = true
@@ -156,7 +172,11 @@ flat = true
 [node name="Language" type="Button" parent="KartkaPanel/GlowneMenu" unique_id=808109300]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 65
 text = "OPT_LANGUAGE"
 flat = true
@@ -182,7 +202,11 @@ script = ExtResource("5_8e6ri")
 [node name="Label" type="Label" parent="KartkaPanel/Audio" unique_id=533053369]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 34
 text = "TITLE_AUDIO"
 horizontal_alignment = 1
@@ -193,7 +217,11 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer" unique_id=957184132]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 36
 text = "LABEL_MASTER"
 
@@ -211,7 +239,11 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer2" unique_id=2100167435]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 36
 text = "LABEL_MUSIC"
 
@@ -228,7 +260,11 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Audio/HBoxContainer3" unique_id=1788660071]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 36
 text = "LABEL_SFX"
 
@@ -249,9 +285,15 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -164.92102
+<<<<<<< Updated upstream
 offset_top = -76.94737
 offset_right = 164.87408
 offset_bottom = 130.48761
+=======
+offset_top = -85.5
+offset_right = 164.87408
+offset_bottom = 121.935
+>>>>>>> Stashed changes
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 36
@@ -260,7 +302,11 @@ script = ExtResource("6_w3e4y")
 [node name="Label" type="Label" parent="KartkaPanel/Language" unique_id=377824486]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 34
 text = "OPT_LANGUAGE"
 horizontal_alignment = 1
@@ -275,7 +321,11 @@ layout_mode = 2
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 34
 text = "Polish"
 
@@ -290,7 +340,11 @@ layout_mode = 2
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 34
 text = "English"
 
@@ -353,7 +407,11 @@ layout_mode = 2
 [node name="Label" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1027087785]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "JAKUB WÓJCIK"
 horizontal_alignment = 1
@@ -361,7 +419,11 @@ horizontal_alignment = 1
 [node name="Label2" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1215778514]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "FILIP ŁĄTKA"
 horizontal_alignment = 1
@@ -369,7 +431,11 @@ horizontal_alignment = 1
 [node name="Label3" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=1122083725]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "ZUZANNA STAŃCZYK"
 horizontal_alignment = 1
@@ -377,7 +443,11 @@ horizontal_alignment = 1
 [node name="Label4" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=492917559]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "GABRIELA WILCZYŃSKA"
 horizontal_alignment = 1
@@ -385,7 +455,11 @@ horizontal_alignment = 1
 [node name="Label5" type="Label" parent="KartkaPanel/Credits/VBoxContainer" unique_id=2146369517]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 20
 text = "ROKSANA ŁAZARSKA"
 horizontal_alignment = 1
@@ -414,7 +488,7 @@ offset_bottom = 47.85399
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
-theme_override_fonts/font = ExtResource("1_jye21")
+theme_override_fonts/font = ExtResource("4_rwujb")
 theme_override_font_sizes/font_size = 66
 text = "TITLE_OPTIONS"
 horizontal_alignment = 1
@@ -445,7 +519,11 @@ offset_top = 519.0
 offset_right = 282.0
 offset_bottom = 567.0
 theme_override_colors/font_color = Color(0.5411765, 0.3137255, 0.050980393, 1)
+<<<<<<< Updated upstream
 theme_override_fonts/font = ExtResource("4_f0s7f")
+=======
+theme_override_fonts/font = ExtResource("4_rwujb")
+>>>>>>> Stashed changes
 theme_override_font_sizes/font_size = 39
 text = "BTN_BACK"
 flat = true
