@@ -27,6 +27,11 @@
 [ext_resource type="Texture2D" uid="uid://dquut68ikjlq3" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
 [ext_resource type="AudioStream" uid="uid://bl4naauwlb2a1" path="res://Assets/Audio/lobby.wav" id="26_2i7rb"]
 [ext_resource type="Texture2D" uid="uid://p82u5gg7rg44" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
+[ext_resource type="AudioStream" uid="uid://b45h6nbiyp8nt" path="res://Assets/Audio/sfx/goryl.wav" id="28_fo6s1"]
+[ext_resource type="AudioStream" uid="uid://dge0dv763yomo" path="res://Assets/Audio/sfx/Niedwiedz.wav" id="29_34ecn"]
+[ext_resource type="AudioStream" uid="uid://cj6v7wlkos541" path="res://Assets/Audio/sfx/swinia.wav" id="30_0rdjs"]
+[ext_resource type="AudioStream" uid="uid://daiu6tlgmq7dm" path="res://Assets/Audio/sfx/ptaszor.wav" id="31_l43f2"]
+[ext_resource type="AudioStream" uid="uid://xj3y3cblv6pm" path="res://Assets/Audio/sfx/skunks.wav" id="32_il3bb"]
 
 [sub_resource type="Gradient" id="Gradient_6sc5e"]
 offsets = PackedFloat32Array(0.021857923, 0.30327868, 0.77868855)
@@ -561,6 +566,31 @@ texture = ExtResource("26_gc26w")
 stream = ExtResource("26_2i7rb")
 autoplay = true
 bus = &"Music"
+
+[node name="GorylSFX" type="AudioStreamPlayer" parent="." unique_id=1459198490]
+stream = ExtResource("28_fo6s1")
+volume_db = -10.854
+bus = &"SFX"
+
+[node name="BearSFX" type="AudioStreamPlayer" parent="." unique_id=1936840119]
+stream = ExtResource("29_34ecn")
+volume_db = -10.854
+bus = &"SFX"
+
+[node name="PigSFX" type="AudioStreamPlayer" parent="." unique_id=1139695775]
+stream = ExtResource("30_0rdjs")
+volume_db = 0.533
+bus = &"SFX"
+
+[node name="BirdSFX" type="AudioStreamPlayer" parent="." unique_id=1915848110]
+stream = ExtResource("31_l43f2")
+volume_db = 7.365
+bus = &"SFX"
+
+[node name="SkunksSFX" type="AudioStreamPlayer" parent="." unique_id=1986372230]
+stream = ExtResource("32_il3bb")
+volume_db = -10.854
+bus = &"SFX"
 
 [connection signal="mouse_entered" from="Goryl" to="." method="_on_goryl_mouse_entered"]
 [connection signal="mouse_exited" from="Goryl" to="." method="_on_goryl_mouse_exited"]
