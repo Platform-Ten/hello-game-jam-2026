@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://bgc8483mbpe2n"]
+
+[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="1_utqjn"]
+
+[node name="Losescreen" type="Control" unique_id=1378041067]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1963088956]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.65050393, 0.115021326, 0.23506957, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1522544289]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 227.5
+offset_bottom = 252.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 72
+alignment = 1
+
+[node name="BTN_REMATCH" type="Button" parent="HBoxContainer" unique_id=694158569]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_utqjn")
+theme_override_font_sizes/font_size = 36
+text = "BTN_REMATCH"
+flat = true
+
+[node name="BTN_MAIN_MENU" type="Button" parent="HBoxContainer" unique_id=1219962018]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_utqjn")
+theme_override_font_sizes/font_size = 36
+text = "BTN_MAIN_MENU"
+flat = true
+
+[node name="BTN_EXIT" type="Button" parent="HBoxContainer" unique_id=1551312615]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_utqjn")
+theme_override_font_sizes/font_size = 36
+text = "BTN_EXIT"
+flat = true
+
+[node name="Label" type="Label" parent="." unique_id=1895856378]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_utqjn")
+theme_override_font_sizes/font_size = 127
+text = "UI_GAME_OVER"
+horizontal_alignment = 1

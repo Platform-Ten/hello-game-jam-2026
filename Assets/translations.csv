@@ -26,3 +26,8 @@ LABEL_SFX,SFX,EFEKTY
 BTN_BACK,BACK,WRÓĆ
 INTRO_TEXT,"Deep in the Amazon jungle, among the ruins of a forgotten temple...\nFive ancient beasts clash for ultimate dominance.\nWho will prevail, and who will end up as a rug?","Głęboko w amazońskiej puszczy, pośród ruin zapomnianej świątyni...\nPięć pradawnych bestii staje do ostatecznego starcia o dominację.\nKto przetrwa, a kto skończy jako dywanik?"
 HINT_CONTINUE,[ Click or press SPACE to continue ],"[ Kliknij lub naciśnij SPACJĘ, aby kontynuować ]"
+BTN_REMATCH,Play Again,Zagraj ponownie
+BTN_MAIN_MENU,Main Menu,Menu główne
+BTN_EXIT,Exit,Wyjście
+UI_VICTORY,VICTORY!,ZWYCIĘSTWO!
+UI_DEFEAT,GAME OVER,KONIEC GRY

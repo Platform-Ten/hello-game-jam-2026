@@ -6,15 +6,17 @@
 [ext_resource type="PackedScene" uid="uid://bgqf3at5tny5n" path="res://src/ui/hud/hud.tscn" id="7_rf6ht"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+sky_top_color = Color(0.91230035, 0.68237585, 0.43064094, 1)
+sky_horizon_color = Color(0.8471804, 0.5099618, 0.10241745, 1)
+ground_bottom_color = Color(0, 0.26837233, 0.02815738, 1)
+ground_horizon_color = Color(0.44029585, 0.65942514, 0.47846216, 1)
 
-[sub_resource type="Sky" id="Sky_1ky7t"]
+[sub_resource type="Sky" id="Sky_rr505"]
 sky_material = SubResource("ProceduralSkyMaterial_rs6d0")
 
 [sub_resource type="Environment" id="Environment_6o3kl"]
 background_mode = 2
-sky = SubResource("Sky_1ky7t")
+sky = SubResource("Sky_rr505")
 tonemap_mode = 2
 
 [sub_resource type="Curve3D" id="Curve3D_6o3kl"]
