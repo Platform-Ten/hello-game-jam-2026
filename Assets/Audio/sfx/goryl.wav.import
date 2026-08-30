@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b45h6nbiyp8nt"
-path="res://.godot/imported/goryl.wav-4f4c4f1e8f94d78fca0d4c753dd63725.sample"
+path="res://.godot/imported/goryl.wav-56f840cc3b220a82c72e73b6d1b6c600.sample"
 
 [deps]
 
-source_file="res://assets/Audio/sfx/goryl.wav"
-dest_files=["res://.godot/imported/goryl.wav-4f4c4f1e8f94d78fca0d4c753dd63725.sample"]
+source_file="res://Assets/Audio/sfx/goryl.wav"
+dest_files=["res://.godot/imported/goryl.wav-56f840cc3b220a82c72e73b6d1b6c600.sample"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cogsvbs1s6b3a"
-path="res://.godot/imported/LongR.png-ba94997eb0e6040bdc177f17a887af0d.ctex"
+path="res://.godot/imported/LongR.png-8eca24e212906574fd66bdbba2c5cb86.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/arrows/LongR.png"
-dest_files=["res://.godot/imported/LongR.png-ba94997eb0e6040bdc177f17a887af0d.ctex"]
+source_file="res://Assets/arrows/LongR.png"
+dest_files=["res://.godot/imported/LongR.png-8eca24e212906574fd66bdbba2c5cb86.ctex"]
 
 [params]
 

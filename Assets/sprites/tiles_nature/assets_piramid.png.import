@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7t7eu0iwaa0w"
-path.s3tc="res://.godot/imported/assets_piramid.png-7c73e76d1865a9b9b4220009c884469f.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_piramid.png-cd7206046db0877ced7a9da0d6d48f2a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/sprites/tiles_nature/assets_piramid.png"
-dest_files=["res://.godot/imported/assets_piramid.png-7c73e76d1865a9b9b4220009c884469f.s3tc.ctex"]
+source_file="res://Assets/sprites/tiles_nature/assets_piramid.png"
+dest_files=["res://.godot/imported/assets_piramid.png-cd7206046db0877ced7a9da0d6d48f2a.s3tc.ctex"]
 
 [params]
 

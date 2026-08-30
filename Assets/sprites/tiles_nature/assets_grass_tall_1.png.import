@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://det6qs0iwraqn"
-path.s3tc="res://.godot/imported/assets_grass_tall_1.png-3d5e3ae636644890feb80947626a0d3c.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_grass_tall_1.png-d07f46ad9e14fbd163b54ab7aaec0bfe.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/sprites/tiles_nature/assets_grass_tall_1.png"
-dest_files=["res://.godot/imported/assets_grass_tall_1.png-3d5e3ae636644890feb80947626a0d3c.s3tc.ctex"]
+source_file="res://Assets/sprites/tiles_nature/assets_grass_tall_1.png"
+dest_files=["res://.godot/imported/assets_grass_tall_1.png-d07f46ad9e14fbd163b54ab7aaec0bfe.s3tc.ctex"]
 
 [params]
 

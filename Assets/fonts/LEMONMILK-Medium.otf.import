@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://w4hq5yn1bxsh"
-path="res://.godot/imported/LEMONMILK-Medium.otf-a63aa8e968ba571322f1ab27ea75ef34.fontdata"
+path="res://.godot/imported/LEMONMILK-Medium.otf-85f29cef9769d114e3a015ea33611a3b.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/LEMONMILK-Medium.otf"
-dest_files=["res://.godot/imported/LEMONMILK-Medium.otf-a63aa8e968ba571322f1ab27ea75ef34.fontdata"]
+source_file="res://Assets/fonts/LEMONMILK-Medium.otf"
+dest_files=["res://.godot/imported/LEMONMILK-Medium.otf-85f29cef9769d114e3a015ea33611a3b.fontdata"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dge0dv763yomo"
-path="res://.godot/imported/Niedwiedz.wav-9684176ce420bf01e56f72696a81a36c.sample"
+path="res://.godot/imported/Niedwiedz.wav-7bb0f012f7ce33dccd2f47271fcd6683.sample"
 
 [deps]
 
-source_file="res://assets/Audio/sfx/Niedwiedz.wav"
-dest_files=["res://.godot/imported/Niedwiedz.wav-9684176ce420bf01e56f72696a81a36c.sample"]
+source_file="res://Assets/Audio/sfx/Niedwiedz.wav"
+dest_files=["res://.godot/imported/Niedwiedz.wav-7bb0f012f7ce33dccd2f47271fcd6683.sample"]
 
 [params]
 
