@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6xfi88jklv0c"
-path="res://.godot/imported/tabliczka.png-074014e178309d8cf53fe2b778a76fcf.ctex"
+path="res://.godot/imported/tabliczka.png-f519bdb6f5dc217567c366885c4520a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/menu/tabliczka.png"
-dest_files=["res://.godot/imported/tabliczka.png-074014e178309d8cf53fe2b778a76fcf.ctex"]
+source_file="res://assets/Menu/tabliczka.png"
+dest_files=["res://.godot/imported/tabliczka.png-f519bdb6f5dc217567c366885c4520a6.ctex"]
 
 [params]
 

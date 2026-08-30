@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dilfqcui6amnq"
-path="res://.godot/imported/Bird15glow.png-59465db870c8419fe81cb6de0b8e0026.ctex"
+path="res://.godot/imported/Bird15glow.png-b62ed80573ff82ead6802dcf73d98f9d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/Bird15glow.png"
-dest_files=["res://.godot/imported/Bird15glow.png-59465db870c8419fe81cb6de0b8e0026.ctex"]
+source_file="res://assets/Lobby/Bird15glow.png"
+dest_files=["res://.godot/imported/Bird15glow.png-b62ed80573ff82ead6802dcf73d98f9d.ctex"]
 
 [params]
 
