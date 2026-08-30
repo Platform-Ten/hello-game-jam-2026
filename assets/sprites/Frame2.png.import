@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c730x3xg2fqy6"
-path="res://.godot/imported/Peaberry-Bold.svg-27b6137959d2b8fdda928de75c50e892.ctex"
+uid="uid://dorjqu8ydqah4"
+path="res://.godot/imported/Frame2.png-07f81548cac56623162e5f291e6be424.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.svg"
-dest_files=["res://.godot/imported/Peaberry-Bold.svg-27b6137959d2b8fdda928de75c50e892.ctex"]
+source_file="res://assets/sprites/Frame2.png"
+dest_files=["res://.godot/imported/Frame2.png-07f81548cac56623162e5f291e6be424.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

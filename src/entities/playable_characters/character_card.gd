@@ -11,14 +11,12 @@ signal card_clicked(character_data: CharacterData)
 var data: CharacterData
 
 func _ready() -> void:
-	# Nasłuchujemy kliknięcia w nasz niewidzialny przycisk
 	click_button.pressed.connect(_on_button_pressed)
 
 func setup(new_data: CharacterData) -> void:
 	data = new_data
 	name_label.text = data.display_name
 	
-	# Nakładanie portretów (Gracz vs Wróg)
 	if data.use_empty_card_bg:
 		icon_rect.texture = load("res://assets/sprites/cards/EmptyCard.png")
 		portrait_rect.texture = data.sprite_texture
@@ -46,20 +44,18 @@ func _update_hp_display() -> void:
 				# Dla 3 lub więcej HP ładujemy pełną łapę
 				hp_indicator.texture = load("res://assets/sprites/effects/HPFull.png")
 	else:
-		# Awaryjnie dla wrogów (którzy nie mają HP w GameManagerze) 
-		# ukrywamy łapę, chyba że wrogowie też mają mieć 1 HP, to możesz to zmienić.
 		hp_indicator.hide()
 
-# Funkcja wysyłająca sygnał do CombatScreen
+## Funkcja wysyłająca sygnał do CombatScreen
 func _on_button_pressed() -> void:
 	card_clicked.emit(data)
 
-# Funkcja kontrolowana przez CombatScreen (podświetlanie i blokowanie)
+## Funkcja kontrolowana przez CombatScreen (podświetlanie i blokowanie)
 func update_visual_state(is_selected: bool, is_blocked: bool) -> void:
 	if is_selected:
-		modulate = Color(0.5, 1.0, 0.5, 1.0) # Zielone podświetlenie wybranych
+		modulate = Color(0.502, 1.0, 0.502, 0.49) # Zielone podświetlenie wybranych
 	elif is_blocked:
-		modulate = Color(0.5, 0.5, 0.5, 1.0) # Szare zablokowane
+		modulate = Color(0.5, 0.5, 0.5, 1.0)
 	else:
 		# Upewniamy się, że martwa postać pozostanie szara, nawet gdy jest odznaczona
 		if GameManager.party_hp.has(data) and GameManager.party_hp[data] <= 0:
