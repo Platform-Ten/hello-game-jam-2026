@@ -4,4 +4,4 @@
 
 [node name="Tiles" type="Node3D" unique_id=56059381]
 
-[node name="assets" parent="." unique_id=1693977633 instance=ExtResource("1_i6r4q")]
+[node name="assets" parent="." unique_id=71884006 instance=ExtResource("1_i6r4q")]
