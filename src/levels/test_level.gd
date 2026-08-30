@@ -11,7 +11,6 @@ var active_encounter: Node3D = null
 func _ready() -> void:
 	_inject_test_party()
 	
-	# Podpinamy sygnały z innych systemów
 	camera_rig.encounter_reached.connect(_on_encounter_reached)
 	CombatResolver.attack_resolved.connect(_on_attack_resolved)
 
@@ -27,7 +26,6 @@ func _inject_test_party() -> void:
 
 func _on_encounter_reached(encounter_node: Node3D) -> void:
 	active_encounter = encounter_node
-	# Przekazujemy TERAZ TABLICĘ aktywnych wrogów, a nie pojedynczego
 	combat_screen.start_combat(encounter_node.active_enemies)
 
 func _on_attack_resolved(result: Dictionary) -> void:

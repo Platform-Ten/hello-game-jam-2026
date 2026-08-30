@@ -20,10 +20,16 @@ func resolve_attack(char_a: CharacterData, char_b: CharacterData, enemy: Charact
 	var pair = [char_a.element, char_b.element]
 	pair.sort()
 	
+	# Pobranie punktacji każdego z "elementów" przeciwko wrogowi
 	var score_a = _get_matchup_score(char_a.element, enemy.element)
 	var score_b = _get_matchup_score(char_b.element, enemy.element)
-	
+	# Wzór matematyczny
 	var total_score = score_a + score_b
+	
+	## Efekt SYMBIOZY "skupienie"
+	if GameManager.has_focus:
+		total_score += 1
+		GameManager.has_focus = false
 	
 	var is_success = false
 	var triggered_effects: Array[CharacterData.SymbiosisEffect] = []

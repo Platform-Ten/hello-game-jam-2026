@@ -12,8 +12,10 @@ signal game_over
 ## Gracze uwielbiają trójki, więc się ich trzymamy.
 const MAX_PARTY_SIZE = 3
 var active_party: Array[CharacterData] = []
-
 var party_hp: Dictionary = {}
+var active_shields: int = 0
+var has_focus: bool = false
+var poisoned_enemies: Array[CharacterData] = []
 
 func toggle_character(character: CharacterData) -> void:
 	if active_party.has(character):
