@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0lgllply2rny"
-path="res://.godot/imported/karta_2.png-96fbe929b0cda70c12a0ad91ad11bbae.ctex"
+path="res://.godot/imported/karta_2.png-b89504b832856b036b32ca2e5bba8300.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Lobby/karta_2.png"
-dest_files=["res://.godot/imported/karta_2.png-96fbe929b0cda70c12a0ad91ad11bbae.ctex"]
+source_file="res://assets/lobby/karta_2.png"
+dest_files=["res://.godot/imported/karta_2.png-b89504b832856b036b32ca2e5bba8300.ctex"]
 
 [params]
 
