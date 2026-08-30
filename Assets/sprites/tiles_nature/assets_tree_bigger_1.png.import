@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbht6psdhwtb0"
-path.s3tc="res://.godot/imported/assets_tree_bigger_1.png-de159bfff65a2063108be2612c4a4c5e.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_tree_bigger_1.png-5eee0d1f2cc357a40151d2130f48b28f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/sprites/tiles_nature/assets_tree_bigger_1.png"
-dest_files=["res://.godot/imported/assets_tree_bigger_1.png-de159bfff65a2063108be2612c4a4c5e.s3tc.ctex"]
+source_file="res://assets/sprites/tiles_nature/assets_tree_bigger_1.png"
+dest_files=["res://.godot/imported/assets_tree_bigger_1.png-5eee0d1f2cc357a40151d2130f48b28f.s3tc.ctex"]
 
 [params]
 

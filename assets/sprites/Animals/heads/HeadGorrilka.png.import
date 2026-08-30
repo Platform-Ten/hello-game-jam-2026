@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cebwaapykx8pc"
-path="res://.godot/imported/HeadGorrilka.png-f261142d1d98f6503a41e29cb3e32603.ctex"
+path="res://.godot/imported/HeadGorrilka.png-ffe6737ebc3e823c3d19bd9084341853.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/Animals/heads/HeadGorrilka.png"
-dest_files=["res://.godot/imported/HeadGorrilka.png-f261142d1d98f6503a41e29cb3e32603.ctex"]
+source_file="res://assets/sprites/Animals/heads/HeadGorrilka.png"
+dest_files=["res://.godot/imported/HeadGorrilka.png-ffe6737ebc3e823c3d19bd9084341853.ctex"]
 
 [params]
 
