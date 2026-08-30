@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://xj3y3cblv6pm"
-path="res://.godot/imported/skunks.wav-011a60d99285adad0eabdbc614b557d0.sample"
+path="res://.godot/imported/skunks.wav-425b4a75bc65ef1231f134409da5427f.sample"
 
 [deps]
 
-source_file="res://Assets/Audio/sfx/skunks.wav"
-dest_files=["res://.godot/imported/skunks.wav-011a60d99285adad0eabdbc614b557d0.sample"]
+source_file="res://assets/Audio/sfx/skunks.wav"
+dest_files=["res://.godot/imported/skunks.wav-425b4a75bc65ef1231f134409da5427f.sample"]
 
 [params]
 

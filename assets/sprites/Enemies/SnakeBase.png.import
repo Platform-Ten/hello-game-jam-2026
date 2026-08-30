@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dms5dbf46evlj"
-path.s3tc="res://.godot/imported/SnakeBase.png-2d7dcc562e12cc8368a199e94cf315ce.s3tc.ctex"
+path.s3tc="res://.godot/imported/SnakeBase.png-e3a490791731cfe9f902eb44ae6a2571.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/sprites/Enemies/SnakeBase.png"
-dest_files=["res://.godot/imported/SnakeBase.png-2d7dcc562e12cc8368a199e94cf315ce.s3tc.ctex"]
+source_file="res://assets/sprites/Enemies/SnakeBase.png"
+dest_files=["res://.godot/imported/SnakeBase.png-e3a490791731cfe9f902eb44ae6a2571.s3tc.ctex"]
 
 [params]
 

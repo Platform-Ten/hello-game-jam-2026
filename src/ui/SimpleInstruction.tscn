@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://bwr07174gyy3u"]
+
+[ext_resource type="Texture2D" uid="uid://imlodl4lahfx" path="res://assets/sprites/Animals/heads/HeadBear.png" id="1_76vpl"]
+[ext_resource type="Texture2D" uid="uid://dcfym2fw8yc7j" path="res://assets/sprites/Animals/heads/HeadBird.png" id="2_yqnux"]
+[ext_resource type="Texture2D" uid="uid://cebwaapykx8pc" path="res://assets/sprites/Animals/heads/HeadGorrilka.png" id="3_gn7cr"]
+[ext_resource type="Texture2D" uid="uid://b5oqrmy0vjlgf" path="res://assets/sprites/Animals/heads/HeadPig.png" id="4_yln0d"]
+[ext_resource type="Texture2D" uid="uid://el6akf4c350h" path="res://assets/sprites/Animals/heads/HeadSkunk.png" id="5_lmbvx"]
+[ext_resource type="Texture2D" uid="uid://uor3t570k4uf" path="res://assets/arrows/CircleBlue.png" id="6_p7exp"]
+[ext_resource type="Texture2D" uid="uid://comq33hdpnfjc" path="res://assets/arrows/CircleGreen.png" id="7_38al7"]
+[ext_resource type="Texture2D" uid="uid://cavtvji18536j" path="res://assets/arrows/CirclePink.png" id="8_str4l"]
+[ext_resource type="Texture2D" uid="uid://cyq13djg3q8ep" path="res://assets/arrows/CircleRed.png" id="9_58rgc"]
+[ext_resource type="Texture2D" uid="uid://dcsullpac5bnc" path="res://assets/arrows/CircleYellow.png" id="10_fcye6"]
+[ext_resource type="Texture2D" uid="uid://b7etni4cl4nfq" path="res://assets/arrows/ArrowYellow.png" id="11_ipuo7"]
+[ext_resource type="Texture2D" uid="uid://d32nllwr5lp3o" path="res://assets/arrows/ArrowGreen.png" id="12_ruybf"]
+[ext_resource type="Texture2D" uid="uid://bbt6o1rhnis8g" path="res://assets/arrows/LongB.png" id="13_yjdsk"]
+[ext_resource type="Texture2D" uid="uid://dwhv8mkddbgoi" path="res://assets/arrows/LongY.png" id="14_6hjo0"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=574560570]
+
+[node name="HeadBear" type="TextureRect" parent="." unique_id=1729514852]
+z_index = 3
+offset_left = 216.0
+offset_top = 264.0
+offset_right = 248.0
+offset_bottom = 296.0
+scale = Vector2(8.52, 8.52)
+size_flags_vertical = 4
+texture = ExtResource("1_76vpl")
+
+[node name="HeadBird" type="TextureRect" parent="." unique_id=157353570]
+z_index = 2
+offset_left = 320.0
+offset_top = -24.0
+offset_right = 352.0
+offset_bottom = 8.0
+scale = Vector2(8.11, 8.11)
+size_flags_horizontal = 4
+texture = ExtResource("2_yqnux")
+
+[node name="HeadGorrilka" type="TextureRect" parent="." unique_id=1783415907]
+z_index = 3
+offset_left = 488.0
+offset_top = 448.0
+offset_right = 520.0
+offset_bottom = 480.0
+scale = Vector2(8.52, 8.52)
+size_flags_horizontal = 4
+texture = ExtResource("3_gn7cr")
+
+[node name="HeadPig" type="TextureRect" parent="." unique_id=2028569084]
+z_index = 6
+offset_left = 640.0
+offset_top = -23.99998
+offset_right = 672.0
+offset_bottom = 8.000019
+scale = Vector2(7.835, 7.835)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_yln0d")
+
+[node name="HeadSkunk" type="TextureRect" parent="." unique_id=2021102545]
+z_index = 3
+offset_left = 739.05316
+offset_top = 264.0
+offset_right = 771.05316
+offset_bottom = 296.0
+scale = Vector2(8.52, 8.52)
+size_flags_horizontal = 4
+texture = ExtResource("5_lmbvx")
+
+[node name="CircleBlue" type="TextureRect" parent="." unique_id=1446453258]
+offset_left = 328.0
+offset_top = -32.0
+offset_right = 568.0
+offset_bottom = 208.0
+texture = ExtResource("6_p7exp")
+
+[node name="CircleGreen" type="TextureRect" parent="." unique_id=27283053]
+offset_left = 755.05316
+offset_top = 264.0
+offset_right = 995.05316
+offset_bottom = 504.0
+texture = ExtResource("7_38al7")
+
+[node name="CirclePink" type="TextureRect" parent="." unique_id=1251817428]
+offset_left = 648.0
+offset_top = -32.0
+offset_right = 888.0
+offset_bottom = 208.0
+texture = ExtResource("8_str4l")
+
+[node name="CircleRed" type="TextureRect" parent="." unique_id=1022122714]
+offset_left = 232.0
+offset_top = 264.0
+offset_right = 472.0
+offset_bottom = 504.0
+texture = ExtResource("9_58rgc")
+
+[node name="CircleYellow" type="TextureRect" parent="." unique_id=63399933]
+offset_left = 496.0
+offset_top = 440.0
+offset_right = 736.0
+offset_bottom = 688.0
+texture = ExtResource("10_fcye6")
+
+[node name="ArrowYellow" type="TextureRect" parent="." unique_id=1252923162]
+offset_left = 424.00003
+offset_top = 472.0
+offset_right = 431.00003
+offset_bottom = 491.0
+rotation = -1.0035644
+scale = Vector2(6, 6)
+texture = ExtResource("11_ipuo7")
+
+[node name="ArrowGreen" type="TextureRect" parent="." unique_id=398369883]
+offset_left = 739.05316
+offset_top = 536.00006
+offset_right = 746.05316
+offset_bottom = 555.00006
+rotation = -2.2706733
+scale = Vector2(6, 6)
+texture = ExtResource("12_ruybf")
+
+[node name="LongB" type="TextureRect" parent="." unique_id=1010566384]
+z_index = -1
+offset_left = 616.00006
+offset_top = 440.0
+offset_right = 623.00006
+offset_bottom = 490.00003
+rotation = 2.8344147
+scale = Vector2(8, 8)
+texture = ExtResource("13_yjdsk")
+
+[node name="LongY" type="TextureRect" parent="." unique_id=1587153340]
+z_index = -2
+offset_left = 703.99994
+offset_top = 184.0
+offset_right = 710.99994
+offset_bottom = 234.0
+rotation = 0.31764993
+scale = Vector2(8, 8)
+texture = ExtResource("14_6hjo0")

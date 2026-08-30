@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://njy6rj01x80u"
-path.s3tc="res://.godot/imported/shield.png-7413f712d7f1f70dc3f72708b8a2ee61.s3tc.ctex"
+path.s3tc="res://.godot/imported/shield.png-32f360f9daf882e292aa23a372d5c0ec.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/sprites/effects/shield.png"
-dest_files=["res://.godot/imported/shield.png-7413f712d7f1f70dc3f72708b8a2ee61.s3tc.ctex"]
+source_file="res://assets/sprites/effects/shield.png"
+dest_files=["res://.godot/imported/shield.png-32f360f9daf882e292aa23a372d5c0ec.s3tc.ctex"]
 
 [params]
 

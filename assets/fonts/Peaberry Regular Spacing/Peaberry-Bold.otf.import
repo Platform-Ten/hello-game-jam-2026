@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://do23mkl38bgmb"
-path="res://.godot/imported/Peaberry-Bold.otf-4ed9e6a98af059d56b8f3c8b281ce637.fontdata"
+path="res://.godot/imported/Peaberry-Bold.otf-8f8f082746285daab931fa37965a9809.fontdata"
 
 [deps]
 
-source_file="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf"
-dest_files=["res://.godot/imported/Peaberry-Bold.otf-4ed9e6a98af059d56b8f3c8b281ce637.fontdata"]
+source_file="res://assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf"
+dest_files=["res://.godot/imported/Peaberry-Bold.otf-8f8f082746285daab931fa37965a9809.fontdata"]
 
 [params]
 

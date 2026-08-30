@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6438k7lsbpm5"
-path.s3tc="res://.godot/imported/assets_tower_godot.png-3079bcd30e841fda77bd87e80ef76259.s3tc.ctex"
+path.s3tc="res://.godot/imported/assets_tower_godot.png-5d4726a0e787c1ff864fdc1644eff208.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/sprites/tiles_nature/assets_tower_godot.png"
-dest_files=["res://.godot/imported/assets_tower_godot.png-3079bcd30e841fda77bd87e80ef76259.s3tc.ctex"]
+source_file="res://assets/sprites/tiles_nature/assets_tower_godot.png"
+dest_files=["res://.godot/imported/assets_tower_godot.png-5d4726a0e787c1ff864fdc1644eff208.s3tc.ctex"]
 
 [params]
 
