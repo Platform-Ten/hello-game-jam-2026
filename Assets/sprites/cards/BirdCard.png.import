@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ql7jx0ucxacv"
-path="res://.godot/imported/BirdCard.png-6f542c9c2a50f94bfe22164f78339662.ctex"
+path="res://.godot/imported/BirdCard.png-665e591861cea5812dc0162f49197f5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/cards/BirdCard.png"
-dest_files=["res://.godot/imported/BirdCard.png-6f542c9c2a50f94bfe22164f78339662.ctex"]
+source_file="res://Assets/sprites/cards/BirdCard.png"
+dest_files=["res://.godot/imported/BirdCard.png-665e591861cea5812dc0162f49197f5f.ctex"]
 
 [params]
 

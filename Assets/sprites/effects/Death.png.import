@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clgds44hbv64m"
-path="res://.godot/imported/Death.png-c4ef3f9742f5963374ce2cb1b885e537.ctex"
+path="res://.godot/imported/Death.png-699606999bd75baa40e5b584b6838696.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/effects/Death.png"
-dest_files=["res://.godot/imported/Death.png-c4ef3f9742f5963374ce2cb1b885e537.ctex"]
+source_file="res://Assets/sprites/effects/Death.png"
+dest_files=["res://.godot/imported/Death.png-699606999bd75baa40e5b584b6838696.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cf1q7q3foyiko"
-path="res://.godot/imported/HeadBird.png-b7677fc2181e338f9ae905fe7866b793.ctex"
+path="res://.godot/imported/HeadBird.png-cc628de2e534ae522957290f25fea905.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Animals/heads/HeadBird.png"
-dest_files=["res://.godot/imported/HeadBird.png-b7677fc2181e338f9ae905fe7866b793.ctex"]
+source_file="res://Assets/sprites/Animals/heads/HeadBird.png"
+dest_files=["res://.godot/imported/HeadBird.png-cc628de2e534ae522957290f25fea905.ctex"]
 
 [params]
 

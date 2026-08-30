@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://kdyxknlgvcug"
-path="res://.godot/imported/VineShort.png-1e7c8fdc26cd97366042e0063d737d46.ctex"
+path="res://.godot/imported/VineShort.png-302d9712b11e0a700cd0e1a362a28235.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Enviro/VineShort.png"
-dest_files=["res://.godot/imported/VineShort.png-1e7c8fdc26cd97366042e0063d737d46.ctex"]
+source_file="res://Assets/sprites/Enviro/VineShort.png"
+dest_files=["res://.godot/imported/VineShort.png-302d9712b11e0a700cd0e1a362a28235.ctex"]
 
 [params]
 
