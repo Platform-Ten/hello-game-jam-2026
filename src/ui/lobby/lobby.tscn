@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://dilfqcui6amnq" path="res://Assets/Lobby/Bird15glow.png" id="21_glakc"]
 [ext_resource type="Texture2D" uid="uid://dbdpj6la0xxfh" path="res://Assets/Lobby/Skunk25.png" id="22_8g6u7"]
 [ext_resource type="Texture2D" uid="uid://j05adtpg8mrm" path="res://Assets/Lobby/Skunk25Glow.png" id="23_6jf2y"]
+[ext_resource type="AudioStream" uid="uid://bl4naauwlb2a1" path="res://Assets/Audio/lobby.wav" id="26_2i7rb"]
 [ext_resource type="Texture2D" uid="uid://b68pr5s4m7r2m" path="res://Assets/Lobby/tlo1.png" id="26_gc26w"]
 
 [sub_resource type="Gradient" id="Gradient_6sc5e"]
@@ -251,40 +252,199 @@ grow_vertical = 2
 scale = Vector2(4.285, 4.285)
 texture = ExtResource("8_uhnci")
 
-[node name="MarginContainerGoryl" type="MarginContainer" parent="." unique_id=251852661]
+[node name="backgroundGoryl" type="MarginContainer" parent="." unique_id=251852661]
 visible = false
 offset_left = 59.0
 offset_top = 223.0
 offset_right = 329.0
 offset_bottom = 399.0
 
-[node name="INFOGORYL" type="NinePatchRect" parent="MarginContainerGoryl" unique_id=1443553949]
+[node name="INFOGORYL" type="NinePatchRect" parent="backgroundGoryl" unique_id=1443553949]
 material = SubResource("CanvasItemMaterial_0rdjs")
 layout_mode = 2
 texture = ExtResource("4_dy84s")
 region_rect = Rect2(3, 3, 95, 57)
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainerGoryl/INFOGORYL" unique_id=1669121554]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.99700004
-anchor_bottom = 0.99500006
-offset_right = -0.058013916
-offset_bottom = -0.05001831
-theme_override_constants/margin_left = 0
-theme_override_constants/margin_top = 0
-theme_override_constants/margin_right = 0
-theme_override_constants/margin_bottom = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundGoryl" unique_id=95425760]
+layout_mode = 2
+alignment = 1
 
-[node name="Label" type="Label" parent="MarginContainerGoryl/INFOGORYL/MarginContainer" unique_id=1842487620]
+[node name="Label" type="Label" parent="backgroundGoryl/VBoxContainer" unique_id=1842487620]
 material = SubResource("CanvasItemMaterial_l43f2")
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
 theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_a6w0l")
-theme_override_font_sizes/font_size = 43
+theme_override_font_sizes/font_size = 33
+text = "RASA_GORYL"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundGoryl/VBoxContainer" unique_id=452476726]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
 text = "INFO_GORYL"
+horizontal_alignment = 1
+
+[node name="backgroundBEAR" type="MarginContainer" parent="." unique_id=726140488]
+visible = false
+offset_left = 59.0
+offset_top = 223.0
+offset_right = 329.0
+offset_bottom = 399.0
+
+[node name="INFOBEAR" type="NinePatchRect" parent="backgroundBEAR" unique_id=288079456]
+material = SubResource("CanvasItemMaterial_0rdjs")
+layout_mode = 2
+texture = ExtResource("4_dy84s")
+region_rect = Rect2(3, 3, 95, 57)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundBEAR" unique_id=1878021054]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="backgroundBEAR/VBoxContainer" unique_id=1435693574]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 33
+text = "RASA_BEAR"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundBEAR/VBoxContainer" unique_id=1286580538]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
+text = "INFO_BEAR"
+horizontal_alignment = 1
+
+[node name="backgroundBIRD" type="MarginContainer" parent="." unique_id=436827846]
+visible = false
+offset_left = 59.0
+offset_top = 223.0
+offset_right = 329.0
+offset_bottom = 399.0
+
+[node name="INFOBIRD" type="NinePatchRect" parent="backgroundBIRD" unique_id=1047918256]
+material = SubResource("CanvasItemMaterial_0rdjs")
+layout_mode = 2
+texture = ExtResource("4_dy84s")
+region_rect = Rect2(3, 3, 95, 57)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundBIRD" unique_id=683839111]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="backgroundBIRD/VBoxContainer" unique_id=2130300976]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 33
+text = "RASA_BIRD"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundBIRD/VBoxContainer" unique_id=936699427]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
+text = "INFO_BIRD"
+horizontal_alignment = 1
+
+[node name="backgroundPIG" type="MarginContainer" parent="." unique_id=543073748]
+visible = false
+offset_left = 59.0
+offset_top = 223.0
+offset_right = 329.0
+offset_bottom = 399.0
+
+[node name="INFOPIG" type="NinePatchRect" parent="backgroundPIG" unique_id=610005876]
+material = SubResource("CanvasItemMaterial_0rdjs")
+layout_mode = 2
+texture = ExtResource("4_dy84s")
+region_rect = Rect2(3, 3, 95, 57)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundPIG" unique_id=1274816627]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="backgroundPIG/VBoxContainer" unique_id=1590442012]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 33
+text = "RASA_PIG"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundPIG/VBoxContainer" unique_id=603245195]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
+text = "INFO_PIG"
+horizontal_alignment = 1
+
+[node name="backgroundSKUNKS" type="MarginContainer" parent="." unique_id=1702000259]
+visible = false
+offset_left = 59.0
+offset_top = 223.0
+offset_right = 329.0
+offset_bottom = 399.0
+
+[node name="INFOSKUNKS" type="NinePatchRect" parent="backgroundSKUNKS" unique_id=640793744]
+material = SubResource("CanvasItemMaterial_0rdjs")
+layout_mode = 2
+texture = ExtResource("4_dy84s")
+region_rect = Rect2(3, 3, 95, 57)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="backgroundSKUNKS" unique_id=637068192]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="backgroundSKUNKS/VBoxContainer" unique_id=1466343379]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 33
+text = "RASA_SKUNKS"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="backgroundSKUNKS/VBoxContainer" unique_id=124883890]
+material = SubResource("CanvasItemMaterial_l43f2")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5686275, 0.33333334, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0.13725491, 0.0627451, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a6w0l")
+theme_override_font_sizes/font_size = 20
+text = "INFO_SKUNKS"
 horizontal_alignment = 1
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1838661967]
@@ -396,9 +556,17 @@ scale = Vector2(1.47, 1.47)
 mouse_filter = 2
 texture = ExtResource("26_gc26w")
 
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1159649037]
+stream = ExtResource("26_2i7rb")
+autoplay = true
+bus = &"Music"
+
 [connection signal="mouse_entered" from="Goryl" to="." method="_on_goryl_mouse_entered"]
 [connection signal="mouse_exited" from="Goryl" to="." method="_on_goryl_mouse_exited"]
 [connection signal="pressed" from="Goryl" to="." method="_on_goryl_pressed"]
+[connection signal="mouse_entered" from="Bear" to="." method="_on_bear_mouse_entered"]
+[connection signal="mouse_exited" from="Bear" to="." method="_on_bear_mouse_exited"]
+[connection signal="pressed" from="Bear" to="." method="_on_bear_pressed"]
 [connection signal="mouse_entered" from="Pig" to="." method="_on_pig_mouse_entered"]
 [connection signal="mouse_exited" from="Pig" to="." method="_on_pig_mouse_exited"]
 [connection signal="pressed" from="Pig" to="." method="_on_pig_pressed"]
