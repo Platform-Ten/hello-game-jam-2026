@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bqlp4v0mwlroi"]
+
+[ext_resource type="Script" uid="uid://dvc5ndtb3odlr" path="res://src/ui/win_trigger.gd" id="1_emjsp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ysx2e"]
+size = Vector3(7.5741577, 3.3065186, 1)
+
+[node name="WinTrigger" type="Area3D" unique_id=466276171]
+script = ExtResource("1_emjsp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=657584670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.080963135, 1.1532593, 0)
+shape = SubResource("BoxShape3D_ysx2e")
+debug_color = Color(4.813075e-08, 0.3861717, 0.44623733, 1)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
