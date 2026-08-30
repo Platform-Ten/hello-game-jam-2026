@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bckq516wh28a5"
-path="res://.godot/imported/naazwa2.png-b16cfbc35c5d2056ec30b1f68686abe9.ctex"
+uid="uid://dw2vsnomua4ye"
+path="res://.godot/imported/naazwa2.png-9c2d1eaa175e780d16d70b71bea572dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Menu/naazwa2.png"
-dest_files=["res://.godot/imported/naazwa2.png-b16cfbc35c5d2056ec30b1f68686abe9.ctex"]
+source_file="res://Assets/Menu/naazwa2.png"
+dest_files=["res://.godot/imported/naazwa2.png-9c2d1eaa175e780d16d70b71bea572dd.ctex"]
 
 [params]
 

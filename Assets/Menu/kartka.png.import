@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mx7nv0eh7gxq"
-path="res://.godot/imported/kartka.png-1263b6e9464f0f1e78a281d066daae9b.ctex"
+uid="uid://b2b66y4e7cb1s"
+path="res://.godot/imported/kartka.png-3cb425f1e4e0fa27eb734c3939f15326.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Menu/kartka.png"
-dest_files=["res://.godot/imported/kartka.png-1263b6e9464f0f1e78a281d066daae9b.ctex"]
+source_file="res://Assets/Menu/kartka.png"
+dest_files=["res://.godot/imported/kartka.png-3cb425f1e4e0fa27eb734c3939f15326.ctex"]
 
 [params]
 

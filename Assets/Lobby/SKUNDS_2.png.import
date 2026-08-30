@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qwnemtrglon4"
-path="res://.godot/imported/SKUNDS_2.png-44f54ed5e59f6fd56c8083f98f8ed480.ctex"
+uid="uid://cygb3d5ookvnt"
+path="res://.godot/imported/SKUNDS_2.png-3c4863600e376ace1eff666a7095bea2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/SKUNDS_2.png"
-dest_files=["res://.godot/imported/SKUNDS_2.png-44f54ed5e59f6fd56c8083f98f8ed480.ctex"]
+source_file="res://Assets/Lobby/SKUNDS_2.png"
+dest_files=["res://.godot/imported/SKUNDS_2.png-3c4863600e376ace1eff666a7095bea2.ctex"]
 
 [params]
 

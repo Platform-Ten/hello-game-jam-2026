@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwhyee7prhqfi"
-path="res://.godot/imported/Pig.png-37ec955a5264cda3aa38c29fc69a63db.ctex"
+uid="uid://beqj4x8x5hjwi"
+path="res://.godot/imported/Pig.png-4a85f5d1fb06a17b9fddc266ba67252c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Animals/Pig.png"
-dest_files=["res://.godot/imported/Pig.png-37ec955a5264cda3aa38c29fc69a63db.ctex"]
+source_file="res://Assets/sprites/Animals/Pig.png"
+dest_files=["res://.godot/imported/Pig.png-4a85f5d1fb06a17b9fddc266ba67252c.ctex"]
 
 [params]
 

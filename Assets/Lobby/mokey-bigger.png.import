@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bj06io1ohvbxl"
-path="res://.godot/imported/mokey-bigger.png-dc371ea3cc7b6f5738019d060b30e057.ctex"
+uid="uid://dq6o416qyiy40"
+path="res://.godot/imported/mokey-bigger.png-0ad92694be652a53ccfb3e736d09840d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/mokey-bigger.png"
-dest_files=["res://.godot/imported/mokey-bigger.png-dc371ea3cc7b6f5738019d060b30e057.ctex"]
+source_file="res://Assets/Lobby/mokey-bigger.png"
+dest_files=["res://.godot/imported/mokey-bigger.png-0ad92694be652a53ccfb3e736d09840d.ctex"]
 
 [params]
 

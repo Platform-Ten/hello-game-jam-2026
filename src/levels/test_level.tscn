@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://t6wwqlpilqim"]
 
 [ext_resource type="Script" uid="uid://d35fw7dr635py" path="res://src/levels/camera_rails.gd" id="1_6o3kl"]
-[ext_resource type="Script" uid="uid://dka78rufaqk3f" path="res://src/levels/test_level.gd" id="1_hdcac"]
+[ext_resource type="Script" uid="uid://bh7nk1c1bvg6m" path="res://src/levels/base_level.gd" id="1_q3sum"]
 [ext_resource type="PackedScene" uid="uid://cqcn1td6jk0tr" path="res://src/entities/enemy_characters/enemy_encounter.tscn" id="2_6o3kl"]
 [ext_resource type="PackedScene" uid="uid://b7g7f4xatlxx4" path="res://src/entities/death_particles.tscn" id="2_7hvae"]
 [ext_resource type="PackedScene" uid="uid://bugsw6gf5r0ex" path="res://src/ui/combat_screen.tscn" id="4_br53r"]
 [ext_resource type="PackedScene" uid="uid://bgqf3at5tny5n" path="res://src/ui/hud/hud.tscn" id="6_q3sum"]
-[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://assets/sprites/enviro/tileset.meshlib" id="6_t1chq"]
-[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://assets/sprites/enviro/sky.png" id="7_45v6v"]
+[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://Assets/sprites/Enviro/tileset.meshlib" id="6_t1chq"]
+[ext_resource type="Texture2D" uid="uid://bh0xcmuyoic7w" path="res://Assets/sprites/Enviro/sky.png" id="7_45v6v"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -43,7 +43,7 @@ material = SubResource("StandardMaterial3D_q3sum")
 [sub_resource type="BoxShape3D" id="BoxShape3D_hdcac"]
 
 [node name="TestLevel" type="Node3D" unique_id=637251257]
-script = ExtResource("1_hdcac")
+script = ExtResource("1_q3sum")
 death_particles_scene = ExtResource("2_7hvae")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2093976737]

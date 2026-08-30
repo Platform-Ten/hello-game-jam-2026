@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j05adtpg8mrm"
-path="res://.godot/imported/Skunk25Glow.png-cea3a680ec6bee763a66a444793cfb04.ctex"
+uid="uid://dquut68ikjlq3"
+path="res://.godot/imported/Skunk25Glow.png-91a7e2eef212205be54792ca2ad7330d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/Skunk25Glow.png"
-dest_files=["res://.godot/imported/Skunk25Glow.png-cea3a680ec6bee763a66a444793cfb04.ctex"]
+source_file="res://Assets/Lobby/Skunk25Glow.png"
+dest_files=["res://.godot/imported/Skunk25Glow.png-91a7e2eef212205be54792ca2ad7330d.ctex"]
 
 [params]
 

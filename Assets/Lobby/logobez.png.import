@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwnrcar7s21fn"
-path="res://.godot/imported/logobez.png-a7a8c95d1b67e4841fd7f3cc1913b84d.ctex"
+uid="uid://5owv02ek7m4l"
+path="res://.godot/imported/logobez.png-712652e4c45918759f370a9eefb0677f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Lobby/logobez.png"
-dest_files=["res://.godot/imported/logobez.png-a7a8c95d1b67e4841fd7f3cc1913b84d.ctex"]
+source_file="res://Assets/Lobby/logobez.png"
+dest_files=["res://.godot/imported/logobez.png-712652e4c45918759f370a9eefb0677f.ctex"]
 
 [params]
 

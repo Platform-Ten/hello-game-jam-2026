@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh0xcmuyoic7w"
-path.s3tc="res://.godot/imported/sky.png-3c6c1551be1057f299fb598e7e8dbf50.s3tc.ctex"
+uid="uid://4hhkbc5yy5ew"
+path.s3tc="res://.godot/imported/sky.png-229ee334fb08ea7d767294181510011a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/sprites/Enviro/sky.png"
-dest_files=["res://.godot/imported/sky.png-3c6c1551be1057f299fb598e7e8dbf50.s3tc.ctex"]
+source_file="res://Assets/sprites/Enviro/sky.png"
+dest_files=["res://.godot/imported/sky.png-229ee334fb08ea7d767294181510011a.s3tc.ctex"]
 
 [params]
 

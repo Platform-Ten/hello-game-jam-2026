@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://bc2xrlssqq7wn"
-path="res://.godot/imported/ArchivoBlack-Regular.ttf-68d732cce09ea86ca1d899f928638f32.fontdata"
+path="res://.godot/imported/ArchivoBlack-Regular.ttf-90c8ecdc6c6fe98e371ef81e8a014f28.fontdata"
 
 [deps]
 
-source_file="res://assets/ArchivoBlack-Regular.ttf"
-dest_files=["res://.godot/imported/ArchivoBlack-Regular.ttf-68d732cce09ea86ca1d899f928638f32.fontdata"]
+source_file="res://Assets/ArchivoBlack-Regular.ttf"
+dest_files=["res://.godot/imported/ArchivoBlack-Regular.ttf-90c8ecdc6c6fe98e371ef81e8a014f28.fontdata"]
 
 [params]
 

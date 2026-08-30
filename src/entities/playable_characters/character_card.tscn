@@ -2,10 +2,15 @@
 
 [ext_resource type="Script" uid="uid://c5cqjxlq33rwu" path="res://src/entities/playable_characters/character_card.gd" id="1_oxyr8"]
 [ext_resource type="Texture2D" uid="uid://b0m0d7uubhucb" path="res://assets/sprites/cards/EmptyCard.png" id="2_3e5vd"]
+[ext_resource type="Texture2D" uid="uid://qwskvj2a5m51" path="res://assets/sprites/effects/HPFull.png" id="3_by3km"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_by3km"]
 
 [node name="CharacterCard" type="PanelContainer" unique_id=2058065441]
+custom_minimum_size = Vector2(128, 192)
 offset_right = 40.0
 offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_by3km")
 script = ExtResource("1_oxyr8")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=128619428]
@@ -14,9 +19,11 @@ mouse_filter = 2
 
 [node name="IconRect" type="TextureRect" parent="VBoxContainer" unique_id=535321076]
 layout_mode = 2
+size_flags_vertical = 3
 mouse_filter = 2
 texture = ExtResource("2_3e5vd")
-stretch_mode = 3
+expand_mode = 1
+stretch_mode = 5
 
 [node name="PortraitRect" type="TextureRect" parent="VBoxContainer/IconRect" unique_id=1590223151]
 layout_mode = 1
@@ -29,12 +36,20 @@ mouse_filter = 2
 expand_mode = 1
 stretch_mode = 3
 
+[node name="HPIndicator" type="TextureRect" parent="VBoxContainer/IconRect" unique_id=120301940]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 0
+offset_left = 19.0
+offset_top = 102.0
+offset_right = 64.0
+offset_bottom = 147.0
+mouse_filter = 2
+texture = ExtResource("3_by3km")
+
 [node name="NameLabel" type="Label" parent="VBoxContainer" unique_id=1043856571]
 layout_mode = 2
 horizontal_alignment = 1
 
-[node name="HPLabel" type="Label" parent="VBoxContainer" unique_id=140438180]
-layout_mode = 2
-
 [node name="ClickButton" type="Button" parent="." unique_id=1016618035]
 layout_mode = 2
+flat = true
