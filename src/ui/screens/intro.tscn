@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bnqumew7ye7yj"]
 
-[ext_resource type="Script" uid="uid://d4lxkvxqk1g2m" path="res://src/ui/intro.gd" id="1_8q34u"]
-[ext_resource type="Texture2D" uid="uid://7t7eu0iwaa0w" path="res://Assets/sprites/tiles_nature/assets_piramid.png" id="2_if4br"]
-[ext_resource type="FontFile" uid="uid://do23mkl38bgmb" path="res://Assets/fonts/Peaberry Regular Spacing/Peaberry-Bold.otf" id="2_s45pr"]
-[ext_resource type="Texture2D" uid="uid://bofuk03x04mjw" path="res://Assets/Lobby/swietlik.png" id="3_if4br"]
+[ext_resource type="Script" uid="uid://d4lxkvxqk1g2m" path="res://ui/screens/intro.gd" id="1_8q34u"]
+[ext_resource type="Texture2D" uid="uid://pwptve3ca8ec" path="res://shared/enviro/tiles_nature/assets_piramid.png" id="2_if4br"]
+[ext_resource type="FontFile" uid="uid://d217xkt0vf3sy" path="res://shared/fonts/peaberry_base.woff" id="2_s45pr"]
+[ext_resource type="Texture2D" uid="uid://dvo00buo0gllr" path="res://ui/screens/swietlik.png" id="3_if4br"]
 
 [sub_resource type="Gradient" id="Gradient_6br40"]
 offsets = PackedFloat32Array(0, 0.51121074, 1)
@@ -17,6 +17,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_8q34u")
+next_scene_path = "uid://c235ykg18lhri"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=882952501]
 layout_mode = 1

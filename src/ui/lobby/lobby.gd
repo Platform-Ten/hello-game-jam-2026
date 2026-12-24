@@ -1,6 +1,6 @@
 extends Node2D
 
-## Inspektor!!
+# Inspektor!!
 @export var goryl_data: CharacterData
 @export var bear_data: CharacterData
 @export var pig_data: CharacterData
@@ -37,7 +37,7 @@ func _toggle_selection(key: String) -> void:
 	if char_info.sfx: char_info.sfx.play()
 	if char_info.card: char_info.card.show()
 	if char_info.info: char_info.info.show()
-
+	
 	if char_data == null: return
 
 	if selected_characters.has(char_data):
@@ -50,7 +50,7 @@ func _toggle_selection(key: String) -> void:
 	
 	start_button.disabled = (selected_characters.size() != 3)
 
-# --- Sygnały Kliknięcia ---
+# Sygnały
 func _on_goryl_pressed() -> void: _toggle_selection("goryl")
 func _on_bear_pressed() -> void: _toggle_selection("bear")
 func _on_pig_pressed() -> void: _toggle_selection("pig")
@@ -67,8 +67,8 @@ func _on_start_pressed() -> void:
 	GameManager.active_shields = 0
 	GameManager.has_focus = false
 	GameManager.poisoned_enemies.clear()
-
-	get_tree().change_scene_to_file("res://src/levels/test_level.tscn")
+	
+	get_tree().change_scene_to_file("res://levels/01_jam_level/jam_level_Enviro.tscn")
 
 func _on_goryl_mouse_entered() -> void: pass
 func _on_goryl_mouse_exited() -> void: pass

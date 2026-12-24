@@ -71,4 +71,4 @@ func _on_back_pressed() -> void:
 		_show_panel(current_panel)
 	else:
 		# Jeśli jesteśmy już w GlowneMenu -> kliknięcie "X" wraca do Menu Głównego gry
-		get_tree().change_scene_to_file("res://src/ui/main_menu/menu.tscn")
+		get_tree().change_scene_to_file("res://ui/main_menu/menu.tscn")

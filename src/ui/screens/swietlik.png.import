@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bk5is2hccnk7b"
-path="res://.godot/imported/swietlik.png-a3fef980e1fae12d810bb583715b549c.ctex"
+uid="uid://dvo00buo0gllr"
+path="res://.godot/imported/swietlik.png-c34590bd776f657ffaa53803e81f6691.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/lobby/swietlik.png"
-dest_files=["res://.godot/imported/swietlik.png-a3fef980e1fae12d810bb583715b549c.ctex"]
+source_file="res://ui/screens/swietlik.png"
+dest_files=["res://.godot/imported/swietlik.png-c34590bd776f657ffaa53803e81f6691.ctex"]
 
 [params]
 

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bgqf3at5tny5n"]
 
-[ext_resource type="Script" uid="uid://b2ka3blrl78c7" path="res://src/ui/hud/hud.gd" id="1_jobw0"]
-[ext_resource type="Texture2D" uid="uid://cdf63hu5hx0hh" path="res://assets/sprites/effects/HandShake.png" id="2_cvkdw"]
-[ext_resource type="FontFile" uid="uid://dtl78271tbnaf" path="res://assets/fonts/peaberry_bold.woff" id="3_udh2q"]
+[ext_resource type="Script" uid="uid://b2ka3blrl78c7" path="res://ui/combat/hud.gd" id="1_jobw0"]
+[ext_resource type="Texture2D" uid="uid://dqy3sn3483u3a" path="res://shared/effects/HandShake.png" id="2_cvkdw"]
+[ext_resource type="FontFile" uid="uid://dglcj05n2nf0m" path="res://shared/fonts/peaberry_bold.woff" id="3_udh2q"]
 
 [node name="HUD" type="CanvasLayer" unique_id=983872162]
 script = ExtResource("1_jobw0")

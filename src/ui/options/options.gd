@@ -41,4 +41,4 @@ func _on_english_toggled(toggled_on: bool) -> void:
 
 # Twój przycisk powrotu do Menu Głównego
 func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://src/ui/main_menu/menu.tscn")
+	get_tree().change_scene_to_file("res://ui/main_menu/menu.tscn")

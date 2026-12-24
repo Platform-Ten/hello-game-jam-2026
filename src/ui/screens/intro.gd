@@ -11,52 +11,65 @@ extends Control
 
 var is_typing: bool = false
 var is_finished: bool = false
+var is_changing_scene: bool = false
 
 func _ready() -> void:
-	# 1. Wczytanie przetłumaczonych tekstów
+	# Wczytanie przetłumaczonych tekstów
 	intro_text.text = tr("INTRO_TEXT")
 	skip_hint.text = tr("HINT_CONTINUE")
 
-	# 2. Ukrycie tekstu i hinta na starcie
+	# Ukrycie tekstu i hinta na starcie
 	intro_text.visible_characters = 0
 	skip_hint.modulate.a = 0.0
 
-	# 3. Rozpoczęcie animacji pisania
+	# Rozpoczęcie animacji pisania
 	_start_typing()
 
 func _start_typing() -> void:
 	is_typing = true
 	var total_chars = intro_text.text.length()
-
+	
 	for i in range(total_chars):
 		if not is_typing:
 			break
-
+			
 		intro_text.visible_characters = i + 1
 		await get_tree().create_timer(typing_speed).timeout
-
-	_finish_typing()
+		
+	if is_typing:
+		_finish_typing()
 
 func _finish_typing() -> void:
+	if is_finished:
+		return
+		
 	is_typing = false
 	is_finished = true
-	intro_text.visible_characters = -1 # Pokazuje cały tekst
-
+	intro_text.visible_characters = -1
+	
+	var tween := create_tween()
 	# Płynne wyświetlenie podpowiedzi na dole
-	var tween = create_tween()
 	tween.tween_property(skip_hint, "modulate:a", 1.0, 0.4)
 
-func _unhandled_input(event: InputEvent) -> void:
+func _input(event: InputEvent) -> void:
 	var is_action = event.is_action_pressed("ui_accept")
 	var is_click = event is InputEventMouseButton and event.is_pressed() and event.button_index == MOUSE_BUTTON_LEFT
-
+	
 	if is_action or is_click:
 		if not is_finished:
-			# Pierwsze kliknięcie: natychmiast odsłania cały tekst
+			# Pierwsze (1) kliknięcie = natychmiast odsłania cały tekst
 			_finish_typing()
 		else:
-			# Drugie kliknięcie: przejście do wyboru postaci
+			# Drugie (2) kliknięcie = przejście do wyboru postaci
 			_go_to_next_scene()
 
 func _go_to_next_scene() -> void:
+	if is_changing_scene:
+		return
+		
+	if next_scene_path.is_empty() or not ResourceLoader.exists(next_scene_path):
+		push_error("Brak sceny pod ścieżką: " + next_scene_path)
+		return
+		
+	is_changing_scene = true
 	get_tree().change_scene_to_file(next_scene_path)

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bqy3veyhqroaq"]
 
-[ext_resource type="PackedScene" uid="uid://bpqhqau0kku4c" path="res://src/levels/base_level.tscn" id="1_hjvwn"]
-[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://Assets/sprites/Enviro/tileset.meshlib" id="2_kwcs6"]
+[ext_resource type="PackedScene" uid="uid://bpqhqau0kku4c" path="res://levels/base_level/base_level.tscn" id="1_hjvwn"]
+[ext_resource type="MeshLibrary" uid="uid://d0acnj3wn8yon" path="res://shared/enviro/tileset.meshlib" id="2_kwcs6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rs6d0"]
 sky_top_color = Color(0.91230035, 0.68237585, 0.43064094, 1)

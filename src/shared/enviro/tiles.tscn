@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c6hma42yb0e7u"]
 
-[ext_resource type="PackedScene" uid="uid://s1b8bcdvdqde" path="res://Assets/sprites/tiles_nature/assets.glb" id="1_i6r4q"]
+[ext_resource type="PackedScene" uid="uid://gb8frbekqwnl" path="res://shared/enviro/tiles_nature/assets.glb" id="1_i6r4q"]
 
 [node name="Tiles" type="Node3D" unique_id=56059381]
 

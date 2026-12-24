@@ -11,10 +11,16 @@ config_version=5
 [application]
 
 config/name="Beast of 5"
+config/description="Project made for Hello Game Jam 2026."
+config/version="0.2.0"
 run/main_scene="uid://cvo2luup0q5wd"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="uid://beqj4x8x5hjwi"
-boot_splash/minimum_display_time=2000
+config/icon="uid://byhpe6iefccjv"
+boot_splash/minimum_display_time=500
+
+[audio]
+
+buses/default_bus_layout="uid://cix71e0dy8c23"
 
 [autoload]
 
@@ -27,10 +33,6 @@ AudioManager="*uid://bxwtoihn2kxy6"
 window/subwindows/embed_subwindows=false
 window/stretch/mode="viewport"
 
-[dotnet]
-
-project/assembly_name="Hello Game Jam 2026"
-
 [file_customization]
 
 folder_colors={
@@ -42,7 +44,7 @@ folder_colors={
 "res://docs/": "gray",
 "res://enemies/": "red",
 "res://global/": "red",
-"res://levels/": "purple",
+"res://levels/": "yellow",
 "res://shared/": "pink",
 "res://src/": "blue",
 "res://src/ui/": "green",
