@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://cvo2luup0q5wd"]
 
-[ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://src/ui/main_menu/menu.gd" id="1_ijych"]
-[ext_resource type="Texture2D" uid="uid://qlqwn20wlrqn" path="res://assets/sprites/enviro/VineShort.png" id="2_hirmo"]
-[ext_resource type="Texture2D" uid="uid://b4xcr48v27s1t" path="res://src/ui/main_menu/BacgroundForest.png" id="2_vqu7c"]
-[ext_resource type="Texture2D" uid="uid://hgtbkq5k7liv" path="res://assets/menu/tabliczka.png" id="3_308ss"]
-[ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://src/ui/main_menu/texture_button.gd" id="4_laliy"]
-[ext_resource type="Texture2D" uid="uid://bvk7flio2wfxx" path="res://assets/menu/tabliczka-expor2t.png" id="5_laliy"]
-[ext_resource type="Texture2D" uid="uid://dw2vsnomua4ye" path="res://assets/menu/naazwa2.png" id="6_4ubwh"]
-[ext_resource type="AudioStream" uid="uid://cvmmifjtb4m4d" path="res://assets/Audio/lobby1.wav" id="8_eeh1r"]
-[ext_resource type="FontFile" uid="uid://bhifxmodfwg4r" path="res://assets/fonts/peaberry_base.woff" id="8_vqu7c"]
-[ext_resource type="AudioStream" uid="uid://c68b507xtxlt7" path="res://assets/Audio/button.wav" id="9_0n3in"]
+[ext_resource type="Script" uid="uid://cgl21kyjiijwf" path="res://ui/main_menu/menu.gd" id="1_ijych"]
+[ext_resource type="Texture2D" uid="uid://dgw4gyv7hjacm" path="res://shared/enviro/VineShort.png" id="2_hirmo"]
+[ext_resource type="Texture2D" uid="uid://bl5o80hi0mofh" path="res://ui/main_menu/BacgroundForest.png" id="2_vqu7c"]
+[ext_resource type="Texture2D" uid="uid://cv3gd2jok3kb8" path="res://ui/main_menu/tabliczka.png" id="3_308ss"]
+[ext_resource type="Script" uid="uid://b7etw0qj6i3bb" path="res://ui/main_menu/texture_button.gd" id="4_laliy"]
+[ext_resource type="Texture2D" uid="uid://dj6j2koyrv81q" path="res://ui/main_menu/tabliczka-expor2t.png" id="5_laliy"]
+[ext_resource type="Texture2D" uid="uid://fj23ofm45fwv" path="res://ui/main_menu/naazwa2.png" id="6_4ubwh"]
+[ext_resource type="AudioStream" uid="uid://81otqtkfx8sb" path="res://shared/audio/lobby_01.wav" id="8_eeh1r"]
+[ext_resource type="FontFile" uid="uid://d217xkt0vf3sy" path="res://shared/fonts/peaberry_base.woff" id="8_vqu7c"]
+[ext_resource type="AudioStream" uid="uid://cys6d83sc87if" path="res://shared/audio/button.wav" id="9_0n3in"]
 
 [node name="Menu" type="Control" unique_id=2087695239]
 layout_mode = 3
@@ -144,12 +144,10 @@ vertical_alignment = 1
 
 [node name="ClickSound" type="AudioStreamPlayer" parent="." unique_id=1708956426]
 stream = ExtResource("9_0n3in")
-bus = &"SFX"
 
 [node name="Menu" type="AudioStreamPlayer" parent="." unique_id=105872749]
 stream = ExtResource("8_eeh1r")
 autoplay = true
-bus = &"Music"
 
 [connection signal="pressed" from="ButtonContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="ButtonContainer/Options" to="." method="_on_options_pressed"]
