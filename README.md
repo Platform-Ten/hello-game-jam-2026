@@ -1,8 +1,13 @@
 ## Gdzie co idzie
 
 res://
-<br/>├── **assets/** → Tylko fonty, ścieżki dźw., czy shadery w sumie
-<br/>├── **config/** → Ustawienia i tłumaczenia
-<br/>├── **docs/** → Notatki i changelog
-<br/>├── **global/** → Skrypty globalne
-<br/>└── **src/** → Foldery ze scenami [`.tscn`], ich skryptami `scripts` i (potencjalnie) grafikami postaci lub objektów.
+<br/>├── **docs/** -> `CHANGELOG.md`
+<br/>├── **src/**
+<br/>│   ├── **autoloads/** -> Skrypty globalne
+<br/>│   ├── **characters/** -> Grywalne postacie/karty i wszystko co z nimi związane
+<br/>│   ├── **config/** -> Ustawienia i tłumaczenia
+<br/>│   ├── **enemies/** -> Przeciwnicy i wszystko co z nimi związane
+<br/>│   ├── **levels/** -> Poziomy, testowe oraz jamowy
+<br/>│   ├── **shared/** -> Dziki zachód; rzeczy i elementy wielokrotnego użytku
+<br/>│   └── **ui/** -> Elementy związane z UI, w tym menu
+<br/>└── **storefront_assets/**
