@@ -1,11 +1,18 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cpvmt07d4mfrm"]
 
 [ext_resource type="Script" uid="uid://8aw62cir5q3o" path="res://characters/character_data.gd" id="1_887lr"]
+[ext_resource type="Texture2D" uid="uid://ba4u47lif651q" path="res://characters/pig/pig_attack_icon.png" id="1_ictkb"]
 [ext_resource type="Texture2D" uid="uid://bfkqrtbikn2fr" path="res://characters/pig/pig_card.png" id="2_btlgr"]
+[ext_resource type="Texture2D" uid="uid://byhpe6iefccjv" path="res://characters/pig/pig_head.png" id="3_unswb"]
+[ext_resource type="AudioStream" uid="uid://cejjvbp81eqx0" path="res://characters/pig/pig.wav" id="5_awts3"]
 
 [resource]
 script = ExtResource("1_887lr")
 id = &"char_1"
 display_name = "Rocky"
 sprite_texture = ExtResource("2_btlgr")
+card_texture = ExtResource("2_btlgr")
+head_icon = ExtResource("3_unswb")
+attack_icon = ExtResource("1_ictkb")
+voice_sfx = ExtResource("5_awts3")
 metadata/_custom_type_script = "uid://8aw62cir5q3o"

@@ -79,3 +79,41 @@ func _get_matchup_score(attacker: int, defender: int) -> int:
 			
 	# Jeśli to nie był remis i ani nie wygrywa- TO PRZEGRYWA!!!
 	return -1
+
+## Zwraca listę 2 typów, z którymi dany żywioł WYGRYWA (+1)
+func get_beats(element: CharacterData.Type) -> Array[CharacterData.Type]:
+	match element:
+		T.ROCK: return [T.SCISSORS, T.LIZARD]
+		T.PAPER: return [T.ROCK, T.SPOCK]
+		T.SCISSORS: return [T.PAPER, T.LIZARD]
+		T.LIZARD: return [T.PAPER, T.SPOCK]
+		T.SPOCK: return [T.ROCK, T.SCISSORS]
+	return []
+
+## Zwraca listę 2 typów, z którymi dany żywioł PRZEGRYWA (-1)
+func get_loses_to(element: CharacterData.Type) -> Array[CharacterData.Type]:
+	match element:
+		T.ROCK: return [T.PAPER, T.SPOCK]
+		T.PAPER: return [T.SCISSORS, T.LIZARD]
+		T.SCISSORS: return [T.ROCK, T.SPOCK]
+		T.LIZARD: return [T.ROCK, T.SCISSORS]
+		T.SPOCK: return [T.PAPER, T.LIZARD]
+	return []
+
+func get_type_name(element: CharacterData.Type) -> String:
+	match element:
+		T.ROCK: return tr("TYPE_ROCK")
+		T.PAPER: return tr("TYPE_PAPER")
+		T.SCISSORS: return tr("TYPE_SCISSORS")
+		T.LIZARD: return tr("TYPE_LIZARD")
+		T.SPOCK: return tr("TYPE_SPOCK")
+	return ""
+
+func get_effect_description(effect: CharacterData.SymbiosisEffect) -> String:
+	match effect:
+		CharacterData.SymbiosisEffect.HEAL: return tr("EFF_HEAL")
+		CharacterData.SymbiosisEffect.SHIELD: return tr("EFF_SHIELD")
+		CharacterData.SymbiosisEffect.POISON: return tr("EFF_POISON")
+		CharacterData.SymbiosisEffect.REVIVE: return tr("EFF_REVIVE")
+		CharacterData.SymbiosisEffect.FOCUS: return tr("EFF_FOCUS")
+	return ""
