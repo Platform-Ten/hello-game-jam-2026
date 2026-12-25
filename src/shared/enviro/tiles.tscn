@@ -5,3 +5,4 @@
 [node name="Tiles" type="Node3D" unique_id=56059381]
 
 [node name="assets" parent="." unique_id=71884006 instance=ExtResource("1_i6r4q")]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
