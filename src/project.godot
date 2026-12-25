@@ -53,7 +53,7 @@ folder_colors={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://Assets/translations.en.translation", "res://Assets/translations.pl.translation")
+locale/translations=PackedStringArray("res://config/translations.en.translation")
 
 [physics]
 
